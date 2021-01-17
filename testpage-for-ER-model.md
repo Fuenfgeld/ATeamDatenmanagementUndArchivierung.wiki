@@ -1,2 +1,2 @@
 ER_model of source data
-![](./ER_model_of_source_data.svg)
+![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/ER_model_of_source_data.svg)
