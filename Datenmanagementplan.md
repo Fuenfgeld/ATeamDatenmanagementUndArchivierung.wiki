@@ -15,7 +15,8 @@
 * Projekttitel:
 
 
-Projektbeschreibung mit Datensatzbeschreibung
+****Projektbeschreibung mit Datensatzbeschreibung
+
 Warum werden Daten erhoben ?
 Für wen nützlich ?
 Projektlaufzeit (Beginn/Ende)
@@ -93,7 +94,11 @@ Das Backup erfolgt 1mal wöchentlich.
 
 Zugriffssicherheit
 Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers
-Beschreibung des Rechtemanagements (Beratung IT?)
+Die Rechte werden über Benutzergruppen und Rollen vergeben.
+Es gibt die Benutzergruppen "Administrator", "Forschungsteilnehmer", "Arzt", "Study Nurse", "Medizinische Dokumentation" und "Lesend".
+Den Administratoren werden alle Rollen zugeteilt. Sie können Rechte vergeben, Daten wieder herstellen, Daten anlegen, bearbeiten und löschen.
+Forschungsteilnehmer 
+(Beratung IT?)
 
 ### 3.3. Datendokumentation und Metadaten erstellen
 Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in… in Zusammenarbeit mit …
@@ -107,7 +112,7 @@ Metadaten werden in einem XML Schema zur Verfügung gestellt.
 ### 3.4. Data Sharing
 
 Publikation, Verfügbarmachung der Daten
-Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über …
+Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über den Projektleiter Herrn A-Team.
 
 Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das Repositorium xx.
 Lizenztyp: Creative Commons CC BY Lizenz.
@@ -115,7 +120,7 @@ Urheberrechte: ?
 
 
 Langzeitarchivierung
-Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre wo abgelegt.
+Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre auf einem externen Server abgelegt.
 Die zu erwartende Gesamtgröße beträgt maximal xx GB.
 Zusätzlich werden alle Daten intern abgelegt unter ….
 
