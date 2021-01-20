@@ -94,10 +94,12 @@ Das Backup erfolgt 1mal wöchentlich.
 
 Zugriffssicherheit
 Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers
-Die Rechte werden über Benutzergruppen und Rollen vergeben.
-Es gibt die Benutzergruppen "Administrator", "Forschungsteilnehmer", "Arzt", "Study Nurse", "Medizinische Dokumentation" und "Lesend".
-Den Administratoren werden alle Rollen zugeteilt. Sie können Rechte vergeben, Daten wieder herstellen, Daten anlegen, bearbeiten und löschen.
-Forschungsteilnehmer 
+Einem Benutzer wird einer Benutzergruppen zugeordnet. Der Benutzergruppe werden Rollen zugewiesen. Und in den Rollen werden die Rechte der jeweiligen Benutzergruppe vergeben.
+Es gibt die Benutzergruppen "Administrator", "Forschungsteilnehmer", "Arzt", "Study_Nurse" und "lesend".
+Den Administratoren werden alle Rollen zugeteilt. Sie können Rechte vergeben, Daten wieder herstellen, Daten anlegen, bearbeiten und löschen, Auswertungen auf der Datenbank durchführen.
+Die Benutzergruppe Forschungsteilnehmer darf alle Formulare anlegen, bearbeiten und löschen und programmierte Auswertungen durchführen.
+Die Benutzergruppe Arzt darf auf alle
+Die Benutzergruppe Study_Nurse darf nur die Formulare ... anlegen, bearbeiten, löschen und lesen.
 (Beratung IT?)
 
 ### 3.3. Datendokumentation und Metadaten erstellen
