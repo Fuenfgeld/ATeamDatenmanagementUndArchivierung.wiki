@@ -10,20 +10,20 @@
 ***
 
 ### 1.Administrative Daten
-* Projekt ID:
+* Projekt ID: 0000000001
 * Projektname:
 * Projekttitel:
 
 
 ****Projektbeschreibung mit Datensatzbeschreibung
 
-Warum werden Daten erhoben ?
+Warum werden Daten erhoben ?: Die Daten wurden erhoben, um Behandlungen zu optimieren.
 Für wen nützlich ?
 Projektlaufzeit (Beginn/Ende)
 
 
 Forschungsförderer und –programm bzw. Eigenfinanzierung
-
+Die Forschung erfolgt in Eigenfinanzierung.
 
 
 
@@ -89,16 +89,16 @@ Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar 
 
 Datenerhaltung (inkl. Speicherung und Backup)
 Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.
-Das Backup erfolgt 1mal wöchentlich.
+Das Backup erfolgt täglich ab 21:00 Uhr (oder einmal wöchentlich).
 
 
 Zugriffssicherheit
 Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers
 Einem Benutzer wird einer Benutzergruppen zugeordnet. Der Benutzergruppe werden Rollen zugewiesen. Und in den Rollen werden die Rechte der jeweiligen Benutzergruppe vergeben.
 Es gibt die Benutzergruppen "Administrator", "Forschungsteilnehmer", "Arzt", "Study_Nurse" und "lesend".
-Den Administratoren werden alle Rollen zugeteilt. Sie können Rechte vergeben, Daten wieder herstellen, Daten anlegen, bearbeiten und löschen, Auswertungen auf der Datenbank durchführen.
+Den Administratoren werden alle Rollen zugeteilt. Sie können Rechte vergeben, Daten wieder herstellen, Daten anlegen, bearbeiten und löschen und Auswertungen auf der Datenbank durchführen.
 Die Benutzergruppe Forschungsteilnehmer darf alle Formulare anlegen, bearbeiten und löschen und programmierte Auswertungen durchführen.
-Die Benutzergruppe Arzt darf auf alle
+Die Benutzergruppe Arzt darf auf alle Formulare lesen.
 Die Benutzergruppe Study_Nurse darf nur die Formulare ... anlegen, bearbeiten, löschen und lesen.
 (Beratung IT?)
 
@@ -125,6 +125,3 @@ Langzeitarchivierung
 Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre auf einem externen Server abgelegt.
 Die zu erwartende Gesamtgröße beträgt maximal xx GB.
 Zusätzlich werden alle Daten intern abgelegt unter ….
-
-
-
