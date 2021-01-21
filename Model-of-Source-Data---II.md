@@ -53,4 +53,4 @@ The file supplies.csv contains data in the following disease datasets:
 
 
 To work with the source data provided as .csv files, these are loaded into a SQLite database using Python.
-[Learn about the background of the database implementation, chosen datatypes and constraints.](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data---III)
+### [Learn about the background of the database implementation, chosen datatypes and constraints.](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data---III)
