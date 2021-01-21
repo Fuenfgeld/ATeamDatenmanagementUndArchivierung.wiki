@@ -6,9 +6,9 @@ This wiki is used as documentation of our data management.
 
 ## Structure
 ### Administrative Documentation
-* [Data management plan](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan)
+* [Data Management Plan](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan)
 
 ### Technical Documentation
 _Including documentation of considerations and corner decisions within the project_
  
-* [Model of source data](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data)
+* [Model of Source Data](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data)
