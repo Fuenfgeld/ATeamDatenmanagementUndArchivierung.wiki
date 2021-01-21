@@ -1,3 +1,4 @@
+# Architecture of synthea .csv files
 The basis of this data science project are the synthia .csv files.
 Each of the eight diseases described in the [introduction](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Modell-der-Quelldaten) has a dataset with the following .csv files (modified from the [sythea wiki](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)):
 | File | Description |
