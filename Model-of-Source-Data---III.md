@@ -13,7 +13,7 @@ To ensure that all data from the .csv files of the different disease datasets ca
 2. Non-conservative primary keys including various attributes where no 'Id' attribute is specified.
 
 ### **Entity-relationship model in an UML-like notation** 
-_Primary keys are printed **bold**, foreign keys are printed _italic__
+Primary keys are printed **bold**, foreign keys are printed _italic_
 
 ![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/ER_model_of_source_data.svg)
 
