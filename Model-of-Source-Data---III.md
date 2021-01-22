@@ -8,9 +8,10 @@ For documentation purposes the tables in the source database have the prefix tb_
 The SQL script to create the tables and constraints as shown below can be found here: [`create_statements_source_db.sql`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/create_statements_source_db.sql)
 
 ## Overview on datatypes and constraints
-To ensure that all data from the .csv files of the different disease datasets can be inserted into the database, we take two measures:
+To ensure that all data from the .csv files of the different disease datasets can be inserted into the database, we take several measures:
 1. Introduction of the attribute DATASET_ORIGIN to ensure that data can be traced back to the originating disease dataset.
 2. Non-conservative primary keys including various attributes where no 'Id' attribute is specified.
+3. Introduction of an Id column for the observations and supplies data using an AUTO_INCREMENT function while inserting the data. This measure is needed, because the tables contain duplicate rows over all attributes in the allergy and the COVID-19 datasets and therefore interfere with the PRIMARY KEY constraint.
 
 ### **Entity-relationship model in an UML-like notation** 
 Primary keys are printed **bold**, foreign keys are printed _italic_
