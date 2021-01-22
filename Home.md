@@ -11,4 +11,4 @@ Dieses Wiki dient als Dokumentation unserer Datenverwaltung.
 ### Technische Dokumentation
 _Einschließlich Dokumentation von Überlegungen und Eckentscheidungen innerhalb des Projekts_
  
-* [Modell der Quelldaten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Modell-Quelldaten)
+* [Modell der Quelldaten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Modell-der-Quelldaten)
