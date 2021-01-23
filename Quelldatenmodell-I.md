@@ -13,4 +13,6 @@ Die Datenquelle des IMECOS Projektes besteht aus mehreren Datenätzen synthetisc
 
 Die Datenquelle wurde durch "[Synthea Patient Generator](https://github.com/synthetichealth/synthea)" erstellt.
 
-### Weitere Details unter [Quelldatenmodell II](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data---II)
+***
+
+Weitere Details unter [Quelldatenmodell II](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data---II)
