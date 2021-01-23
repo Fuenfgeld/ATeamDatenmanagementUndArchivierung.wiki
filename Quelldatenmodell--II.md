@@ -1,17 +1,17 @@
-# Architecture of synthea .csv files
-The basis of this data science project are the synthia .csv files.
-Each of the eight diseases described in the [introduction](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Modell-der-Quelldaten) has a dataset with the following .csv files (modified from the [sythea wiki](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)):
-| File | Description |
+# Architekture der synthetischen Patientendaten in den 'Synthea' *.csv files
+
+Grundlage von des IMECOS Prjektes sind die synthetischen Patientendaten ,die in den [Quell-CSV Dateien](https://drive.google.com/drive/folders/18ORGCmcBb2KDfpRzGVuBupcFR3Sm6LWw?usp=sharing) vorliegen. Zu jedem der [hier](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell-I) beschreibenen Erkrankungscluster liegende folgende *.csv- Dateien vor (modifiziert nach [sythea wiki](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)):
+| Datei | Beschreibung |
 |------|-------------|
-| `careplans.csv` | Patient care plan data, including goals. |
-| `conditions.csv` | Patient conditions or diagnoses. |
-| `devices.csv` | Patient-affixed permanent and semi-permanent devices. |
-| `disease.csv` | Spezifying data about the disease. |
-| `encounters.csv` | Patient encounter data. |
-| `imaging_studies.csv` | Patient imaging metadata. |
-| `immunizations.csv` | Patient immunization data. |
-| `medications.csv` | Patient medication data. |
-| `observations.csv` | Patient observations including vital signs and lab reports including clinical and wellbeing scores. |
+| `careplans.csv` | Patientenbezogene Pflegeplanung und - Ziele 
+| `conditions.csv` | Patientenbezogener Erkrankungszustand und Diagnosen
+| `devices.csv` | Patientenbezogene Medizinprodukte
+| `disease.csv` | Erkrankungsspezifikationen
+| `encounters.csv` | Fallbezogene Daten
+| `imaging_studies.csv` | Metadaten zu bildgebender Diagnostik
+| `immunizations.csv` | Patientenbezogene Impfdaten
+| `medications.csv` | Patientenbezogene Medikamentendaten
+| `observations.csv` | Patientenbezogene Messwerte wie Laborparameter und Vitalzeichen
 | `organizations.csv` | Provider organizations including hospitals and outpatient clinics. |
 | `patients.csv` | Patient master and demographic data. |
 | `payer_transitions.csv` | Payer Transition data (i.e. changes in health insurance). |
