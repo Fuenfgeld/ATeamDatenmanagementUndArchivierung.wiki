@@ -1,19 +1,10 @@
 ### Inhaltsverzeichnis
 1.    Administrative Daten :keine
-2.    Verantwortlichkeiten (Kontaktdaten):
-
-Name | Kontaktdaten
------- | ------
-Leonard Knegendorf   | [leonarad.knegendorf@master-bids.de](leonarad.knegendorf@master-bids.de)
-Carmen Haubold | [carmen.haubold@master-bids.de](carmen.haubold@master-bids.de)
-Felix Hans | Universitäts-Notfallzentrum <br> Sir-Hans-A-Krebs-Strasse <br> 79111 Freiburg<br> [felix.hans@master-bids.de](felix.hans@master-bids.de)
-
+2.    Verantwortlichkeiten (Kontaktdaten)
 3.    Datenmanagement    
-3.1    Datenerhebung (Daten generieren und bearbeiten)<br>
-3.1.1.  Die Datengrundlage dieses Projektes wird durch synthetische Patientendaten gestellt.    
-3.2    Datenspeicherung und Datenzugriff   
-3.2.1  Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die innerhalb des Google-Drive-Systems in einem geteilten Ordner abgelegt werden. Ein in Google-Colab erzeugter Code generiert aus diesen *.CSV Dateien eine Datenbank mit einzelnen Dataframes/Tabellen, die per eingebetteten SQL-Operatoren manipuliert werden.  Zugriff auf die Shared-Drive Funktionen erhalten die o.g. Mitglieder dieser Arbeitsgruppe sowie der Dozent.
-3.3    Datendokumentation und Metadaten erstellen
+3.1    Datenerhebung (Daten generieren und bearbeiten)    
+3.2    Datenspeicherung und Datenzugriff <br>
+3.3    Datendokumentation und Metadaten erstellen<br>
 3.4    Data Sharing
 
 ***
@@ -21,55 +12,55 @@ Felix Hans | Universitäts-Notfallzentrum <br> Sir-Hans-A-Krebs-Strasse <br> 791
 ### 1.Administrative Daten
 * Projekt ID: WS20-21-Ateam
 * Projektname:IMECOS
-* Projekttitel:
+* Projekttitel: Immunization impact on emergency visits and health care costs
 
 
 ****Projektbeschreibung mit Datensatzbeschreibung
 
-Warum werden Daten erhoben ?: Die Daten wurden erhoben, um Behandlungen zu optimieren.
-Für wen nützlich ?
-Projektlaufzeit (Beginn/Ende)
+Innerhalb des IMECOS-Projektes erfolgen  retrospektive Analysen synthetischer Patientendaten. Eine eigentliche Neuerhebung von Daten erfolgt nicht. Durch die Natur der Datengrundlage sind eine Einwilligung von Patient*innen zur Studienteilnahme oder ein Ethikvotum nicht erforderlich. Die vorliegenden Behandlungsdaten sollen auf folgende Hypothesen geprüft werden:
+> 1. Die Anzahl der Impfungen von Patienten korreliert negativ mit der Anzahl von notfallmäßigen Vorstellungen in einem Krankenhaus 
+> 2. Die kosten für Impfungen werden durch eingesparte Behandlungskosten im Notfallkontext aufgewogen (Impfkosten v.s. Kosten der Notfallbehandlung)
+> 3. Geimpfte Patienten zeichnen sich durch eine höhere Absicherung der insgesamt anfallenden Gesundheitskosten aus.
+
+Die Ergebnisse von IMECOS können Grundlage zukünftiger Impfempfehlungen und Aufklärungskampagnen sein. Motivation für Patient*innen soll hierbei eine neben der besseren primär-präventiven Wirkung von Impfungen auch die geringere Selbstbehaltquote von Gesundheitsausgaben sein. Die Überprüfung unserer Hypothesen hat so möglicherweise Nutzen für die breite Allgemeinbevölkerung.
+
+Projektlaufzeit (1/2021-2/2021)
 
 
-Forschungsförderer und –programm bzw. Eigenfinanzierung
-Die Forschung erfolgt in Eigenfinanzierung.
+## Forschungsförderer und –programm bzw. Eigenfinanzierung
+* Die Forschung erfolgt in Eigenfinanzierung.
 
-
-
-Projektleiter ICON
-
-
-Studienleiter (Principal Investigator), falls bekannt ORCID
-
-
-Zuständige Ethikkommission,
-Votum
-
-
-Relevante Policies (falls vorhanden)
+## Projektleiter: n.a.
+## Studienleiter n.a.
+## Zuständige Ethikkommission: n.a.
+## Relevante Policies (falls vorhanden)
 Research Data Policy:
+
 Richtlinien für das Management von Forschungsdaten
 Z.B. DIZ Geschäftsordnung/Nutzungsordnung
 Zu beachtende Vorgaben von Dritten, optional
 Geplantes Publikationsdatum / Zeitraum der Datenpublikation
 Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)
 Datum der Erstellung/Änderung DMP, Version
-<dd-mmm-yyyy, Version 1.0>
+<23-01-2021, Version 1.0>
+
 ### 2. Verantwortlichkeiten (Kontaktdaten)
 
-Rolle
-Name / Kontaktdaten
-Kommentar
-Forscher,
-DIZ, optional
-Datenmanager
+Name | Rolle | Kontaktdaten
+------ | ------
+Leonard Knegendorf  | Arzt | [leonarad.knegendorf@master-bids.de](leonarad.knegendorf@master-bids.de)
+Carmen Haubold | Dokumentarin |[carmen.haubold@master-bids.de](carmen.haubold@master-bids.de)
+Felix Hans | Arzt | Universitäts-Notfallzentrum <br> Sir-Hans-A-Krebs-Strasse <br> 79111 Freiburg<br> [felix.hans@master-bids.de](felix.hans@master-bids.de)
+
+Datenmanager: keine
 Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
-Externe Partner
+Externe Partner : keine
 
 
 ### 3.Datenmanagement
 
 ### 3.1. Datenerhebung (Daten generieren und bearbeiten)
+ Die Datengrundlage dieses Projektes wird durch synthetische Patientendaten gestellt.
 Beschreibung der zu erhebenden Forschungsdaten
 Voraussetzung: Einverständniserklärungen…
 Folgende Variablen werden erhoben:
@@ -86,6 +77,7 @@ Die Qualität der Daten wird überprüft auf … mittels …
 
 ### 3.2. Datenspeicherung und Datenzugriff
 
+Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die innerhalb des Google-Drive-Systems in einem geteilten Ordner abgelegt werden. Ein in Google-Colab erzeugter Code generiert aus diesen *.CSV Dateien eine Datenbank mit einzelnen Dataframes/Tabellen, die per eingebetteten SQL-Operatoren manipuliert werden.  Zugriff auf die Shared-Drive Funktionen erhalten die o.g. Mitglieder dieser Arbeitsgruppe sowie der Dozent.
 
 Datenorganisation inklusive Versionierung
 Die Ordnerstruktur ist hierarchisch klar organisiert.
@@ -93,8 +85,6 @@ Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonventi
 <Projektname>_<Datensatzname>_ID_Version
 
 Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.
-
-
 
 Datenerhaltung (inkl. Speicherung und Backup)
 Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.
