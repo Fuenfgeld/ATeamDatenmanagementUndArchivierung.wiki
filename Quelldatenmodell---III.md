@@ -1,11 +1,10 @@
-# Implementation of the database
+# Datenbank Implementierung
 
-The SQL code to create the database is developed as platform-independent as possible. Therefore, datatypes are preferably chosen after the ISO/IEC 9075:2016 SQL standard where applicable and the use of simplified datatypes specific for SQLite is renounced.
-Furthermore an implementation of indexes for each table is renounced in accordance with the standard (usually the database management system is creating and optimizing indexes automatically based on the contraints and data structure).
-For documentation purposes the tables in the source database have the prefix tb_, which stands for 'table'. This allows to use the original tablenames in another database with a differnet prefix when useful while having a unique tablename in the data documentation. 
+Die Entwicklung des SQL-Codes zur Implementierung der Datenbank (DB) erfolgte Plattform-unabhängig soweit möglich. Hierzu erfolgte die Auswahl nach dem   ISO/IEC 9075:2016 SQL-Standard und die Nutzung vereinfachter Datentypen, die SQLite-konform sind.
+Auf eine händische Generierung von Indizierungskommandos wurde verzichtet, da in den aktuellen SQL-Standards eine automatische Indizierung innerhalb des Datenbankmanagementsystems (DMS) vorgesehen ist. Zur Projekt-internen Dokumentation und Nachvollziehbarkeit wurden die Tablenn mit dem Präfix *tb_* versehen, als Abkürzung für "Tabelle". So können während der Datenanalyse die Originalnamen der ursprünglichen Tabellen in einer weiteren DB benutzt werden, ohne widersprüchliche Bezeichnungen nutzen zu müssen.
 
-## SQL Code
-The SQL script to create the tables and constraints as shown below can be found here: [`create_statements_source_db.sql`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/create_statements_source_db.sql)
+## SQL-Code
+Die SQL-Statements zur Erstellung der Tabellen und Schlüsselbeziehungen finden sind in folgender Datei: [`create_statements_source_db.sql`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/create_statements_source_db.sql)
 
 ## Overview on datatypes and constraints
 To ensure that all data from the .csv files of the different disease datasets can be inserted into the database, we take several measures:
