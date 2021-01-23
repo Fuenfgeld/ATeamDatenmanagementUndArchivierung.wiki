@@ -57,4 +57,4 @@ Zur Analyse und Matipulation der Daten erfolgte der Import der CSV-Dateien in ei
 
 ***
 
-### [Learn about the background of the database implementation, chosen datatypes and constraints.](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data---III)
+Weitere Details unter [Quelldatenmodell I](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell--I) und [Quelldatenmodell III](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell---III)
