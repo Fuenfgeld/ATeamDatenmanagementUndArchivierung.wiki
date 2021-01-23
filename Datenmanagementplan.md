@@ -1,5 +1,5 @@
-### Inhaltsverzeichnis
-1.    Administrative Daten :keine
+## Inhaltsverzeichnis
+1.    Administrative Daten
 2.    Verantwortlichkeiten (Kontaktdaten)
 3.    Datenmanagement    
 3.1    Datenerhebung (Daten generieren und bearbeiten)    
@@ -9,13 +9,13 @@
 
 ***
 
-### 1.Administrative Daten
+## 1. Administrative Daten
 * Projekt ID: WS20-21-Ateam
 * Projektname:IMECOS
 * Projekttitel: Immunization impact on emergency visits and health care costs
 
 
-****Projektbeschreibung mit Datensatzbeschreibung
+### Projektbeschreibung mit Datensatzbeschreibung
 
 Innerhalb des IMECOS-Projektes erfolgen  retrospektive Analysen synthetischer Patientendaten. Eine eigentliche Neuerhebung von Daten erfolgt nicht. Durch die Natur der Datengrundlage sind eine Einwilligung von Patient*innen zur Studienteilnahme oder ein Ethikvotum nicht erforderlich. Die vorliegenden Behandlungsdaten sollen auf folgende Hypothesen geprüft werden:
 > 1. Die Anzahl der Impfungen von Patienten korreliert negativ mit der Anzahl von notfallmäßigen Vorstellungen in einem Krankenhaus 
@@ -27,16 +27,16 @@ Die Ergebnisse von IMECOS können Grundlage zukünftiger Impfempfehlungen und Au
 Projektlaufzeit (1/2021-2/2021)
 
 
-## Forschungsförderer und –programm bzw. Eigenfinanzierung
+### Forschungsförderer und –programm bzw. Eigenfinanzierung
 * Die Forschung erfolgt in Eigenfinanzierung.
 
-## Projektleiter: n.a.
-## Studienleiter n.a.
-## Zuständige Ethikkommission: n.a.
-## Relevante Policies (falls vorhanden)
+### Projektleiter: n.a.
+### Studienleiter n.a.
+### Zuständige Ethikkommission: n.a.
+### Relevante Policies (falls vorhanden)
 Research Data Policy:
 
-Richtlinien für das Management von Forschungsdaten
+### Richtlinien für das Management von Forschungsdaten
 Z.B. DIZ Geschäftsordnung/Nutzungsordnung
 Zu beachtende Vorgaben von Dritten, optional
 Geplantes Publikationsdatum / Zeitraum der Datenpublikation
@@ -52,12 +52,12 @@ Leonard Knegendorf  | Arzt | [leonarad.knegendorf@master-bids.de](leonarad.knege
 Carmen Haubold | Dokumentarin |[carmen.haubold@master-bids.de](carmen.haubold@master-bids.de)
 Felix Hans | Arzt | Universitäts-Notfallzentrum <br> Sir-Hans-A-Krebs-Strasse <br> 79111 Freiburg<br> [felix.hans@master-bids.de](felix.hans@master-bids.de)
 
-Datenmanager: keine
+### Datenmanager: keine
 Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
 Externe Partner : keine
 
 
-### 3.Datenmanagement
+## 3.Datenmanagement
 
 ### 3.1. Datenerhebung (Daten generieren und bearbeiten)
  Die Datengrundlage dieses Projektes wird durch synthetische Patientendaten gestellt.
@@ -72,7 +72,7 @@ Transkription, Bereinigung, Anonymisierung
 Die statistische Analyse erfolgt mit …
 
 
-Maßnahmen zur Qualitätssicherung
+### Maßnahmen zur Qualitätssicherung
 Die Qualität der Daten wird überprüft auf … mittels …
 
 ### 3.2. Datenspeicherung und Datenzugriff
