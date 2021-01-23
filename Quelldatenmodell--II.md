@@ -1,4 +1,4 @@
-# Architekture der synthetischen Patientendaten in den 'Synthea' *.csv files
+# Architektur der 'Synthea' *.csv files
 
 Grundlage von des IMECOS Prjektes sind die synthetischen Patientendaten ,die in den [Quell-CSV Dateien](https://drive.google.com/drive/folders/18ORGCmcBb2KDfpRzGVuBupcFR3Sm6LWw?usp=sharing) vorliegen. Zu jedem der [hier](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell-I) beschreibenen Erkrankungscluster liegende folgende *.csv- Dateien vor (modifiziert nach [sythea wiki](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)):
 | Datei | Beschreibung |
@@ -12,15 +12,15 @@ Grundlage von des IMECOS Prjektes sind die synthetischen Patientendaten ,die in 
 | `immunizations.csv` | Patientenbezogene Impfdaten
 | `medications.csv` | Patientenbezogene Medikamentendaten
 | `observations.csv` | Patientenbezogene Messwerte wie Laborparameter und Vitalzeichen
-| `organizations.csv` | Provider organizations including hospitals and outpatient clinics. |
-| `patients.csv` | Patient master and demographic data. |
-| `payer_transitions.csv` | Payer Transition data (i.e. changes in health insurance). |
-| `payers.csv` | Payer organization data. |
-| `procedures.csv` | Patient procedure data including surgeries. |
-| `providers.csv` | Clinicians that provide patient care (either in hospital or e.g. general practitioners). |
-| `supplies.csv` | Supplies used in the provision of care. |
+| `organizations.csv` | Organisationsbezogene Daten zu Kliniken und Ambulanzen
+| `patients.csv` | Patientendaten Masterdatei
+| `payer_transitions.csv` | Versicherungsbezogene Patientendaten
+| `payers.csv` | Zahlungsbezogene Daten.
+| `procedures.csv` | Patientenbezogene Daten zu Operationen und Prozeduren
+| `providers.csv` | Arzt- und Krankenhaubezogene Registerdaten
+| `supplies.csv` | Verbrauchsmaterialen
 
-All files exist in every disease dataset but for some datasets specific files do not contain any data. Files containing data in every disease dataset are the following:
+Alle diese Datentabellen existieren für alle Aufgeführten Krankheiten genau je einmal, sind jedoch für einzelne Krankheiten leer. Für sämtliche Erkrankung existieren die folgenden *.csv Dateien: 
 - conditions.csv
 - devices.csv
 - encouters.csv
@@ -34,18 +34,20 @@ All files exist in every disease dataset but for some datasets specific files do
 - procedures.csv
 - providers.csv
 
-The file careplans.csv contains data in the following disease datasets:
-- Allergy
-- Asthma
-- Colorectal Cancer
-- COVID-19
-- Dermatitis
+***
 
-The file disease.csv contains data in the following disease dataset:
-- Allergy
+Die Datein 'careplans.csv' enthält nur für die folgenden Erkrankungen tatsächlich Daten:
+- [Allergie](https://drive.google.com/file/d/1xi-NAEPK_77Kkk21yXNUfPQOKxJld7cQ/view?usp=sharing)
+- [Asthma](https://drive.google.com/file/d/1-ahdWYTeWvtdZVD701dOyCfx4raP1rdW/view?usp=sharing)
+- [Kolonkarzinom](https://drive.google.com/file/d/1M9Gu-YKb2qDgHmA9JU1kWRQzfsGMJNll/view?usp=sharing)
+- [COVID-19](https://drive.google.com/file/d/1zPhZPIz5nZJgOr8RqkGFizg4MP0lZCdj/view?usp=sharing)
+- [Dermatitis](https://drive.google.com/file/d/1Fi5RO-KVEVmkhjMHETYNl78Soa53YxAt/view?usp=sharing)
+
+Die Datei 'disease.csv' enthält nur im Kontext der folgenden Erkrankung Daten:
+- [Allergie](https://drive.google.com/file/d/1KBBr3G6olOc9g5E0g07aMXmTcyB627NQ/view?usp=sharing)
 
 The file imaging_studies.csv contains data in the following disease dataset:
-- Allergy
+- [Allergie](https://drive.google.com/file/d/1KBBr3G6olOc9g5E0g07aMXmTcyB627NQ/view?usp=sharing)
 
 The file supplies.csv contains data in the following disease datasets:
 - Allergy
