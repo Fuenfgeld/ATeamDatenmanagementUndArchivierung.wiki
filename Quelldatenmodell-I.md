@@ -15,4 +15,4 @@ Die Datenquelle wurde durch "[Synthea Patient Generator](https://github.com/synt
 
 ***
 
-Weitere Details unter [Quelldatenmodell II](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell--II)
+Weitere Details unter [Quelldatenmodell II](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell--II) und [Quelldatenmodell III](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell---III)
