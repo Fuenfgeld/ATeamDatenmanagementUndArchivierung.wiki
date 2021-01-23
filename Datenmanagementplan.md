@@ -6,11 +6,11 @@ Name | Kontaktdaten
 ------ | ------
 Leonard Knegendorf   | [leonarad.knegendorf@master-bids.de](leonarad.knegendorf@master-bids.de)
 Carmen Haubold | [carmen.haubold@master-bids.de](carmen.haubold@master-bids.de)
-Felix Hans | Universitäts-Notfallzentrum, Sir-Hans-A-Krebs-Strasse, 79111 Freiburg, [felix.hans@master-bids.de](felix.hans@master-bids.de)
+Felix Hans | Universitäts-Notfallzentrum <br> Sir-Hans-A-Krebs-Strasse <br> 79111 Freiburg<br> [felix.hans@master-bids.de](felix.hans@master-bids.de)
 
 3.    Datenmanagement    
-3.1    Datenerhebung (Daten generieren und bearbeiten)
-3.1.1  Die Datengrundlage dieses Projektes wird durch synthetische Patientendaten gestellt.    
+3.1    Datenerhebung (Daten generieren und bearbeiten)<br>
+3.1.1.  Die Datengrundlage dieses Projektes wird durch synthetische Patientendaten gestellt.    
 3.2    Datenspeicherung und Datenzugriff   
 3.2.1  Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die innerhalb des Google-Drive-Systems in einem geteilten Ordner abgelegt werden. Ein in Google-Colab erzeugter Code generiert aus diesen *.CSV Dateien eine Datenbank mit einzelnen Dataframes/Tabellen, die per eingebetteten SQL-Operatoren manipuliert werden.  Zugriff auf die Shared-Drive Funktionen erhalten die o.g. Mitglieder dieser Arbeitsgruppe sowie der Dozent.
 3.3    Datendokumentation und Metadaten erstellen
@@ -19,8 +19,8 @@ Felix Hans | Universitäts-Notfallzentrum, Sir-Hans-A-Krebs-Strasse, 79111 Freib
 ***
 
 ### 1.Administrative Daten
-* Projekt ID: 0000000001
-* Projektname:
+* Projekt ID: WS20-21-Ateam
+* Projektname:IMECOS
 * Projekttitel:
 
 
