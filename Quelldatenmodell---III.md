@@ -1,19 +1,19 @@
 # Datenbank Implementierung
 
 Die Entwicklung des SQL-Codes zur Implementierung der Datenbank (DB) erfolgte Plattform-unabhängig soweit möglich. Hierzu erfolgte die Auswahl nach dem   ISO/IEC 9075:2016 SQL-Standard und die Nutzung vereinfachter Datentypen, die SQLite-konform sind.
-Auf eine händische Generierung von Indizierungskommandos wurde verzichtet, da in den aktuellen SQL-Standards eine automatische Indizierung innerhalb des Datenbankmanagementsystems (DMS) vorgesehen ist. Zur Projekt-internen Dokumentation und Nachvollziehbarkeit wurden die Tablenn mit dem Präfix *tb_* versehen, als Abkürzung für "Tabelle". So können während der Datenanalyse die Originalnamen der ursprünglichen Tabellen in einer weiteren DB benutzt werden, ohne widersprüchliche Bezeichnungen nutzen zu müssen.
+Auf eine händische Generierung von Indizierungskommandos wurde verzichtet, da in den aktuellen SQL-Standards eine automatische Indizierung innerhalb des Datenbankmanagementsystems (DMS) vorgesehen ist. Zur Projekt-internen Dokumentation und Nachvollziehbarkeit wurden die Tablenn mit dem Präfix 'tb_' versehen, als Abkürzung für "Tabelle". So können während der Datenanalyse die Originalnamen der ursprünglichen Tabellen in einer weiteren DB benutzt werden, ohne widersprüchliche Bezeichnungen nutzen zu müssen.
 
 ## SQL-Code
 Die SQL-Statements zur Erstellung der Tabellen und Schlüsselbeziehungen finden sind in folgender Datei: [`create_statements_source_db.sql`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/create_statements_source_db.sql)
 
-## Overview on datatypes and constraints
-To ensure that all data from the .csv files of the different disease datasets can be inserted into the database, we take several measures:
-1. Introduction of the attribute DATASET_ORIGIN to ensure that data can be traced back to the originating disease dataset.
+## Überblick Datentypen und Schlüsselbeziehungen
+Verschiedene Maßnahmen sollen sicherstellen, dass alle Daten der *.csv Dateien innerhalb der einzelnen Erkrankungs-Datencluster in die Datenbank eingetragen werden können: 
+1. In jede Tabelle wurde das Attribut 'DATASET_ORIGIN' eingefügt, um die Nachvollziehbarkeit und Zuordnung zur Quell-Semantik zu ermöglichen.
 2. Non-conservative primary keys including various attributes where no 'Id' attribute is specified.
-3. Introduction of an Id column for the observations and supplies data using an AUTO_INCREMENT function while inserting the data. This measure is needed, because the tables contain duplicate rows over all attributes in the allergy and the COVID-19 datasets and therefore interfere with the PRIMARY KEY constraint.
+3. Beim Import der Daten in die 'ID'-Spalte der Tabellen 'observations' und 'supplies' wurde AUTO_INCREMENT-Funktion benutzt. Dies war notwendig, da in den Tabellen 'allergy' und 'COVID-19' Zeilen als Duplikate vorlagen, die gegen 'UNIQUE/PRIARY KEY constraint' Regel verstoßen hätten.
 
-### **Entity-relationship model in an UML-like notation** 
-Primary keys are printed **bold**, foreign keys are printed _italic_
+### **Entity-relationship model in UML-like Notation** 
+Die Primärschlüssel sind in **Fettschrift**, die Fremdschlüssel in _kursiv_ dargestellt.
 
 ![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/ER_model_of_source_data.svg)
 
