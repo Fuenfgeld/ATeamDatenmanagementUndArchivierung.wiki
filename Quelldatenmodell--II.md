@@ -44,7 +44,7 @@ Die Datein 'careplans.csv' enthält nur für die folgenden Erkrankungen tatsäch
 - [Dermatitis](https://drive.google.com/file/d/1Fi5RO-KVEVmkhjMHETYNl78Soa53YxAt/view?usp=sharing)
 
 Die Datei 'disease.csv' enthält nur im Kontext der folgenden Erkrankung Daten:
-- [Allergie](https://drive.google.com/file/d/1KBBr3G6olOc9g5E0g07aMXmTcyB627NQ/view?usp=sharing)
+- [Allergie](https://drive.google.com/file/d/1KBBr3G6olOc9g5E0g07aMXmTcyB627NQ/view?usp=sharing){:target="_blank"}
 
 The file imaging_studies.csv contains data in the following disease dataset:
 - [Allergie](https://drive.google.com/file/d/1KBBr3G6olOc9g5E0g07aMXmTcyB627NQ/view?usp=sharing)
