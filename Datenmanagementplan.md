@@ -47,7 +47,7 @@ Datum der Erstellung/Änderung DMP, Version
 ### 2. Verantwortlichkeiten (Kontaktdaten)
 
 Name | Rolle | Kontaktdaten
------- | ------
+------ | ------ | ------
 Leonard Knegendorf  | Arzt | [leonarad.knegendorf@master-bids.de](leonarad.knegendorf@master-bids.de)
 Carmen Haubold | Dokumentarin |[carmen.haubold@master-bids.de](carmen.haubold@master-bids.de)
 Felix Hans | Arzt | Universitäts-Notfallzentrum <br> Sir-Hans-A-Krebs-Strasse <br> 79111 Freiburg<br> [felix.hans@master-bids.de](felix.hans@master-bids.de)
