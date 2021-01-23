@@ -20,7 +20,7 @@ Grundlage von des IMECOS Prjektes sind die synthetischen Patientendaten ,die in 
 | `providers.csv` | Arzt- und Krankenhaubezogene Registerdaten
 | `supplies.csv` | Verbrauchsmaterialen
 
-Alle diese Datentabellen existieren für alle Aufgeführten Krankheiten genau je einmal, sind jedoch für einzelne Krankheiten leer. Für sämtliche Erkrankung existieren die folgenden *.csv Dateien: 
+Alle diese Datentabellen existieren für alle aufgeführten Krankheiten genau je einmal, sind jedoch für einzelne Krankheiten leer. Für sämtliche Erkrankung existieren die folgenden *.csv Dateien: 
 - conditions.csv
 - devices.csv
 - encouters.csv
@@ -46,13 +46,15 @@ Die Datein 'careplans.csv' enthält nur für die folgenden Erkrankungen tatsäch
 Die Datei 'disease.csv' enthält nur im Kontext der folgenden Erkrankung Daten:
 - [Allergie](https://drive.google.com/file/d/1KBBr3G6olOc9g5E0g07aMXmTcyB627NQ/view?usp=sharing){:target="_blank"}
 
-The file imaging_studies.csv contains data in the following disease dataset:
-- [Allergie](https://drive.google.com/file/d/1KBBr3G6olOc9g5E0g07aMXmTcyB627NQ/view?usp=sharing)
+Die Datei 'imaging_studies.csv' enthält nur im Kontext der folgenden Erkrankung Daten:
+- [Allergie](https://drive.google.com/file/d/1v0qYrC7bgZr34FmIBuETPnF5lM_RCSBX/view?usp=sharing)
 
-The file supplies.csv contains data in the following disease datasets:
-- Allergy
-- COVID-19
+Die Datei 'supplies.csv' enthält nur im Kontext der folgenden Erkrankung Daten:
+- [Allergie](https://drive.google.com/file/d/1I1WGqSr-1_bLN8Mh4dW1sZx64Pw76Ziu/view?usp=sharing)
+- [COVID-19](https://drive.google.com/file/d/1MAU6b9HZAfIjU6mSWN0Md6rW905iV2t8/view?usp=sharing)
 
+Zur Analyse und Matipulation der Daten erfolgte der Import der CSV-Dateien in eine SQLite-Datenbank über ein [Python Script](source_database_implementation.py)
 
-To work with the source data provided as .csv files, these are loaded into a SQLite database using Python.
+***
+
 ### [Learn about the background of the database implementation, chosen datatypes and constraints.](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data---III)
