@@ -9,8 +9,8 @@ Die SQL-Statements zur Erstellung der Tabellen und Schlüsselbeziehungen finden 
 ## Überblick Datentypen und Schlüsselbeziehungen
 Verschiedene Maßnahmen sollen sicherstellen, dass alle Daten der *.csv Dateien innerhalb der einzelnen Erkrankungs-Datencluster in die Datenbank eingetragen werden können: 
 1. In jede Tabelle wurde das Attribut 'DATASET_ORIGIN' eingefügt, um die Nachvollziehbarkeit und Zuordnung zur Quell-Semantik zu ermöglichen.
-2. Non-conservative primary keys including various attributes where no 'Id' attribute is specified.
-3. Beim Import der Daten in die 'ID'-Spalte der Tabellen 'observations' und 'supplies' wurde AUTO_INCREMENT-Funktion benutzt. Dies war notwendig, da in den Tabellen 'allergy' und 'COVID-19' Zeilen als Duplikate vorlagen, die gegen 'UNIQUE/PRIARY KEY constraint' Regel verstoßen hätten.
+2. Die Primärschlüssel wurden nicht-konservativ gewählt und enthalten viele Attribute, wenn kein 'Id'-Attribut existiert.
+3. Beim Import der Daten in die 'Id'-Spalte der Tabellen 'observations' und 'supplies' wurde eine AUTOINCREMENT-Funktion benutzt. Dies war notwendig, da in den Datensets 'allergy' und 'COVID-19' bei diesen Tabellen Zeilen als Duplikate vorlagen, die entsprechend gegen 'UNIQUE/PRIMARY KEY constraints' verstoßen hätten.
 
 ### **Entity-relationship model in UML-like Notation** 
 Die Primärschlüssel sind in **Fettschrift**, die Fremdschlüssel in _kursiv_ dargestellt.
