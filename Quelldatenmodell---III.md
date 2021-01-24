@@ -12,13 +12,13 @@ Verschiedene Maßnahmen sollen sicherstellen, dass alle Daten der *.csv Dateien 
 2. Die Primärschlüssel wurden nicht-konservativ gewählt und enthalten viele Attribute, wenn kein 'Id'-Attribut existiert.
 3. Beim Import der Daten in die 'Id'-Spalte der Tabellen 'observations' und 'supplies' wurde eine AUTOINCREMENT-Funktion benutzt. Dies war notwendig, da in den Datensets 'allergy' und 'COVID-19' bei diesen Tabellen Zeilen als Duplikate vorlagen, die entsprechend gegen 'UNIQUE/PRIMARY KEY constraints' verstoßen hätten.
 
-### **Entity-relationship model in UML-like Notation** 
+### **Entity-relationship Modell angelehnt an die UML-Notation** 
 Die Primärschlüssel sind in **Fettschrift**, die Fremdschlüssel in _kursiv_ dargestellt.
 
 ![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/ER_model_of_source_data.svg)
 
-## Detailed information on the database tables
-Learn more about the database tables by clicking the respective link:
+## Detaillierte Information über die einzelnen Tabellen
+Weitere Informationen über die einzelnen Tabellen der Datenbank:
 - [tb_careplans](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data---tb_careplans)
 - [tb_conditions](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data---tb_conditions)
 - [tb_devices](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data---tb_devices)
