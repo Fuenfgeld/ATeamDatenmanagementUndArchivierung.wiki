@@ -1,6 +1,6 @@
 # Architektur der 'Synthea' *.csv files
 
-Grundlage von des IMECOS Prjektes sind die synthetischen Patientendaten ,die in den [Quell-CSV Dateien](https://drive.google.com/drive/folders/18ORGCmcBb2KDfpRzGVuBupcFR3Sm6LWw?usp=sharing) vorliegen. Zu jedem der [hier](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell-I) beschreibenen Erkrankungscluster liegende folgende *.csv- Dateien vor (modifiziert nach [sythea wiki](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)):
+Grundlage des IMECOS Prjektes sind die synthetischen Patientendaten, die in den [Quell-CSV Dateien](https://drive.google.com/drive/folders/18ORGCmcBb2KDfpRzGVuBupcFR3Sm6LWw?usp=sharing) vorliegen. Zu jedem der [hier](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell-I) beschriebenen Erkrankungscluster liegende folgende *.csv- Dateien vor (modifiziert nach [sythea wiki](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)):
 | Datei | Beschreibung |
 |------|-------------|
 | `careplans.csv` | Patientenbezogene Pflegeplanung und - Ziele 
@@ -36,7 +36,7 @@ Alle diese Datentabellen existieren für alle aufgeführten Krankheiten genau je
 
 ***
 
-Die Datein 'careplans.csv' enthält nur für die folgenden Erkrankungen tatsächlich Daten:
+Die Datei 'careplans.csv' enthält nur für die folgenden Erkrankungen tatsächlich Daten:
 - [Allergie](https://drive.google.com/file/d/1xi-NAEPK_77Kkk21yXNUfPQOKxJld7cQ/view?usp=sharing)
 - [Asthma](https://drive.google.com/file/d/1-ahdWYTeWvtdZVD701dOyCfx4raP1rdW/view?usp=sharing)
 - [Kolonkarzinom](https://drive.google.com/file/d/1M9Gu-YKb2qDgHmA9JU1kWRQzfsGMJNll/view?usp=sharing)
@@ -57,4 +57,4 @@ Zur Analyse und Manipulation der Daten erfolgte der Import der CSV-Dateien in ei
 
 ***
 
-Weitere Details unter [Quelldatenmodell I](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell--I) und [Quelldatenmodell III](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell---III)
+Weitere Details unter [Quelldatenmodell I](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell-I) und [Quelldatenmodell III](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell---III)
