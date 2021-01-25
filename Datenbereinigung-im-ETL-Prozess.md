@@ -15,7 +15,7 @@ Im einzelnen wurden folgende Fragestellungen bearbeitet:
 - How is tb_encounters.TOTAL_CLAIM calculated? (Issue [#15](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/issues/15))
 - Is Id UNIQUE in tb_payers over different datasets? (Issue [#30](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/issues/30))
 
-Um die Nachvollziehbarkeit der getroffenen Entscheidungen in ausführbarem Code zu gewährleisten, wurde eine Funktion definiert, um sich die Ergebnisse der Abfrage, die zur Bearbeitung der entsprechenden Issues genutzt wurde, in das [Colabbook Masterfile](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/branch_leo/IMECOS_master.ipynb) eingefügt. Die Implementierung dieser Dokumentationsfunktion ist in einer separaten .py-Datei abgelegt und [hier](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/branch_leo/data_clearing_SQL_queries.py) zu finden.
+Um die Nachvollziehbarkeit der getroffenen Entscheidungen in ausführbarem Code zu gewährleisten, wurde eine Funktion definiert, um sich die Ergebnisse der Abfrage, die zur Bearbeitung der entsprechenden Issues genutzt wurde, in das [Colabbook Masterfile](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb) eingefügt. Die Implementierung dieser Dokumentationsfunktion ist in einer separaten .py-Datei abgelegt und [hier](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/data_clearing_SQL_queries.py) zu finden.
 
 ## 2. Identifikation der Forschungsdatenbasis
 Folgende Tabellen aus der Quelldatenbank wurden als relevant für die Forschungsfrage erachtet:
