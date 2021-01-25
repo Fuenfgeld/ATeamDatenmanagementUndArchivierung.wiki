@@ -23,7 +23,7 @@ Folgende Tabellen aus der Quelldatenbank wurden als relevant für die Forschungs
 * tb_encounters (innerhalb der zentralen Tabelle) -> Zentrale Datenbasis zu einem der Studienendpunkte.
 * tb_conditions (innerhalb der zentralen Tabelle) -> Unter Umständen für eine spezifischere Klassifikation von Aufnahmen in Notfall/Routine notwendig.
 * tb_payers (als Satellitentabelle) -> Versicherungs-Stammdaten, nur Namen relevant.
-* tb_payer_transitions (innerhalb der zentralen Tabelle) -> Zur eindeutigen Zuordnung, welche Versicherung welcher Aufnahme zugordnet ist.
+* tb_payer_transitions (innerhalb der zentralen Tabelle) -> Zur eindeutigen Zuordnung, welcher Patient welcher Versicherung zugordnet ist, unabhängig vn einer konkreten Aufnahme.
 * tb_immunizations (innerhalb der zentralen Tabelle) -> Zentrale Datenbasis zu einem der Studienendpunkte.
 * tb_procedures (innerhalb der zentralen Tabelle) -> Verursacht spezifische Kosten im Zusammenhand mit einer Behandlung.
 * tb_medications (innerhalb der zentralen Tabelle) -> Verursacht spezifische Kosten im Zusammenhand mit einer Behandlung.
@@ -32,7 +32,7 @@ Folgende Tabellen aus der Quelldatenbank wurden als relevant für die Forschungs
 ## 3. Abhängigkeiten innerhalb der Forschungsdatenbasis
 Folgende (mögliche) Abhängigkeiten konnten identifiziert werden:
 * In jeder Tabelle werden SNOMED_CT Codes verwendet, diese bedingen die jeweilige zugehörige Beschreibung (CODE -> DESCRIPTION).
-* Die Versicherung, welche eine Aufnahme zahlt, ist vom Zeitpunkt dieser Aufnahme abhängig. Die jeweils für einen Patienten gültige Versicherung ist in Abhängigkeit vom Jahr in der Tabelle tb_payer_transitions definiert. Die Coverage durch die Versicherung ist hier von der Versicherung abhängig.
+* Die Versicherung, welche eine Aufnahme zahlt, ist direkt als Fremdschlüssel in der Tabelle Encounters enthalten. Die jeweils für einen Patienten gültige Versicherung ist in Abhängigkeit vom Jahr in der Tabelle tb_payer_transitions definiert. Die Coverage durch die Versicherung ist hier von den einzelnen Versicherungsdaten abhängig, nicht jedoch vom Patienten. Unter Umständen bestehen Unterschiede, ob der Versicherung des Ownership "Self" oder "Resident" zugeordnet ist.
 * Die Attribute HEALTHCARE_EXPENSES und HEALTHCARE_COVERAGE in tb_patients sind allgemeine dem Patienten zugeordnete Werte, die nicht direkt von der Mitgliedschaft innerhalb einer Versicherung zu einem bestimmten Zeitpunkt abhängen.
 * Der Status eines Encounters in Bezug auf die Klassifikation von Aufnahmen in Notfall/Routine erfolgt über das Attribut ENCOUNTERCLASS. Unter Umständen wird, falls für die Beantwortung der Forschungsfragen als sinnvoll erachtet, eine eigene Klassifikation unter Definition von bestimmten CONDITINOS vorgenommen. Hier würden die SNOMED_CT Codes innerhalb von tb_conditions die Klassifikation des Encounters bedingen.
 
