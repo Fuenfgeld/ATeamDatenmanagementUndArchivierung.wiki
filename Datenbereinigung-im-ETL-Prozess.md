@@ -39,3 +39,7 @@ Folgende (mögliche) Abhängigkeiten konnten identifiziert werden:
 ## 4. Durchgeführte Transformationsschritte
 Innerhalb der ausgewählten Daten existieren drei verschiedene Datentypen zu Zeitangaben. Da die Abhängigkeit der Versicherung lediglich über das Jahr besteht und weitere zeitliche Zusammenhänge innerhalb der klinischen Verläufe nicht Gegenstand der Studie sind, werden alle Zeitangaben lediglich auf die Angabe des Jahres reduziert. Eine genaue Zuordnung von Impfungen oder Conditions ist weiterhin über die Fremdschlüsselbeziehungen zu tb_patients / tb_encounters möglich.
 Da die Geldwerte HEALTHCARE_EXPENSES und HEALTHCARE_COVERAGE in tb_patients nicht von anderen Daten innerhalb des Forschunsdatensets abhängen (siehe 3), werden diese zu einer COVERAGE-EXPENSES-RATIO, also als Wert zwischen 0 und 1 transformiert, sodass während der weiteren Datenanalyse keine Berechnung erfolgen muss. Die Krankheitskosten von einzelnen Aufenthalten werden in der Folge aus den Tabellen tb_encounters, tb_immunizations, tb_procedures und tb_medications berechnet, hierfür ist ein Zugriff aus die Rohdaten aus der tb_patients-Tabelle also nicht notwendig. 
+
+## ETL-Codes:
+[ETL_create_view](tools/ETL_create_view_central.sql) <br>
+[ETL_process](tools/ETL_process.py)
