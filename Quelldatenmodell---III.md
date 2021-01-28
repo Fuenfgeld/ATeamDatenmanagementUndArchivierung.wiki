@@ -15,7 +15,7 @@ Verschiedene Maßnahmen sollen sicherstellen, dass alle Daten der *.csv Dateien 
 ### **Entity-relationship Modell angelehnt an die UML-Notation** 
 Die Primärschlüssel sind in **Fettschrift**, die Fremdschlüssel in _kursiv_ dargestellt.
 
-![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/ER_model_of_source_data.svg)
+![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/docs/ER_model_of_source_data.svg)
 
 ## Detaillierte Information über die einzelnen Tabellen
 Weitere Informationen über die einzelnen Tabellen der Datenbank:
