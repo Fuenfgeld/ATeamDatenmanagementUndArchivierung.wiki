@@ -1,4 +1,4 @@
-## Tabellen name (Stern Schemas)
+## Tabellen name (Stern-Schema)
 | Spalten Name| Typ | Beschreibung| QuellDatenbank | Quelltabelle| QuellSpalte|
 |-------------- |-----|--------------|-----------------|-------------|------------|
 | Id| NVARCHAR| eindeutige Nummer|  SourceDB| encounters| Id|
