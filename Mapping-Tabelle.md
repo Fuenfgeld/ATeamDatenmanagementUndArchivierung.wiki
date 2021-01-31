@@ -11,7 +11,7 @@
 | END_YEAR| TIMESTAMP| Entlasszeitpunkt (Jahr)*|  SourceDB| encounters| neu*|
 | OWNERSHIP| NVARCHAR| Verantwortung für den Patienten|  SourceDB| payer_transitions| OWNERSHIP|
 | ENCOUNTERCLASS| NVARCHAR| Besuchskategorie|  SourceDB| encounters| ENCOUNTERCLASS|
-| encounter_CODE| NVARCHAR| Code des Aufnahmegrundes|  SourceDB| encounters| CODE|
+| CODE| NVARCHAR| Code des Aufnahmegrundes|  SourceDB| encounters| CODE|
 | DESCRIPTION| NVARCHAR| Aufnahmegrund|  SourceDB| encounters| DESCRIPTION|
 | REASONCODE| NVARCHAR| Code der Ursache|  SourceDB| encounters| REASONCODE|
 | REASONDESCRIPTION| NVARCHAR| Ursache|  SourceDB| encounters| REASONDESCRIPTIONCODE|
@@ -48,7 +48,8 @@
 | payer_START_YEAR| INTEGER| Beginn eines Zahlungsüberganges|  SourceDB| payer_transitions| START_YEAR|
 | payer_END_YEAR| INTEGER| Ende eines Zahlungsüberganges|  SourceDB| payer_transitions| END_YEAR|
 | payer_OWNERSHIP| NVARCHAR| Verantwortung für den Patienten|  SourceDB| payer_transitions| OWNERSHIP|
-| encounter_DESCRIPTION| | |  SourceDB| immunizations| |
+| encounter_CODE| NVARCHAR| Code des Aufnahmegrundes|  SourceDB| immunizations| CODE|
+| encounter_DESCRIPTION| NVARCHAR| Aufnahmegrund|  SourceDB| immunizations| DESCRIPTION|
 | encounter_REASONCODE| | |  SourceDB| immunizations| |
 | encounter_REASONDESCRIPTION| | |  SourceDB| immunizations| |
 | condition_START| | |  SourceDB| immunizations| |
