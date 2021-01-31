@@ -1,5 +1,5 @@
 ## Tabellenname (Stern-Schema)
-| Spaltenname| Typ | Beschreibung| Quelldatenbank | Quelltabelle| Quellspalte|
+| Spaltenname| Datentyp | Beschreibung| Quelldatenbank | Quelltabelle| Quellspalte|
 |-------------- |-----|--------------|-----------------|-------------|------------|
 | Id| NVARCHAR| eindeutige Nummer|  SourceDB| encounters| Id|
 | DATASET_ORIGIN| NVARCHAR| *|  SourceDB| neu*| DATASET_ORIGIN|
@@ -33,3 +33,9 @@
 | medication_REASONCODE| NVARCHAR| Code zum Grund der Medikamentengabe|  SourceDB| medications| REASONCODE|
 | medication_REASONDESCRIPTION| NVARCHAR| Grund der Medikamentengabe|  SourceDB| medications| REASONDESCRIPTION|
 | BASE_ENCOUNTER_COST| NUMERIC| Grundkosten der Behandlung|  SourceDB| encounters| BASE_ENCOUNTER_COST|
+| BASE_IMMUNIZATION_COST| NUMERIC| Grundkosten der Impfungen|  SourceDB| immunizations| BASE_COST|
+| BASE_PROCEDURE_COST| NUMERIC| Grundkosten der Prozeduren|  SourceDB| procedure| BASE_COST|
+| BASE_MEDICATION_COST| NUMERIC| Grundkosten der Medikamente|  SourceDB| medications| BASE_COST|
+| medication_PAYER_COVERAGE| NUMERIC| Zahlungsdeckung|  SourceDB| medications| PAYER_COVERAGE|
+| medication_DISPENSES| INTEGER| Dosierung der Medikamente|  SourceDB| medications| DISPENSES|
+| medications_TOTALCOST| NUMERIC| Gesamtkosten der Medikamente|  SourceDB| immunizations| TOTALCOST|
