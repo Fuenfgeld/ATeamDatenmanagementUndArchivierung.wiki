@@ -50,13 +50,13 @@
 | payer_OWNERSHIP| NVARCHAR| Verantwortung für den Patienten|  SourceDB| payer_transitions| OWNERSHIP|
 | encounter_CODE| NVARCHAR| Code des Aufnahmegrundes|  SourceDB| immunizations| CODE|
 | encounter_DESCRIPTION| NVARCHAR| Aufnahmegrund|  SourceDB| immunizations| DESCRIPTION|
-| encounter_REASONCODE| | |  SourceDB| immunizations| |
-| encounter_REASONDESCRIPTION| | |  SourceDB| immunizations| |
-| condition_START| | |  SourceDB| immunizations| |
-| condition_STOP| | |  SourceDB| immunizations| |
-| condition_CODE| | |  SourceDB| immunizations| |
-| condition_DESCRIPTION| | |  SourceDB| immunizations| |
-| immunization_DATE| | |  SourceDB| immunizations| |
+| encounter_REASONCODE| NVARCHAR| Code der Ursache|  SourceDB| encounters| REASONCODE|
+| encounter_REASONDESCRIPTION| NVARCHAR| Ursache|  SourceDB| encounters| 
+| condition_START| DATE| |  SourceDB| conditions| START|
+| condition_STOP| DATE| |  SourceDB| conditions| STOP|
+| condition_CODE| NVARCHAR| Code der Hauptdiagnose|  SourceDB| conditions| CODE|
+| condition_DESCRIPTION| NVARCHAR| Beschreibung der Hauptediagnose|  SourceDB| conditions| DESCRIPTION|
+| immunization_DATE| TIMESTAMP| |  SourceDB| immunizations| |
 | immunization_CODE| | |  SourceDB| immunizations| |
 | immunization_DESCRIPTION| | |  SourceDB| immunizations| |
 | procedure_DATE| | |  SourceDB| procedures| |
