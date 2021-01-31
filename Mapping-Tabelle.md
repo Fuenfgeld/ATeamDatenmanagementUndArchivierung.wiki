@@ -51,7 +51,7 @@
 | encounter_CODE| NVARCHAR| Code des Aufnahmegrundes|  SourceDB| immunizations| CODE|
 | encounter_DESCRIPTION| NVARCHAR| Aufnahmegrund|  SourceDB| immunizations| DESCRIPTION|
 | encounter_REASONCODE| NVARCHAR| Code der Ursache|  SourceDB| encounters| REASONCODE|
-| encounter_REASONDESCRIPTION| NVARCHAR| Ursache|  SourceDB| encounters| 
+| encounter_REASONDESCRIPTION| NVARCHAR| Ursache|  SourceDB| encounters| REASONDESCRIPTION|
 | condition_START| DATE| |  SourceDB| conditions| START|
 | condition_STOP| DATE| |  SourceDB| conditions| STOP|
 | condition_CODE| NVARCHAR| Code der Hauptdiagnose|  SourceDB| conditions| CODE|
