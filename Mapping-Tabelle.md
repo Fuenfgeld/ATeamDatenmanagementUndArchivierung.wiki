@@ -52,15 +52,15 @@
 | encounter_DESCRIPTION| NVARCHAR| Aufnahmegrund|  SourceDB| immunizations| DESCRIPTION|
 | encounter_REASONCODE| NVARCHAR| Code der Ursache|  SourceDB| encounters| REASONCODE|
 | encounter_REASONDESCRIPTION| NVARCHAR| Ursache|  SourceDB| encounters| REASONDESCRIPTION|
-| condition_START| DATE| |  SourceDB| conditions| START|
-| condition_STOP| DATE| |  SourceDB| conditions| STOP|
+| condition_START| DATE| Beginn der Konditionenen|  SourceDB| conditions| START|
+| condition_STOP| DATE| Ende der Konditionen|  SourceDB| conditions| STOP|
 | condition_CODE| NVARCHAR| Code der Hauptdiagnose|  SourceDB| conditions| CODE|
 | condition_DESCRIPTION| NVARCHAR| Beschreibung der Hauptediagnose|  SourceDB| conditions| DESCRIPTION|
-| immunization_DATE| TIMESTAMP| |  SourceDB| immunizations| |
-| immunization_CODE| | |  SourceDB| immunizations| |
-| immunization_DESCRIPTION| | |  SourceDB| immunizations| |
-| procedure_DATE| | |  SourceDB| procedures| |
-| procedure_CODE| | |  SourceDB| procedures| |
-| procedure_DESCRIPTION| | |  SourceDB| procedures| |
-| procedure_REASONCODE| | |  SourceDB| procedures| |
-| procedure_REASONDESCRIPTION| | |  SourceDB| procedures| |
+| immunization_DATE| TIMESTAMP| |  SourceDB| immunizations| DATE|
+| immunization_CODE| NVARCHAR| |  SourceDB| immunizations| CODE|
+| immunization_DESCRIPTION| NVARCHAR| |  SourceDB| immunizations| DESCRIPTION|
+| procedure_DATE| TIMESTAMP| |  SourceDB| procedures| DATE|
+| procedure_CODE| NVARCHAR| |  SourceDB| procedures| CODE|
+| procedure_DESCRIPTION| NVARCHAR| |  SourceDB| procedures| DESCRIPTION|
+| procedure_REASONCODE| NVARCHAR| |  SourceDB| procedures| REASONCODE|
+| procedure_REASONDESCRIPTION| NVARCHAR| |  SourceDB| procedures| REASONDESCRIPTION|
