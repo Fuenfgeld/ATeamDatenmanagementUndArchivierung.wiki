@@ -1,5 +1,5 @@
 ## Tabellenname (Stern-Schema)
-| Spalten Name| Typ | Beschreibung| QuellDatenbank | Quelltabelle| QuellSpalte|
+| Spaltenname| Typ | Beschreibung| Quelldatenbank | Quelltabelle| Quellspalte|
 |-------------- |-----|--------------|-----------------|-------------|------------|
 | Id| NVARCHAR| eindeutige Nummer|  SourceDB| encounters| Id|
 | DATASET_ORIGIN| NVARCHAR| *|  SourceDB| neu*| DATASET_ORIGIN|
