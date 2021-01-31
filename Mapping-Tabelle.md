@@ -42,7 +42,7 @@
 | Id| NVARCHAR| eindeutige ID der Impfungen|  SourceDB| immunizations| neu*|
 | DATASET_ORIGIN| NVARCHAR| *|  SourceDB| immunizations| DATASET_ORIGIN|
 | encounter_DATE| DATE| Datum der Gabe der Impfung|  SourceDB| immunizations| DATE|
-| encounter_STOP| TIMESTAMP| Enddatum des Aufenthalts |  SourceDB| immunizations| |
+| encounter_STOP| TIMESTAMP| Enddatum des Aufenthalts |  SourceDB| immunizations| STOP|
 | PATIENT_Id| NVARCHAR| eindeutige Nummer zur Identifizierung eines Patienten|  SourceDB| immunizations| PATIENT_ID|
 | PAYER_Id| NVARCHAR| eindeutige ID zur Identifizierung eines Zahlers|  SourceDB| encounters| PAYER_ID|
 | payer_START_YEAR| INTEGER| Beginn eines Zahlungsüberganges|  SourceDB| payer_transitions| START_YEAR|
