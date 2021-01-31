@@ -14,4 +14,12 @@
 | CODE| NVARCHAR| Code des Aufnahmegrundes|  SourceDB| encounters| CODE|
 | DESCRIPTION| NVARCHAR| Aufnahmegrund|  SourceDB| encounters| DESCRIPTION|
 | REASONCODE| NVARCHAR| Code der Ursache|  SourceDB| encounters| REASONCODE|
-| REASONDESCRIPTION| NVARCHAR| Ursache|  SourceDB| encounters| Code|
+| REASONDESCRIPTION| NVARCHAR| Ursache|  SourceDB| encounters| REASONDESCRIPTIONCODE|
+| START| DATE| Beginn|  SourceDB| conditions| START|
+| STOP| DATE| Stopp|  SourceDB| conditions| STOP|
+| CODE| NVARCHAR| Code der Hauptdiagnose|  SourceDB| conditions| CODE|
+| DESCRIPTION| NVARCHAR| Hauptdiagnose|  SourceDB| conditions| DESCRIPTION|
+| DATE| TIMESTAMP| Datum der Gabe der Impfung|  SourceDB| immunizations| DATE|
+| CODE| NVARCHAR| Code der Impfung|  SourceDB| immunizations| CODE|
+| DESCRIPTION| NVARCHAR| Impfung|  SourceDB| immunizations| DESCRIPTION|
+| DATE| TIMESTAMP| Zeitpunkt der Behandlung|  SourceDB| procedures| DATE|
