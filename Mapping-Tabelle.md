@@ -23,3 +23,7 @@
 | CODE| NVARCHAR| Code der Impfung|  SourceDB| immunizations| CODE|
 | DESCRIPTION| NVARCHAR| Impfung|  SourceDB| immunizations| DESCRIPTION|
 | DATE| TIMESTAMP| Zeitpunkt der Behandlung|  SourceDB| procedures| DATE|
+| CODE| NVARCHAR| Prozedurencode|  SourceDB| procedures| CODE|
+| DESCRIPTION| NVARCHAR| Beschreibung der Prozedur|  SourceDB| procedures| DESCRIPTION|
+| REASONCODE| NVARCHAR| Erkrankungscode|  SourceDB| procedures| REASONCODE|
+| REASONDESCRIPTION| NVARCHAR| Beschreibung der Erkrankung|  SourceDB| procedures| REASONDESCRIPTION|
