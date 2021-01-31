@@ -39,3 +39,29 @@
 | medication_PAYER_COVERAGE| NUMERIC| Zahlungsdeckung|  SourceDB| medications| PAYER_COVERAGE|
 | medication_DISPENSES| INTEGER| Dosierung der Medikamente|  SourceDB| medications| DISPENSES|
 | medications_TOTALCOST| NUMERIC| Gesamtkosten der Medikamente|  SourceDB| immunizations| TOTALCOST|
+| Id| NVARCHAR| eindeutige ID der Impfungen|  SourceDB| immunizations| neu*|
+| DATASET_ORIGIN| NVARCHAR| *|  SourceDB| immunizations| DATASET_ORIGIN|
+| encounter_DATE| DATE| Datum der Gabe der Impfung|  SourceDB| immunizations| DATE|
+| encounter_STOP| TIMESTAMP| Enddatum des Aufenthalts |  SourceDB| immunizations| |
+| PATIENT_Id| NVARCHAR| eindeutige Nummer zur Identifizierung eines Patienten|  SourceDB| immunizations| PATIENT_ID|
+| PAYER_Id| | |  SourceDB| immunizations| |
+| payer_START_YEAR| | |  SourceDB| immunizations| |
+| payer_END_YEAR| | |  SourceDB| immunizations| |
+| payer_OWNERSHIP| | |  SourceDB| immunizations| |
+| ENCOUNTERCLASS| | |  SourceDB| immunizations| |
+| encounter_CODE| | |  SourceDB| immunizations| |
+| encounter_DESCRIPTION| | |  SourceDB| immunizations| |
+| encounter_REASONCODE| | |  SourceDB| immunizations| |
+| encounter_REASONDESCRIPTION| | |  SourceDB| immunizations| |
+| condition_START| | |  SourceDB| immunizations| |
+| condition_STOP| | |  SourceDB| immunizations| |
+| condition_CODE| | |  SourceDB| immunizations| |
+| condition_DESCRIPTION| | |  SourceDB| immunizations| |
+| immunization_DATE| | |  SourceDB| immunizations| |
+| immunization_CODE| | |  SourceDB| immunizations| |
+| immunization_DESCRIPTION| | |  SourceDB| immunizations| |
+| procedure_DATE| | |  SourceDB| immunizations| |
+| procedure_CODE| | |  SourceDB| immunizations| |
+| procedure_DESCRIPTION| | |  SourceDB| immunizations| |
+| procedure_REASONCODE| | |  SourceDB| immunizations| |
+| procedure_REASONDESCRIPTION| | |  SourceDB| immunizations| |
