@@ -27,3 +27,9 @@
 | DESCRIPTION| NVARCHAR| Beschreibung der Prozedur|  SourceDB| procedures| DESCRIPTION|
 | REASONCODE| NVARCHAR| Erkrankungscode|  SourceDB| procedures| REASONCODE|
 | REASONDESCRIPTION| NVARCHAR| Beschreibung der Erkrankung|  SourceDB| procedures| REASONDESCRIPTION|
+| medication_START| TIMESTAMP| Beginn der Medikamentenapplikation|  SourceDB| medications| START|
+| medication_STOP| TIMESTAMP| Beendigung der Medikamentenapplikation|  SourceDB| medications| STOP|
+| medication_CODE| NVARCHAR| Beschreibung der Erkrankung|  SourceDB| medications| CODE|
+| medication_REASONCODE| NVARCHAR| Code zum Grund der Medikamentengabe|  SourceDB| medications| REASONCODE|
+| medication_REASONDESCRIPTION| NVARCHAR| Grund der Medikamentengabe|  SourceDB| medications| REASONDESCRIPTION|
+| BASE_ENCOUNTER_COST| NUMERIC| Grundkosten der Behandlung|  SourceDB| encounters| BASE_ENCOUNTER_COST|
