@@ -72,7 +72,7 @@ Die Datei `supplies.csv` enthält nur im Kontext der folgenden Erkrankung Daten:
 - [Allergie](https://drive.google.com/file/d/1I1WGqSr-1_bLN8Mh4dW1sZx64Pw76Ziu/view?usp=sharing)
 - [COVID-19](https://drive.google.com/file/d/1MAU6b9HZAfIjU6mSWN0Md6rW905iV2t8/view?usp=sharing)
 
-Zur Analyse und Manipulation der Daten erfolgte der Import der CSV-Dateien in eine [SQLite-Datenbank](tools/create_statements_source_db.sql) über ein [Python Script](src/source_database_implementation.py).
+Zur Analyse und Manipulation der Daten erfolgte der Import der CSV-Dateien in eine [SQLite-Datenbank](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/tools/create_statements_source_db.sql) über ein [Python Script](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/commit/4f592fab5a5063774586af92154db53d11a24bcb).
 
 ***
 
