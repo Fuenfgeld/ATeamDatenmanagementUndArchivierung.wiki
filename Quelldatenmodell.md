@@ -97,7 +97,7 @@ Die Primärschlüssel sind in **Fettschrift**, die Fremdschlüssel in _kursiv_ d
 
 ## Detaillierte Information über die einzelnen Tabellen
 Weitere Informationen über die einzelnen Tabellen der Datenbank:
-- [tb_careplans](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data---tb_careplans)
+- [tb_careplans](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Tabellenkonfiguration-%60tb_careplans%60)
 - [tb_conditions](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data---tb_conditions)
 - [tb_devices](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data---tb_devices)
 - [tb_disease](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Model-of-Source-Data---tb_disease)
