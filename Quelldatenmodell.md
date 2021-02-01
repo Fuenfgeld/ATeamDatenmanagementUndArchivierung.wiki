@@ -112,4 +112,4 @@ Weitere Informationen über die einzelnen Tabellen der Datenbank:
 - [tb_payers](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Tabellenkonfiguration-`tb_payers`)
 - [tb_procedures](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Tabellenkonfiguration-`tb_procedures`)
 - [tb_providers](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Tabellenkonfiguration-`tb_providers`)
-- [tb_supplies](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Tabellenkonfiguration-`tb_careplans`)
+- [tb_supplies](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Tabellenkonfiguration-`tb_supplies`)
