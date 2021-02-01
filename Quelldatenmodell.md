@@ -37,36 +37,38 @@ Grundlage des IMECOS Prjektes sind die synthetischen Patientendaten, die in den 
 | `providers.csv` | Arzt- und Krankenhaubezogene Registerdaten
 | `supplies.csv` | Verbrauchsmaterialen
 
-Alle diese Datentabellen existieren für alle aufgeführten Krankheiten genau je einmal, sind jedoch für einzelne Krankheiten leer. Für sämtliche Erkrankung existieren die folgenden *.csv Dateien: 
-- conditions.csv
-- devices.csv
-- encouters.csv
-- immunizations.csv
-- medications.csv
-- observations.csv
-- organizations.csv
-- patients.csv
-- payer_transitions.csv
-- payers.csv
-- procedures.csv
-- providers.csv
+***
+
+Alle diese Datentabellen existieren für alle aufgeführten Krankheiten genau je einmal, sind jedoch für einzelne Krankheiten leer. Für **sämtliche** Erkrankung existieren die folgenden *.csv Dateien: 
+- `conditions.csv`
+- `devices.csv`
+- `encouters.csv`
+- `immunizations.csv`
+- `medications.csv`
+- `observations.csv`
+- `organizations.csv`
+- `patients.csv`
+- `payer_transitions.csv`
+- `payers.csv`
+- `procedures.csv`
+- `providers.csv`
 
 ***
 
-Die Datei 'careplans.csv' enthält nur für die folgenden Erkrankungen tatsächlich Daten:
+Die Datei `careplans.csv` enthält nur für die folgenden Erkrankungen tatsächlich Daten:
 - [Allergie](https://drive.google.com/file/d/1xi-NAEPK_77Kkk21yXNUfPQOKxJld7cQ/view?usp=sharing)
 - [Asthma](https://drive.google.com/file/d/1-ahdWYTeWvtdZVD701dOyCfx4raP1rdW/view?usp=sharing)
 - [Kolonkarzinom](https://drive.google.com/file/d/1M9Gu-YKb2qDgHmA9JU1kWRQzfsGMJNll/view?usp=sharing)
 - [COVID-19](https://drive.google.com/file/d/1zPhZPIz5nZJgOr8RqkGFizg4MP0lZCdj/view?usp=sharing)
 - [Dermatitis](https://drive.google.com/file/d/1Fi5RO-KVEVmkhjMHETYNl78Soa53YxAt/view?usp=sharing)
 
-Die Datei 'disease.csv' enthält nur im Kontext der folgenden Erkrankung Daten:
+Die Datei `disease.csv` enthält nur im Kontext der folgenden Erkrankung Daten:
 - [Allergie](https://drive.google.com/file/d/1KBBr3G6olOc9g5E0g07aMXmTcyB627NQ/view?usp=sharing){:target="_blank"}
 
-Die Datei 'imaging_studies.csv' enthält nur im Kontext der folgenden Erkrankung Daten:
+Die Datei `imaging_studies.csv` enthält nur im Kontext der folgenden Erkrankung Daten:
 - [Allergie](https://drive.google.com/file/d/1v0qYrC7bgZr34FmIBuETPnF5lM_RCSBX/view?usp=sharing)
 
-Die Datei 'supplies.csv' enthält nur im Kontext der folgenden Erkrankung Daten:
+Die Datei `supplies.csv` enthält nur im Kontext der folgenden Erkrankung Daten:
 - [Allergie](https://drive.google.com/file/d/1I1WGqSr-1_bLN8Mh4dW1sZx64Pw76Ziu/view?usp=sharing)
 - [COVID-19](https://drive.google.com/file/d/1MAU6b9HZAfIjU6mSWN0Md6rW905iV2t8/view?usp=sharing)
 
