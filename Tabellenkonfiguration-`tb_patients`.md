@@ -28,6 +28,3 @@ lon                | NUMERIC(8, 6) |DEFAULT NULL
 healthcare_expenses | NUMERIC(10, 2)| DEFAULT NULL 
 healthcare_coverage  | NUMERIC(10, 2)| DEFAULT NULL
 dataset_origin  |    NVARCHAR(256)|**PRIMARY KEY**
-
-## # Tabelleninhalte ´tb_patients`
- <to do>
