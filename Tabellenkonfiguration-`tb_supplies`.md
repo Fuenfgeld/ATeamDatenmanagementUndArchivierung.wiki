@@ -1,15 +1,14 @@
-tb_supplies 
-  ( 
-     Id             INTEGER PRIMARY KEY AUTOINCREMENT,
-     date           DATE, 
-     patient_id     NVARCHAR(256), 
-     patient_dso    NVARCHAR(256), 
-     encounter_id   NVARCHAR(256), 
-     encounter_dso  NVARCHAR(256), 
-     code           NVARCHAR(256), 
-     description    NVARCHAR(256) DEFAULT NULL, 
-     quantity       INT DEFAULT NULL, 
-     dataset_origin NVARCHAR(256), 
-     FOREIGN KEY (patient_id, patient_dso) REFERENCES tb_patients(id, dataset_origin), 
-     FOREIGN KEY (encounter_id, encounter_dso) REFERENCES tb_encounters (id, dataset_origin) 
-  );
+# Tabellenkonfiguration `tb_supplies`
+
+Spaltenname | Datentyp | Eigenschaften
+------ | ------ | ------
+Id     |        INTEGER |**PRIMARY KEY** AUTOINCREMENT,
+date       |    DATE|
+patient_id  |   NVARCHAR(256)| _FOREIGN KEY REFERENCES tb_patients (id)_
+patient_dso  |  NVARCHAR(256)| _FOREIGN KEY REFERENCES tb_patients (dataset_origin)_
+encounter_id  | NVARCHAR(256)| _FOREIGN KEY REFERENCES tb_encounters (id)_
+encounter_dso  |NVARCHAR(256)| _FOREIGN KEY REFERENCES tb_encounters (dataset_origin)_
+code           |NVARCHAR(256)| 
+description    |NVARCHAR(256) |DEFAULT NULL
+quantity       |INT| DEFAULT NULL
+dataset_origin |NVARCHAR(256)|
