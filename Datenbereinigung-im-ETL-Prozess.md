@@ -41,5 +41,5 @@ Innerhalb der ausgewählten Daten existieren drei verschiedene Datentypen zu Zei
 Da die Geldwerte HEALTHCARE_EXPENSES und HEALTHCARE_COVERAGE in tb_patients nicht von anderen Daten innerhalb des Forschunsdatensets abhängen (siehe 3), werden diese zu einer COVERAGE-EXPENSES-RATIO, also als Wert zwischen 0 und 1 transformiert, sodass während der weiteren Datenanalyse keine Berechnung erfolgen muss. Die Krankheitskosten von einzelnen Aufenthalten werden in der Folge aus den Tabellen tb_encounters, tb_immunizations, tb_procedures und tb_medications berechnet, hierfür ist ein Zugriff aus die Rohdaten aus der tb_patients-Tabelle also nicht notwendig. 
 
 ## ETL-Codes:
-[ETL_create_view](../tree/main/tools/ETL_create_view_central.sql) <br>
-[ETL_process](../tree/main/tools/ETL_process.py)
+[ETL_create_view.sql](../tree/main/tools/ETL_create_view_central.sql) <br>
+[ETL_process.py](../tree/main/tools/ETL_process.py)
