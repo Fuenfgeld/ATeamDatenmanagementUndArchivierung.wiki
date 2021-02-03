@@ -2,7 +2,7 @@
 | Spaltenname| Datentyp | Beschreibung| Quelldatenbank | Quelltabelle| Quellspalte|
 |-------------- |-----|--------------|-----------------|-------------|------------|
 | Id| NVARCHAR| eindeutige Nummer|  SourceDB| encounters| Id|
-| DATASET_ORIGIN| NVARCHAR| *|  SourceDB| neu*| DATASET_ORIGIN|
+| DATASET_ORIGIN| NVARCHAR| Referenz zu dem Datenset|  SourceDB| Metadaten| DATASET_ORIGIN|
 | START| TIMESTAMP| Aufnahmezeitpunkt*|  SourceDB| encounters| START|
 | STOP| TIMESTAMP| Entlassung*|  SourceDB| encounters| STOP|
 | PATIENT_ID | NVARCHAR| eindeutige Nummer, die einem Patienten zugeordnet werden kann|  SourceDB| encounters| PATIENT_ID|
