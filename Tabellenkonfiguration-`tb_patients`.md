@@ -1,4 +1,4 @@
-# Tabellekonfiguration ´tb_patients`
+# Tabellekonfiguration `tb_patients`
 
 Spaltenname | Datentyp | Eigenschaften
 ------ | ------ | ------
