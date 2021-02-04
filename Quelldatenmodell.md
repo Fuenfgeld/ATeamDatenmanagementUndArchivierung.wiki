@@ -17,7 +17,7 @@ Die Datenquelle wurde durch "[Synthea Patient Generator](https://github.com/synt
 
 # Architektur der 'Synthea' *.csv files
 
-Grundlage des IMECOS Prjektes sind die synthetischen Patientendaten, die in den [Quell-CSV Dateien](https://drive.google.com/drive/folders/18ORGCmcBb2KDfpRzGVuBupcFR3Sm6LWw?usp=sharing) vorliegen. Zu jedem der [hier](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell-I) beschriebenen Erkrankungscluster liegende folgende *.csv- Dateien vor (modifiziert nach [sythea wiki](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)):
+Grundlage des IMECOS Prjektes sind die synthetischen Patientendaten, die in den [Quell-CSV Dateien](https://drive.google.com/drive/folders/18ORGCmcBb2KDfpRzGVuBupcFR3Sm6LWw?usp=sharing) vorliegen. Zu jedem der [hier](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell-I) beschriebenen Erkrankungscluster liegende folgende *.csv- Dateien vor (modifiziert nach [Synthea Wiki](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)):
 | Datei | Beschreibung |
 |------|-------------|
 | `careplans.csv` | Patientenbezogene Pflegeplanung und - Ziele 
@@ -96,7 +96,7 @@ Die Primärschlüssel sind in **Fettschrift**, die Fremdschlüssel in _kursiv_ d
 ![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/docs/ER_model_of_source_data.svg)
 
 ## Detaillierte Information über die einzelnen Tabellen
-Weitere Informationen über die einzelnen Tabellen der Datenbank:
+Weitere Informationen über die einzelnen Tabellen der Datenbank insbesondere die Umsetzung der Datentypen, sowie Primär- und Fremdschlüsselbeziehungen finden sich unter den jeweiligen Links weiter unten. Da wir für das betrachtete Forschungsthema eine große Anzahl von Attributen nicht beachten, wird an dieser Stelle auf eine Beschreibung der einzelnen Spalten verzichtet, hierzu sei auf das [Synthea Wiki](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary) verwiesen. Eine Beschreibung der einzelnen Spalten, die für unser Projekt als relevant erachtet werden können, findet sich in der [Mapping Tabelle](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mapping-Tabelle) des Data Warehouse.
 - [tb_careplans](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Tabellenkonfiguration-%60tb_careplans%60)
 - [tb_conditions](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Tabellenkonfiguration-`tb_conditions`)
 - [tb_devices](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Tabellenkonfiguration-`tb_devices`)
