@@ -122,3 +122,4 @@
 | Id| NVARCHAR| |  SourceDB| payers| Id|
 | DATASET_ORIGIN| NVARCHAR| |  SourceDB| payers| DATASET_ORIGIN|
 | encounter_START| TIMESTAMP| |  SourceDB| encounters| START|
+| encounter_STOP| TIMESTAMP| |  SourceDB| payers| DATASET_ORIGIN|
