@@ -72,7 +72,7 @@ Die Datei `supplies.csv` enthält nur im Kontext der folgenden Erkrankung Daten:
 - [Allergie](https://drive.google.com/file/d/1I1WGqSr-1_bLN8Mh4dW1sZx64Pw76Ziu/view?usp=sharing)
 - [COVID-19](https://drive.google.com/file/d/1MAU6b9HZAfIjU6mSWN0Md6rW905iV2t8/view?usp=sharing)
 
-Zur Analyse und Manipulation der Daten erfolgte der Import der CSV-Dateien in eine [SQLite-Datenbank](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/tools/create_statements_source_db.sql) über ein [Python Script](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/commit/4f592fab5a5063774586af92154db53d11a24bcb).
+Zur Analyse und Manipulation der Daten erfolgte der Import der CSV-Dateien in eine [SQLite-Datenbank](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/tools/create_statements_source_db.sql) über ein [Python Script](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/src/source_database_implementation.py).
 
 ***
 
@@ -82,7 +82,7 @@ Die Entwicklung des SQL-Codes zur Implementierung der Datenbank (DB) erfolgte Pl
 Auf eine manuelle Erstellung von Indizes wurde verzichtet, da in den aktuellen SQL-Standards eine automatische Indizierung innerhalb des Datenbankmanagementsystems (DMS) vorgesehen ist. Zur Projekt-internen Dokumentation und Nachvollziehbarkeit wurden die Tabellen mit dem Präfix 'tb_' versehen, als Abkürzung für "Tabelle". So können während der Datenanalyse die Originalnamen der ursprünglichen Tabellen in einer weiteren DB benutzt werden, ohne widersprüchliche Bezeichnungen nutzen zu müssen.
 
 ## SQL-Code
-Die SQL-Statements zur Erstellung der Tabellen und Schlüsselbeziehungen finden sich in folgender Datei: [`create_statements_source_db.sql`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/create_statements_source_db.sql)
+Die SQL-Statements zur Erstellung der Tabellen und Schlüsselbeziehungen finden sich in folgender Datei: [`create_statements_source_db.sql`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/tools/create_statements_source_db.sql)
 
 ## Überblick Datentypen und Schlüsselbeziehungen
 Verschiedene Maßnahmen sollen sicherstellen, dass alle Daten der *.csv Dateien innerhalb der einzelnen Erkrankungs-Datencluster in die Datenbank eingetragen werden können: 
