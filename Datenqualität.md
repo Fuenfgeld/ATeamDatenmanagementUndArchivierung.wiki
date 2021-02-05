@@ -19,7 +19,7 @@ Bei dem während des ETL-Prozess kalkulierten Parameters COV_EXP_RATIO fiel für
 
 Da der berechnete Score bei korrekten Daten allerdings nur zwischen null und eins liegen kann, handelt es sich hier um einen Fehler in der Datenbasis. Die falschen Angaben zu dem Patienten sind bereits in den Rohdaten der Tabelle [tb_patients](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Tabellenkonfiguration-%60tb_patients%60) enthalten, deswegen kann ein Fehler im [ETL-Prozess](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess) selbst ausgeschlossen werden.
 Da unklar ist, ob für diesen Patienten auch in anderen Angaben Fehler enthalten sind, werden aus Überlegungen der Datenqualität alle Datensätze zu dem entsprechenden Patienten aus dem Data Warehouse entfernt.
-Durchführung mittels SQL-Anweisung: [`data_quality_delete_outlier.sql`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/lknegendorf-branch-consolidation/tools/data_quality_delete_outlier.sql)
+Durchführung mittels SQL-Anweisung: [`data_quality_delete_outlier.sql`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/tools/data_quality_delete_outlier.sql)
 
 **Verteilung nach Krankheitsdatenset**
 
