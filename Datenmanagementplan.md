@@ -49,7 +49,7 @@ Datum der Erstellung/Änderung DMP, Version
 Name | Rolle | Kontaktdaten
 ------ | ------ | ------
 Leonard Knegendorf  | Arzt | Medizinische Hochschule Hannover <br> Institut für Medizinische Mikrobiologie und Krankenhaushygiene OE5210 <br> Carl-Neuberg-Straße 1 <br> 30625 Hannover<br>[leonard.knegendorf@master-bids.de](leonard.knegendorf@master-bids.de)
-Carmen Haubold | Dokumentarin |[carmen.haubold@master-bids.de](carmen.haubold@master-bids.de)
+Carmen Haubold | Dokumentarin |Klinikum Stuttgart <br> Diagnostische Systeme / PDMS <br> Sattlerstraße 25 <br> 70174 Stuttgart <br>[carmen.haubold@master-bids.de](carmen.haubold@master-bids.de)
 Felix Hans | Arzt | Universitäts-Notfallzentrum <br> Sir-Hans-A-Krebs-Strasse <br> 79111 Freiburg<br> [felix.hans@master-bids.de](felix.hans@master-bids.de)
 
 ### Datenmanager: keine
