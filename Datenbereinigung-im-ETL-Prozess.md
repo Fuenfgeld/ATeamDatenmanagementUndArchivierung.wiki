@@ -18,6 +18,7 @@ Folgende Tabellen aus der Quelldatenbank wurden als relevant für die Forschungs
 * tb_procedures (innerhalb der zentralen Tabelle) -> Verursacht spezifische Kosten im Zusammenhand mit einer Behandlung.
 * tb_medications (innerhalb der zentralen Tabelle) -> Verursacht spezifische Kosten im Zusammenhand mit einer Behandlung.
 * code_translation (als Satellitentabelle) -> In der zentralen Tabelle sollen lediglich SNOMED_CT Codes genutzt werden. Die Bedeutung dieser ist hier erfasst.
+
 Zur Übersicht aller Daten siehe die [Mapping-Tabelle](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mapping-Tabelle).
 
 ## 3. Abhängigkeiten innerhalb der Forschungsdatenbasis
