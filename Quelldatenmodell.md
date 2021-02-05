@@ -17,7 +17,7 @@ Die Datenquelle wurde durch "[Synthea Patient Generator](https://github.com/synt
 
 # Architektur der 'Synthea' *.csv files
 
-Grundlage des IMECOS Prjektes sind die synthetischen Patientendaten, die in den [Quell-CSV Dateien](https://drive.google.com/drive/folders/18ORGCmcBb2KDfpRzGVuBupcFR3Sm6LWw?usp=sharing) vorliegen. Zu jedem der [hier](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell-I) beschriebenen Erkrankungscluster liegende folgende *.csv- Dateien vor (modifiziert nach [Synthea Wiki](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)):
+Grundlage des IMECOS Prjektes sind die synthetischen Patientendaten, die in den [Quell-CSV Dateien](https://drive.google.com/drive/folders/18ORGCmcBb2KDfpRzGVuBupcFR3Sm6LWw?usp=sharing) vorliegen. Zu jedem der hier beschriebenen Erkrankungscluster liegende folgende *.csv- Dateien vor (modifiziert nach [Synthea Wiki](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)):
 | Datei | Beschreibung |
 |------|-------------|
 | `careplans.csv` | Patientenbezogene Pflegeplanung und - Ziele 
