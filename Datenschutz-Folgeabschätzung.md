@@ -37,10 +37,14 @@ Felix Hans
 
 #### anderes Risiko (kurze Beschreibung):
 
-Grad des Risikos laut Risikoanalyse 
-(siehe https://www.lda.bayern.de/de/thema_dsfa.html)
+#### Grad des Risikos laut [Risikoanalyse](https://www.lda.bayern.de/de/thema_dsfa.html))
+**Geringes Risiko**
 
-Schutzmaßnahmen 
+Ein geringes Risiko bedeutet, dass weder die mögliche Schwere des Schadens für den Betroffenen noch die Eintrittswahrscheinlichkeit hoch sind und in Kombination weder mittel noch hoch. Bei einem geringen Risiko ergeben sich in der DS-GVO für den Verantwortlichen gewisse Ausnahmen verschiedener Verpflichtungen, so dass manche Maßnahmen nicht durchgeführt werden müssen:
+* Bei einer Datenschutzverletzung ohne Risiko (z. B. harmloser Fehlversand innerhalb einer Organisation) muss die Datenschutzaufsichtsbehörde nicht informiert werden.
+* Ein Verzeichnis der Verarbeitungstätigkeiten ist (unter Berücksichtigung anderer Faktoren wie z. B. unregelmäßige Verarbeitung) bei geringem Risiko nicht zu erstellen.
+
+#### Schutzmaßnahmen 
 
 Welche Schutzmaßnahmen werden ergriffen um die Risiken zu neutralisieren?
 
