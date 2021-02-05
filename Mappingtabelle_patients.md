@@ -1,4 +1,4 @@
-## tb_patients(Stern-Schema)
+## tb_patients (Stern-Schema)
 | Spaltenname| Datentyp | Beschreibung| Quelldatenbank | Quelltabelle| Quellspalte|
 |-------------- |-----|--------------|-----------------|-------------|------------|
 | Id| object| eindeutige Nummer|  SourceDB| tb_patients| Id|
