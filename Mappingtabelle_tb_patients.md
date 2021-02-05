@@ -9,4 +9,4 @@
 | ETHNICITY| object| ethnische Zugehörigkeit des Patienten|  SourceDB| tb_patients| BIRTHDATE|
 | GENDER| object| Geschlecht des Patienten|  SourceDB| tb_patients| BIRTHDATE|
 | BIRTHPLACE| object| Geburtsort des Patienten|  SourceDB| tb_patients| BIRTHDATE|
-| COV_EXP_RATIO| float64| Berechnung der Deckung der Zahlung|  SourceDB| tb_patients| *|
+| COV_EXP_RATIO| float64| Score zwischen null und eins, den den Anteil der versicherten Gesundheitskosten eines Patienten ausgibt|  SourceDB| tb_patients| Quotient aus den Spalten HEALTHCARE_COVERAGE und HEALTHCARE_EXPENSES|
