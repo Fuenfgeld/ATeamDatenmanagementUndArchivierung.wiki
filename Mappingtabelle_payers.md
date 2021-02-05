@@ -1,0 +1,1 @@
+| BIRTHDATE| object| Geburtsdatum des Patienten|  SourceDB| tb_patients| BIRTHDATE|
