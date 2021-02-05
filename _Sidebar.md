@@ -20,7 +20,7 @@
    * [`tb_providers`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Tabellenkonfiguration-%60tb_providers%60)
    * [`tb_supplies`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Tabellenkonfiguration-%60tb_supplies%60)
 * [ETL-Prozess](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess)
-   * [Mapping-Tabelle](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mapping-Tabelle)
+   * [Mappingtabelle_patients](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_patients)
 * [Datenqualität](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualität)
 * [Forschungsergebnisse](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse)
  
