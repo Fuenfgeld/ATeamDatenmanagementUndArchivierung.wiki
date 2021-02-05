@@ -92,3 +92,8 @@
 | procedures_CODE| NVARCHAR| |  SourceDB| procedures| CODE|
 | procedures_DESCRIPTION| NVARCHAR| |  SourceDB| procedures| DESCRIPTION|
 | procedures_REASONCODE| NVARCHAR| |  SourceDB| procedures| REASONCODE|
+| procedure_REASONDESCRIPTION| NVARCHAR| |  SourceDB| procedures| REASONDESCRIPTION|
+| BASE_ENCOUNTER_COST| NUMERIC| |  SourceDB| encounters| BASE_ENCOUNTER_COST|
+| BASE_IMMUNIZATION_COST| NUMERIC| |  SourceDB| immunizations| BASE_COST|
+| BASE_PROCEDURE_COST| NUMERIC| |  SourceDB| procedures| BASE_COST
+| Id| NVARCHAR| |  SourceDB| encounters| Id||
