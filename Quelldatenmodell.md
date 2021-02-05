@@ -39,7 +39,7 @@ Grundlage des IMECOS Prjektes sind die synthetischen Patientendaten, die in den 
 
 ***
 
-Alle diese Datentabellen existieren für alle aufgeführten Krankheiten genau je einmal, sind jedoch für einzelne Krankheiten leer. Für **sämtliche** Erkrankung existieren die folgenden *.csv Dateien: 
+Alle diese Datentabellen existieren für alle aufgeführten Krankheiten genau je einmal, sind jedoch für einzelne Krankheiten leer. Für **sämtliche** Erkrankungen existieren die folgenden *.csv Dateien: 
 - `conditions.csv`
 - `devices.csv`
 - `encouters.csv`
@@ -79,16 +79,16 @@ Zur Analyse und Manipulation der Daten erfolgte der Import der CSV-Dateien in ei
 # Datenbank Implementierung
 
 Die Entwicklung des SQL-Codes zur Implementierung der Datenbank (DB) erfolgte Plattform-unabhängig soweit möglich. Hierzu erfolgte die Auswahl nach dem   ISO/IEC 9075:2016 SQL-Standard und die Nutzung vereinfachter Datentypen, die SQLite-konform sind.
-Auf eine händische Generierung von Indizierungskommandos wurde verzichtet, da in den aktuellen SQL-Standards eine automatische Indizierung innerhalb des Datenbankmanagementsystems (DMS) vorgesehen ist. Zur Projekt-internen Dokumentation und Nachvollziehbarkeit wurden die Tablenn mit dem Präfix 'tb_' versehen, als Abkürzung für "Tabelle". So können während der Datenanalyse die Originalnamen der ursprünglichen Tabellen in einer weiteren DB benutzt werden, ohne widersprüchliche Bezeichnungen nutzen zu müssen.
+Auf eine manuelle Erstellung von Indizes wurde verzichtet, da in den aktuellen SQL-Standards eine automatische Indizierung innerhalb des Datenbankmanagementsystems (DMS) vorgesehen ist. Zur Projekt-internen Dokumentation und Nachvollziehbarkeit wurden die Tabellen mit dem Präfix 'tb_' versehen, als Abkürzung für "Tabelle". So können während der Datenanalyse die Originalnamen der ursprünglichen Tabellen in einer weiteren DB benutzt werden, ohne widersprüchliche Bezeichnungen nutzen zu müssen.
 
 ## SQL-Code
-Die SQL-Statements zur Erstellung der Tabellen und Schlüsselbeziehungen finden sind in folgender Datei: [`create_statements_source_db.sql`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/create_statements_source_db.sql)
+Die SQL-Statements zur Erstellung der Tabellen und Schlüsselbeziehungen finden sich in folgender Datei: [`create_statements_source_db.sql`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/create_statements_source_db.sql)
 
 ## Überblick Datentypen und Schlüsselbeziehungen
 Verschiedene Maßnahmen sollen sicherstellen, dass alle Daten der *.csv Dateien innerhalb der einzelnen Erkrankungs-Datencluster in die Datenbank eingetragen werden können: 
 1. In jede Tabelle wurde das Attribut 'DATASET_ORIGIN' eingefügt, um die Nachvollziehbarkeit und Zuordnung zur Quell-Semantik zu ermöglichen.
 2. Die Primärschlüssel wurden nicht-konservativ gewählt und enthalten viele Attribute, wenn kein 'Id'-Attribut existiert.
-3. Beim Import der Daten in die 'Id'-Spalte der Tabellen 'observations' und 'supplies' wurde eine AUTOINCREMENT-Funktion benutzt. Dies war notwendig, da in den Datensets 'allergy' und 'COVID-19' bei diesen Tabellen Zeilen als Duplikate vorlagen, die entsprechend gegen 'UNIQUE/PRIMARY KEY constraints' verstoßen hätten.
+3. Beim Import der Daten in die 'Id'-Spalte der Tabellen 'observations' und 'supplies' wurde eine AUTOINCREMENT-Funktion benutzt. Dies war notwendig, da in den Datensets 'allergy' und 'COVID-19' bei diesen Tabellen Zeilen als Duplikate vorlagen, die gegen entsprechende 'UNIQUE/PRIMARY KEY constraints' verstoßen hätten.
 
 ### **Entity-relationship Modell angelehnt an die UML-Notation** 
 Die Primärschlüssel sind in **Fettschrift**, die Fremdschlüssel in _kursiv_ dargestellt.
