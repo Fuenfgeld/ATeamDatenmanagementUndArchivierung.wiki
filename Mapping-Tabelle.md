@@ -67,3 +67,15 @@
 | BASE_ENCOUNTER_COST| NUMERIC| |  SourceDB| encounters| BASE_ENCOUNTER_COST|
 | BASE_IMMUNIZATION_COST| NUMERIC| |  SourceDB| immunizations| BASE_COST|
 | BASE_PROCEDURE_COST| NUMERIC| |  SourceDB| procedures| BASE_COST|
+| Id| NVARCHAR| |  SourceDB| encounters| Id|
+| DATASET_ORIGIN| NVARCHAR| |  SourceDB| conditions| DATASET_ORIGIN|
+| encounter_START| TIMESTAMP| |  SourceDB| encounters| START|
+| encounter_STOP| TIMESTAMP| |  SourceDB| encounters| STOP|
+| PATIENT_Id| NVARCHAR| |  SourceDB| conditions| PATIENT_ID|
+| PAYER_Id| NVARCHAR| |  SourceDB| encounters| PAYER_ID|
+| payer_START_YEAR| INTEGER| |  SourceDB| payer_transitions| START|
+| payer_END_YEAR| INTEGER| |  SourceDB| payer_transitions| END_YEAR|
+| payer_OWNERSHIP| NVARCHAR| |  SourceDB| payer_transitions| OWNERSHIP|
+| ENCOUNTERCLASS| NVARCHAR| |  SourceDB| encounters| ENCOUNTERCLASS|
+| encounter_CODE| NVARCHAR| |  SourceDB| encounters| CODE|
+| encounter_DESCRIPTION| NVARCHAR| |  SourceDB| NVARCHAR| encounters|
