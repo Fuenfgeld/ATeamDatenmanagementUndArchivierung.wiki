@@ -21,8 +21,8 @@ Die Inhalte der Patientenbezogenen Daten sind in den Tabellen unter [Quelldatenm
 Die Quelldaten liegen bereits in Anonymisierter Form vor. Weitere Pseudonymisierungs- oder Anonymisierungsschritte erfolgten nicht.
 
 #### Wer hat Zugriffe?
-Leonard Knegendorf
-Carmen Haubold
+Leonard Knegendorf<br>
+Carmen Haubold<br>
 Felix Hans
 
 #### Risiken 
