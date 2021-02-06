@@ -9,9 +9,8 @@
 ## Hypothese 1
 _Die Anzahl der Impfungen von Patienten korreliert negativ mit der Anzahl von notfallmäßigen Vorstellungen in einem Krankenhaus._
 
-![Hypothese_01](https://drive.google.com/drive/u/1/folders/0ALx8jFiGV5OCUk9PVA)
+Bei Hypothese 1 wird angenommen, dass Impfungen in der Regel durch den Hausarzt verabreicht werden.
 
-***
 
 ## Hypothese 2
 _Die Kosten für Impfungen werden durch eingesparte Behandlungskosten im Notfallkontext aufgewogen (Impfkosten vs. Kosten der Notfallbehandlung)._
@@ -21,3 +20,5 @@ _Die Kosten für Impfungen werden durch eingesparte Behandlungskosten im Notfall
 
 ## Hypothese 3
 _Geimpfte Patienten zeichnen sich durch eine höhere Absicherung der insgesamt anfallenden Gesundheitskosten aus._
+
+Patienten mit einem geringen Einkommen lassen sich weniger impfen als gut verdienende Patienten.
