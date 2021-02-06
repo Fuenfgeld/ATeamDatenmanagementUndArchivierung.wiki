@@ -1,3 +1,22 @@
-lore ipsum
+## Das IMECOS-Projekt untersucht folgende Hypothesen:
 
-[science fail](https://www.youtube.com/watch?v=NuqIGGtvd4o)
+     1. Die Anzahl der Impfungen von Patienten korreliert negativ mit der Anzahl von notfallmäßigen Vorstellungen in einem Krankenhaus.
+     2. Die Kosten für Impfungen werden durch eingesparte Behandlungskosten im Notfallkontext aufgewogen (Impfkosten vs. Kosten der Notfallbehandlung).
+     3. Geimpfte Patienten zeichnen sich durch eine höhere Absicherung der insgesamt anfallenden Gesundheitskosten aus.
+
+***
+
+## Hypothese 1
+_Die Anzahl der Impfungen von Patienten korreliert negativ mit der Anzahl von notfallmäßigen Vorstellungen in einem Krankenhaus_
+
+
+***
+
+## Hypothese 2
+_Die Kosten für Impfungen werden durch eingesparte Behandlungskosten im Notfallkontext aufgewogen (Impfkosten vs. Kosten der Notfallbehandlung)_
+
+
+***
+
+## Hypothese 3
+_Geimpfte Patienten zeichnen sich durch eine höhere Absicherung der insgesamt anfallenden Gesundheitskosten aus
