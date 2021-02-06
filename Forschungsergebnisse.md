@@ -22,3 +22,5 @@ _Die Kosten für Impfungen werden durch eingesparte Behandlungskosten im Notfall
 _Geimpfte Patienten zeichnen sich durch eine höhere Absicherung der insgesamt anfallenden Gesundheitskosten aus._
 
 Patienten mit einem geringen Einkommen lassen sich weniger impfen als gut verdienende Patienten.
+
+![Hypothese_03](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/COV_EXP_distribution_by_disease.png)
