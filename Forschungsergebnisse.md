@@ -9,6 +9,7 @@
 ## Hypothese 1
 _Die Anzahl der Impfungen von Patienten korreliert negativ mit der Anzahl von notfallmäßigen Vorstellungen in einem Krankenhaus._
 
+![Hypothese_01](https://drive.google.com/drive/u/1/folders/0ALx8jFiGV5OCUk9PVA)
 
 ***
 
