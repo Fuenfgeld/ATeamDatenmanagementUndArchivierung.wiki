@@ -1,8 +1,8 @@
 ## IMECOS - Immunization impact on emergency visits and health care costs
 ### Einführung
-IMECOS ist ein Data Management Projekt mit synthetischen Patientendaten, die durch Synthea erzeugt wurden (Walonoski et al. 2017). Durchgeführt im Rahmen des Moduls "Datenmanagement und Archivierung im Umfeld der Forschung" im berufsbegleitenden Masterprogramm "Biomedizinische Informatik und Data Science" der Hochschule Mannheim in Kooperation mit dem MIRACUM Konsortium und der Graduate School Rhein-Neckar.
+IMECOS ist ein Data Management Projekt mit synthetischen Patientendaten, die durch [Synthea](https://synthetichealth.github.io/synthea/) erzeugt wurden (Walonoski et al. 2017). Die Durchführung erfolgte im Rahmen des Moduls [_Datenmanagement und Archivierung im Umfeld der Forschung_](https://www.master-bids.hs-mannheim.de/studienangebot/datenmanagement-und-archivierung-im-umfeld-der-forschung.html) im berufsbegleitenden Masterprogramm [_Biomedizinische Informatik und Data Science_](https://www.master-bids.hs-mannheim.de/) der [Hochschule Mannheim](https://www.hs-mannheim.de/) in Kooperation mit dem [MIRACUM Konsortium](https://www.medizininformatik-initiative.de/de/konsortien/miracum) und der [Graduate School Rhein-Neckar](https://gsrn.de/).
 
-Dieses Wiki dient als Dokumentation unserer Datenverwaltung.
+Dieses Wiki dient als Dokumentation der Datenverwaltung und des Projektverlaufes.
 
 ## Struktur
 ### Administrative Dokumentation
