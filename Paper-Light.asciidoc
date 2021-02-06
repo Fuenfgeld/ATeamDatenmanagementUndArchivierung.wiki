@@ -1,8 +1,0 @@
- 1. Die Anzahl der Impfungen von Patienten korreliert negativ mit der Anzahl von notfallmäßigen Vorstellungen in einem Krankenhaus.
-
-image::file:///C:/Users/Carmen/Desktop/Data_Science/Data_Science_Datenmanagement_und_Archivierung_im_Umfeld_der_Forschung/Projekt/Analyse/Hypothese_01.png[Hypothese_01]
-
- 2. Die Kosten für Impfungen werden durch eingesparte Behandlungskosten im Notfallkontext aufgewogen (Impfkosten vs. Kosten der Notfallbehandlung).
-
-
- 3. Geimpfte Patienten zeichnen sich durch eine höhere Absicherung der insgesamt anfallenden Gesundheitskosten aus.
