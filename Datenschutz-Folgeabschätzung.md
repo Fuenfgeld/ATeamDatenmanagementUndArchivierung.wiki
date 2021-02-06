@@ -5,11 +5,19 @@
 ### Kurzbeschreibung des Projektes (Zweckbestimmung)
 IMECOS Verarbeitet synthetische Patientendaten im Rahmen des Kurses [Datenmanagement und Archivierung](https://www.master-bids.hs-mannheim.de/studienangebot/datenmanagement-und-archivierung-im-umfeld-der-forschung.html). Die Verarbeitung dient dem Zweck des Erlernens organisatorischer und technischer Fertigkeiten im Bereich medizinischer Datenverarbeitung im Rahmen wissenschaftlicher Fragestellungen. Die Patientendaten dieses Kurses wurden maschinell erzeugt, die Erkrankungen und alle betroffenen Personen sind frei erfunden. Jegliche Ähnlichkeit mit lebenden oder realen Personen wären rein zufällig.
 
-### Systematische Beschreibung der geplanten Verarbeitungsvorgänge und der Zwecke der Verarbeitung ggf. einschließlich der von dem Verantwortlichen verfolgten berechtigten Interessen- z. B. Prüfung der Regelbeispiele des Art. 35 Abs. 3 DS-GVO:
-a)      _Dient die Verarbeitung der Bewertung konkreter Persönlichkeitsaspekte zur Vorbereitung von Entscheidungen, die natürliche Personen erheblich beeinträchtigen können? Bejahendenfalls: DSFA notwendig.
-b)      Werden umfangreich personenbezogene Daten verarbeitet, aus denen sich die rassische oder ethnische Herkunft, politische Meinungen, religiöse oder weltanschauliche Überzeugungen, Gewerkschaftszugehörig­keiten, genetische Informationen oder biometrische Daten zur eindeutigen Identifizierung einer natürlichen Person, Gesundheitsdaten oder Daten zum Sexualleben oder sexuellen Orientierung, strafrechtliche Verurteilungen, Straftaten oder damit zusammenhängende Sicherungs­maßregeln ergeben? Bejahendenfalls: DSFA notwendig.
+***
 
 
+### Systematische Beschreibung der geplanten Verarbeitungsvorgänge und der Zwecke der Verarbeitung 
+_ggf. einschließlich der von dem Verantwortlichen verfolgten berechtigten Interessen- z. B. Prüfung der Regelbeispiele des Art. 35 Abs. 3 DS-GVO_ <br>
+
+a)      _Dient die Verarbeitung der Bewertung konkreter Persönlichkeitsaspekte zur Vorbereitung von Entscheidungen, die natürliche Personen erheblich beeinträchtigen können?_ (Bejahendenfalls: DSFA notwendig.)<br>
+#### -->**nicht zutreffend**<br>
+
+b)      _Werden umfangreich personenbezogene Daten verarbeitet, aus denen sich die rassische oder ethnische Herkunft, politische Meinungen, religiöse oder weltanschauliche Überzeugungen, Gewerkschaftszugehörig­keiten, genetische Informationen oder biometrische Daten zur eindeutigen Identifizierung einer natürlichen Person, Gesundheitsdaten oder Daten zum Sexualleben oder sexuellen Orientierung, strafrechtliche Verurteilungen, Straftaten oder damit zusammenhängende Sicherungs­maßregeln ergeben?_ (Bejahendenfalls: DSFA notwendig.)<br>
+#### -->**zutreffend**
+
+***
 
 
 ### Personenbezogene Daten
@@ -21,9 +29,11 @@ Die Inhalte der Patientenbezogenen Daten sind in den Tabellen unter [Quelldatenm
 Die Quelldaten liegen bereits in Anonymisierter Form vor. Weitere Pseudonymisierungs- oder Anonymisierungsschritte erfolgten nicht.
 
 #### Wer hat Zugriffe?
-Leonard Knegendorf<br>
-Carmen Haubold<br>
-Felix Hans
+Der Zugriff auf die Quelldaten ist auch aus urheberrechtlichen Gründen nur für fogende Projektmitarbeitende möglich:
+* Leonard Knegendorf
+* Carmen Haubold
+* Felix Hans<br>
+Das Data warhouse, welches die aggregierten Daten nach der Durchführung der [ETL-Jobs](https://colab.research.google.com/github/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb#scrollTo=el3H6kpDOfoS&line=1&uniqifier=1) enthält ist über [Google Drive](https://drive.google.com/drive/folders/0ANUwIgMQbJv4Uk9PVA) öffentlich zugänglich.
 
 #### Risiken 
 
