@@ -10,9 +10,11 @@
 ***
 
 ## 1. Administrative Daten
-* Projekt ID: WS20-21-Ateam
-* Projektname:IMECOS
-* Projekttitel: Immunization impact on emergency visits and health care costs
+Administrative Daten | Beschreibung
+----- | -----
+Projekt ID | WS20-21-Ateam
+Projektname | IMECOS
+Projekttitel | Immunization impact on emergency visits and health care costs
 
 
 ### Projektbeschreibung mit Datensatzbeschreibung
@@ -22,7 +24,7 @@ Innerhalb des IMECOS-Projektes erfolgen  retrospektive Analysen synthetischer Pa
 > 2. Die kosten für Impfungen werden durch eingesparte Behandlungskosten im Notfallkontext aufgewogen (Impfkosten v.s. Kosten der Notfallbehandlung)
 > 3. Geimpfte Patienten zeichnen sich durch eine höhere Absicherung der insgesamt anfallenden Gesundheitskosten aus.
 
-Die Ergebnisse von IMECOS können Grundlage zukünftiger Impfempfehlungen und Aufklärungskampagnen sein. Motivation für Patient*innen soll hierbei eine neben der besseren primär-präventiven Wirkung von Impfungen auch die geringere Selbstbehaltquote von Gesundheitsausgaben sein. Die Überprüfung unserer Hypothesen hat so möglicherweise Nutzen für die breite Allgemeinbevölkerung.
+Die Ergebnisse von IMECOS können Grundlage fiktiver Impfempfehlungen und Aufklärungskampagnen sein. Motivation für Patient*innen soll hierbei eine neben der besseren primär-präventiven Wirkung von Impfungen auch die geringere Selbstbehaltquote von Gesundheitsausgaben sein. Die Überprüfung unserer Hypothesen hat so möglicherweise Nutzen für die breite Allgemeinbevölkerung.
 
 Projektlaufzeit (1/2021-2/2021)
 
@@ -37,14 +39,18 @@ Projektlaufzeit (1/2021-2/2021)
 Research Data Policy:
 
 ### Richtlinien für das Management von Forschungsdaten
-Z.B. DIZ Geschäftsordnung/Nutzungsordnung
-Zu beachtende Vorgaben von Dritten, optional
-Geplantes Publikationsdatum / Zeitraum der Datenpublikation
-Geplante Kosten (falls Kosten nicht durch Dritte getragen werden, z.B. für Datenmanagement (FAIRe Daten), Archivierung)
-Datum der Erstellung/Änderung DMP, Version
+Richtlinie | Beschreibung
+--- | ---
+DIZ Geschäftsordnung/Nutzungsordnung | n.a.
+Zu beachtende Vorgaben von Dritten | n.a.
+Geplantes Publikationsdatum / Zeitraum der Datenpublikation | 15.02.2021 
+Geplante Kosten (z.B. für Datenmanagement (FAIRe Daten), Archivierung) | keine
+Datum der Erstellung/Änderung DMP | Version Version 1.5, 06.02.2021
 <23-01-2021, Version 1.0>
 
-### 2. Verantwortlichkeiten (Kontaktdaten)
+***
+
+## 2. Verantwortlichkeiten (Kontaktdaten)
 
 Name | Rolle | Kontaktdaten
 ------ | ------ | ------
