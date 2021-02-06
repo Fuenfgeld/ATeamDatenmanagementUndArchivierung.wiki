@@ -80,6 +80,7 @@ Die statistische Analyse erfolgt mit …
 
 ### Maßnahmen zur Qualitätssicherung
 Die Qualität der Daten wird überprüft auf … mittels …
+Siehe auch [Datenqualität](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t).
 
 ### 3.2. Datenspeicherung und Datenzugriff
 
