@@ -12,31 +12,32 @@
 ## 1. Administrative Daten
 Administrative Daten | Beschreibung
 ----- | -----
-Projekt ID | WS20-21-Ateam
-Projektname | IMECOS
+Projekt ID | [WS20-21-Ateam](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung)
+Projektname | [IMECOS](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/projects)
 Projekttitel | Immunization impact on emergency visits and health care costs
 
 
 ### Projektbeschreibung mit Datensatzbeschreibung
 
-Innerhalb des IMECOS-Projektes erfolgen  retrospektive Analysen synthetischer Patientendaten. Eine eigentliche Neuerhebung von Daten erfolgt nicht. Durch die Natur der Datengrundlage sind eine Einwilligung von Patient*innen zur Studienteilnahme oder ein Ethikvotum nicht erforderlich. Die vorliegenden Behandlungsdaten sollen auf folgende Hypothesen geprüft werden:
-> 1. Die Anzahl der Impfungen von Patienten korreliert negativ mit der Anzahl von notfallmäßigen Vorstellungen in einem Krankenhaus 
-> 2. Die kosten für Impfungen werden durch eingesparte Behandlungskosten im Notfallkontext aufgewogen (Impfkosten v.s. Kosten der Notfallbehandlung)
-> 3. Geimpfte Patienten zeichnen sich durch eine höhere Absicherung der insgesamt anfallenden Gesundheitskosten aus.
+Innerhalb des IMECOS-Projektes erfolgen  retrospektive Analysen synthetischer Patientendaten. Eine genuine Neuerhebung von Daten erfolgt nicht. Durch die Natur der Datengrundlage sind weder eine Einwilligung von Patient*innen zur Studienteilnahme noch ein Ethikvotum erforderlich. Die vorliegenden Behandlungsdaten sollen auf folgende Hypothesen geprüft werden:
+> **1. Die Anzahl der Impfungen von Patienten korreliert negativ mit der Anzahl von notfallmäßigen Vorstellungen in einem Krankenhaus.**<br>
+> **2. Die kosten für Impfungen werden durch eingesparte Behandlungskosten im Notfallkontext aufgewogen (Impfkosten v.s. Kosten der Notfallbehandlung).**<br>
+> **3. Geimpfte Patienten zeichnen sich durch eine höhere Absicherung der insgesamt anfallenden Gesundheitskosten aus.**<br>
 
 Die Ergebnisse von IMECOS können Grundlage fiktiver Impfempfehlungen und Aufklärungskampagnen sein. Motivation für Patient*innen soll hierbei eine neben der besseren primär-präventiven Wirkung von Impfungen auch die geringere Selbstbehaltquote von Gesundheitsausgaben sein. Die Überprüfung unserer Hypothesen hat so möglicherweise Nutzen für die breite Allgemeinbevölkerung.
 
 Projektlaufzeit (1/2021-2/2021)
 
 
-### Forschungsförderer und –programm bzw. Eigenfinanzierung
-* Die Forschung erfolgt in Eigenfinanzierung.
-
-### Projektleiter: n.a.
-### Studienleiter n.a.
-### Zuständige Ethikkommission: n.a.
-### Relevante Policies (falls vorhanden)
-Research Data Policy:
+### Forschungsförderer und –programm bzw. Eigenfinanzierung & Zusändigkeiten
+Name | Beschreibung
+--- | ---
+Förderung | Die Forschung erfolgt in Eigenfinanzierung.
+Projektleiter | Die Leitung des [Studienmoduls](https://www.master-bids.hs-mannheim.de/studienangebot/datenmanagement-und-archivierung-im-umfeld-der-forschung.html) erfolgt durch Maximilian Fünfgeld
+Studienleiter | n.a.
+Zuständige Ethikkommission| n.a.
+Relevante Policies| n.a.
+Research Data Policy | n.a.
 
 ### Richtlinien für das Management von Forschungsdaten
 Richtlinie | Beschreibung
@@ -57,10 +58,9 @@ Name | Rolle | Kontaktdaten
 Leonard Knegendorf  | Arzt | Medizinische Hochschule Hannover <br> Institut für Medizinische Mikrobiologie und Krankenhaushygiene OE5210 <br> Carl-Neuberg-Straße 1 <br> 30625 Hannover<br>[leonard.knegendorf@master-bids.de](leonard.knegendorf@master-bids.de)
 Carmen Haubold | Dokumentarin |Klinikum Stuttgart <br> Diagnostische Systeme / PDMS <br> Sattlerstraße 25 <br> 70174 Stuttgart <br>[carmen.haubold@master-bids.de](carmen.haubold@master-bids.de)
 Felix Hans | Arzt | Universitäts-Notfallzentrum <br> Sir-Hans-A-Krebs-Strasse <br> 79111 Freiburg<br> [felix.hans@master-bids.de](felix.hans@master-bids.de)
-
-### Datenmanager: keine
-Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
-Externe Partner : keine
+n.a | Datenmanager
+n.a. |Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
+n.a. | Externe Partner 
 
 
 ## 3.Datenmanagement
