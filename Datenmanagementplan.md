@@ -1,5 +1,5 @@
 ## Inhaltsverzeichnis
-1.    # Administrative Daten
+1.    Administrative Daten
 2.    Verantwortlichkeiten (Kontaktdaten)
 3.    Datenmanagement    
 3.1    Datenerhebung (Daten generieren und bearbeiten)    
