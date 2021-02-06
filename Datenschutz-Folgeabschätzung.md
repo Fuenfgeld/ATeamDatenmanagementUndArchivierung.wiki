@@ -33,17 +33,19 @@ Der Zugriff auf die Quelldaten ist auch aus urheberrechtlichen Gründen nur für
 * Leonard Knegendorf
 * Carmen Haubold
 * Felix Hans<br>
-Das Data warhouse, welches die aggregierten Daten nach der Durchführung der [ETL-Jobs](https://colab.research.google.com/github/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb#scrollTo=el3H6kpDOfoS&line=1&uniqifier=1) enthält ist über [Google Drive](https://drive.google.com/drive/folders/0ANUwIgMQbJv4Uk9PVA) öffentlich zugänglich.
+
+Das Data-Warhouse, welches die aggregierten Daten nach der Durchführung der [ETL-Jobs](https://colab.research.google.com/github/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb#scrollTo=el3H6kpDOfoS&line=1&uniqifier=1) enthält ist über [Google Drive](https://drive.google.com/drive/folders/0ANUwIgMQbJv4Uk9PVA) öffentlich zugänglich.
 
 #### Risiken 
 
 #### Mögliches Risiko 
+Da hier lediglich zu Ausbildungszwecken synthetische Patientendaten verarbeitet werden besteht aus den AnalyseErgebnissen keinerlei Möglichkeit zur Ableitung von Diagnose- oder Therapieempfehlungen für reale Patient*innen. Die Ergebnisse entsprechen nicht tatsächlichen Messwerten oder Erkrankungen und dürfen nicht in Auswertungen von realen Pupulationsdaten einbezogen werden. Für entsprechenden missbräuchlichen Gebrauch unserer Daten und Analysen wird keine Haftung übernommen.
 
-#### Datenverlust (kurze Beschreib­ung):
+#### Datenverlust (kurze Beschreib­ung): Datenverlust im Bereich der Quelldaten führt zur Dayfunktionalität der SQL-Statements und fehlender Auswertebarkit im Bereich der Analysen. Da hier ein reines Forschungsprojekt zu Ausbildungszwecken durchgeführt wird und keine nachgelagerten Systeme oder Prozesse in Abhängigkeit stehen besteht durch Datenverlust nur das o.g. Minimalrisiko.
 
-#### Datenmissbrauch (kurze Beschreibung):
+#### Datenmissbrauch (kurze Beschreibung): Die synthetische Natur der Quelldaten ermöglicht keinerlei Missbrauch der hier verwendeten Daten.
 
-#### Missbrauch durch Kombination mit Zusatzwissen von Dritten (kurze Beschreibung):
+#### Missbrauch durch Kombination mit Zusatzwissen von Dritten (kurze Beschreibung): Auch mit Zusatzwissen bestehen keine Rückverfolgbarkeiten zu realen Personen oder Patienten.
 
 #### anderes Risiko (kurze Beschreibung):
 
