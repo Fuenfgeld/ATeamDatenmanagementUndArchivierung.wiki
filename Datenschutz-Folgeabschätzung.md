@@ -26,7 +26,7 @@ b)      _Werden umfangreich personenbezogene Daten verarbeitet, aus denen sich d
 Die Inhalte der Patientenbezogenen Daten sind in den Tabellen unter [Quelldatenmodell](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell) aufgeführt. Exemplarisch sind hier Patientendaten zu Name, Geburtsdatum, Adresse, Krankenversicherung sowie Gesundheitsdaten und ethnische Daten enthalten. Nicht enthalten sind Passwörter, Religionszugehörigkeit, Partei- und Gewerkschaftszugehörigkeit, Daten aus dem Sexualleben oder Straffälligkeiten.
 
 #### Gibt es eine Anonymisierung/ Pseudonymisierung/ Verschlüsselung der Daten?
-Die Quelldaten liegen bereits in Anonymisierter Form vor. Weitere Pseudonymisierungs- oder Anonymisierungsschritte erfolgten nicht.
+Die Quelldaten liegen bereits in anonymisierter Form vor. Weitere Pseudonymisierungs- oder Anonymisierungsschritte erfolgten nicht.
 
 #### Wer hat Zugriffe?
 Der Zugriff auf die Quelldaten ist auch aus urheberrechtlichen Gründen nur für fogende Projektmitarbeitende möglich:
@@ -53,7 +53,7 @@ Die synthetische Natur der Quelldaten ermöglicht keinerlei Missbrauch der hier 
 Auch mit Zusatzwissen bestehen keine Rückverfolgbarkeit zu realen Personen oder Patient*innen.
 
 #### anderes Risiko:
-Nach Abschluss der Moduls [_Biomedizinische Informatik und Data Science_](https://www.master-bids.hs-mannheim.de/) erfolgte kein Update und keine weitere Überprüfung der hier dokumentierten Codes. Für mögliche Kontamination mit Malware oder Schadsoftware kann daher keine Haftung übernommen werden. Die Ausführung der Codes erfolgt auf eigenes Risiko.
+Nach Abschluss der Moduls [_Biomedizinische Informatik und Data Science_](https://www.master-bids.hs-mannheim.de/) erfolgt kein Update und keine weitere Überprüfung der hier dokumentierten Codes. Für mögliche Kontamination mit Malware oder Schadsoftware kann daher keine Haftung übernommen werden. Die Ausführung der Codes erfolgt auf eigenes Risiko.
 
 #### Grad des Risikos laut [Risikoanalyse](https://www.lda.bayern.de/de/thema_dsfa.html))
 **Geringes Risiko**
