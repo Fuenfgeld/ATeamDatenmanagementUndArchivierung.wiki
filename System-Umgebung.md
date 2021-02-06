@@ -8,6 +8,6 @@
     
 ### Ausführungsort der Codes
 1. Die Codes werden in GitHub aufgerufen und werden dann über Colaboratory ausgeführt.
-Die Bibliothek von seaborn wird für statistische Auswertung der medizinischen Daten genutzt werden.
+Die Bibliothek von seaborn werden für statistische Auswertung der medizinischen Daten genutzt.
 
 2. Ausführungsort des Codes bzw. der Docker Container erfolgt über [Google Colab](https://colab.research.google.com/github/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb) auf deren Servern
