@@ -36,13 +36,15 @@ Der Zugriff auf die Quelldaten ist auch aus urheberrechtlichen Gründen nur für
 
 Das Data-Warhouse, welches die aggregierten Daten nach der Durchführung der [ETL-Jobs](https://colab.research.google.com/github/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb#scrollTo=el3H6kpDOfoS&line=1&uniqifier=1) enthält ist über [Google Drive](https://drive.google.com/drive/folders/0ANUwIgMQbJv4Uk9PVA) öffentlich zugänglich.
 
-#### Risiken 
+***
+
+### Risiken 
 
 #### Mögliches Risiko 
-Da hier lediglich zu Ausbildungszwecken synthetische Patientendaten verarbeitet werden besteht aus den AnalyseErgebnissen keinerlei Möglichkeit zur Ableitung von Diagnose- oder Therapieempfehlungen für reale Patient*innen. Die Ergebnisse entsprechen nicht tatsächlichen Messwerten oder Erkrankungen und dürfen nicht in Auswertungen von realen Pupulationsdaten einbezogen werden. Für entsprechenden missbräuchlichen Gebrauch unserer Daten und Analysen wird keine Haftung übernommen.
+Da hier lediglich zu Ausbildungszwecken synthetische Patientendaten verarbeitet werden besteht aus den Analyse-Ergebnissen keinerlei Möglichkeit zur Ableitung von Diagnose- oder Therapieempfehlungen für reale Patient*innen. Die Ergebnisse entsprechen nicht tatsächlichen Messwerten oder Erkrankungen und dürfen nicht in Auswertungen von realen Populationsdaten einbezogen werden. Für entsprechenden missbräuchlichen Gebrauch unserer Daten und Analysen wird keine Haftung übernommen.
 
 #### Datenverlust 
-Datenverlust im Bereich der Quelldaten führt zur Dayfunktionalität der SQL-Statements und fehlender Auswertebarkit im Bereich der Analysen. Da hier ein reines Forschungsprojekt zu Ausbildungszwecken durchgeführt wird und keine nachgelagerten Systeme oder Prozesse in Abhängigkeit stehen besteht durch Datenverlust nur das o.g. Minimalrisiko.
+Datenverlust im Bereich der Quelldaten führt zur Dysfunktionalität der SQL-Statements und fehlender Auswertebarkit im Bereich der Analysen. Da hier ein reines Forschungsprojekt zu Ausbildungszwecken durchgeführt wird und keine nachgelagerten Systeme oder Prozesse in Abhängigkeit stehen besteht durch Datenverlust nur das o.g. Minimalrisiko.
 
 #### Datenmissbrauch
 Die synthetische Natur der Quelldaten ermöglicht keinerlei Missbrauch der hier verwendeten Daten.
@@ -59,6 +61,8 @@ Nach Abschluss der Moduls [_Biomedizinische Informatik und Data Science_](https:
 Ein geringes Risiko bedeutet, dass weder die mögliche Schwere des Schadens für den Betroffenen noch die Eintrittswahrscheinlichkeit hoch sind und in Kombination weder mittel noch hoch. Bei einem geringen Risiko ergeben sich in der DS-GVO für den Verantwortlichen gewisse Ausnahmen verschiedener Verpflichtungen, so dass manche Maßnahmen nicht durchgeführt werden müssen:
 * Bei einer Datenschutzverletzung ohne Risiko (z. B. harmloser Fehlversand innerhalb einer Organisation) muss die Datenschutzaufsichtsbehörde nicht informiert werden.
 * Ein Verzeichnis der Verarbeitungstätigkeiten ist (unter Berücksichtigung anderer Faktoren wie z. B. unregelmäßige Verarbeitung) bei geringem Risiko nicht zu erstellen.
+
+***
 
 #### Schutzmaßnahmen 
 Es sind keine weiteren Schutzmaßnahmen erforderlich.
