@@ -41,13 +41,17 @@ Das Data-Warhouse, welches die aggregierten Daten nach der Durchführung der [ET
 #### Mögliches Risiko 
 Da hier lediglich zu Ausbildungszwecken synthetische Patientendaten verarbeitet werden besteht aus den AnalyseErgebnissen keinerlei Möglichkeit zur Ableitung von Diagnose- oder Therapieempfehlungen für reale Patient*innen. Die Ergebnisse entsprechen nicht tatsächlichen Messwerten oder Erkrankungen und dürfen nicht in Auswertungen von realen Pupulationsdaten einbezogen werden. Für entsprechenden missbräuchlichen Gebrauch unserer Daten und Analysen wird keine Haftung übernommen.
 
-#### Datenverlust (kurze Beschreib­ung): Datenverlust im Bereich der Quelldaten führt zur Dayfunktionalität der SQL-Statements und fehlender Auswertebarkit im Bereich der Analysen. Da hier ein reines Forschungsprojekt zu Ausbildungszwecken durchgeführt wird und keine nachgelagerten Systeme oder Prozesse in Abhängigkeit stehen besteht durch Datenverlust nur das o.g. Minimalrisiko.
+#### Datenverlust 
+Datenverlust im Bereich der Quelldaten führt zur Dayfunktionalität der SQL-Statements und fehlender Auswertebarkit im Bereich der Analysen. Da hier ein reines Forschungsprojekt zu Ausbildungszwecken durchgeführt wird und keine nachgelagerten Systeme oder Prozesse in Abhängigkeit stehen besteht durch Datenverlust nur das o.g. Minimalrisiko.
 
-#### Datenmissbrauch (kurze Beschreibung): Die synthetische Natur der Quelldaten ermöglicht keinerlei Missbrauch der hier verwendeten Daten.
+#### Datenmissbrauch
+Die synthetische Natur der Quelldaten ermöglicht keinerlei Missbrauch der hier verwendeten Daten.
 
-#### Missbrauch durch Kombination mit Zusatzwissen von Dritten (kurze Beschreibung): Auch mit Zusatzwissen bestehen keine Rückverfolgbarkeiten zu realen Personen oder Patienten.
+#### Missbrauch durch Kombination mit Zusatzwissen von Dritten
+Auch mit Zusatzwissen bestehen keine Rückverfolgbarkeit zu realen Personen oder Patient*innen.
 
-#### anderes Risiko (kurze Beschreibung):
+#### anderes Risiko:
+Nach Abschluss der Moduls [_Biomedizinische Informatik und Data Science_](https://www.master-bids.hs-mannheim.de/) erfolgte kein Update und keine weitere Überprüfung der hier dokumentierten Codes. Für mögliche Kontamination mit Malware oder Schadsoftware kann daher keine Haftung übernommen werden. Die Ausführung der Codes erfolgt auf eigenes Risiko.
 
 #### Grad des Risikos laut [Risikoanalyse](https://www.lda.bayern.de/de/thema_dsfa.html))
 **Geringes Risiko**
@@ -57,6 +61,5 @@ Ein geringes Risiko bedeutet, dass weder die mögliche Schwere des Schadens für
 * Ein Verzeichnis der Verarbeitungstätigkeiten ist (unter Berücksichtigung anderer Faktoren wie z. B. unregelmäßige Verarbeitung) bei geringem Risiko nicht zu erstellen.
 
 #### Schutzmaßnahmen 
-
-Welche Schutzmaßnahmen werden ergriffen um die Risiken zu neutralisieren?
+Es sind keine weiteren Schutzmaßnahmen erforderlich.
 
