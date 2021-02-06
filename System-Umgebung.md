@@ -7,5 +7,7 @@
 1. Die gemeinsame Entwicklung der Codes erfolgte über ein [GitHub](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung)-System
     
 ### Ausführungsort der Codes
-1. Dokumentation der Dependencies wie in dem Video demonstriert (felix kann hierzu kein video finden)
+1. Die Codes werden in GitHub aufgerufen und werden dann über Colaboratory ausgeführt.
+Die Bibliothek von seaborn wird für statistische Auswertung der medizinischen Daten genutzt werden.
+
 2. Ausführungsort des Codes bzw. der Docker Container erfolgt über [Google Colab](https://colab.research.google.com/github/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb) auf deren Servern
