@@ -113,10 +113,28 @@ Die Benutzergruppe Study_Nurse darf nur die Formulare ... anlegen, bearbeiten, l
 (Beratung IT?)
 
 ### 3.3. Datendokumentation und Metadaten erstellen
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in… in Zusammenarbeit mit …
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in Google Drive in Zusammenarbeit mit …
 Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
 Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
-Auflistung aller generierten relevanten (Roh-) Datensätze 
+
+Auflistung aller generierten relevanten (Roh-) Datensätze
+- careplans.csv
+- conditions.csv
+- devices.csv
+- disease.csv
+- encounters.csv
+- imaging_studies.csv
+- immunizations.csv
+- medications.csv
+- observations.csv
+- organizations.csv
+- patients.csv
+- payer_transitions.csv
+- payers.csv
+- procedures.csv
+- providers.csv
+- supplies.csv
+ 
 Auflistung aller relevanten Methoden, Programme, log-files
 Auflistung der Ergebnisdateien
 Metadaten werden in einem XML Schema zur Verfügung gestellt.
