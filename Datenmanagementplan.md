@@ -75,7 +75,8 @@ Oder: Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen …
 
 Die Rohdaten wurden untersucht auf doppelt vorkommende Patienten.
 Nachdem die drei Hypothesen gestellt werden, wurde der Teil der Daten zur Datenanalyse verwendet,<br>
-der für die Hypothesen benötigt wird
+der für die Hypothesen benötigt wird.
+Die statistische Analyse erfolgt mit seaborn.
 
 Verarbeitungsschritte der Rohdaten und Datenanalyse
 Transkription, Bereinigung, Anonymisierung
