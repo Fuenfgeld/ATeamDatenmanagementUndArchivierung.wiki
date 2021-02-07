@@ -73,6 +73,10 @@ Folgende Variablen werden erhoben:
 Die Forschungsdaten werden erfasst über …
 Oder: Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen …
 
+Die Rohdaten wurden untersucht auf doppelt vorkommende Patienten.
+Nachdem die drei Hypothesen gestellt werden, wurde der Teil der Daten zur Datenanalyse verwendet,<br>
+der für die Hypothesen benötigt wird
+
 Verarbeitungsschritte der Rohdaten und Datenanalyse
 Transkription, Bereinigung, Anonymisierung
 Die statistische Analyse erfolgt mit …
