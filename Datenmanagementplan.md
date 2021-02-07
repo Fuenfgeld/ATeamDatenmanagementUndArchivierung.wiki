@@ -148,4 +148,4 @@ Urheberrechte: ?
 Langzeitarchivierung
 Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre auf einem externen Server abgelegt.
 Die zu erwartende Gesamtgröße beträgt maximal xx GB.
-Zusätzlich werden alle Daten intern abgelegt unter ….
+Zusätzlich werden alle Daten intern abgelegt in [Google Drive](https://drive.google.com/drive/u/1/shared-drives).
