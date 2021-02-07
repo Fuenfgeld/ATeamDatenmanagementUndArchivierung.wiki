@@ -41,3 +41,5 @@
 | medication_PAYER_COVERAGE| float64| Zahlungsdeckung|  SourceDB| tb_medications| PAYER_COVERAGE|
 | medication_DISPENSES| float64| Dosierung der Medikamente|  SourceDB| tb_medications| DISPENSES|
 | medications_TOTALCOST| float64| Gesamtkosten der Medikamente|  SourceDB| tb_immunizations| TOTALCOST|
+| Id| object| eindeutige Nummer des Zahlers|  SourceDB| tb_patients| Id|
+| Name| object| Name des Zahlers|  SourceDB| tb_patients| NAME|
