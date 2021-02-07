@@ -130,6 +130,8 @@ Auflistung aller generierten relevanten (Roh-) Datensätze
 - supplies.csv
  
 Auflistung aller relevanten Methoden, Programme, log-files
+- Colaboratory
+
 Auflistung der Ergebnisdateien
 Metadaten werden in einem XML Schema zur Verfügung gestellt.
 
