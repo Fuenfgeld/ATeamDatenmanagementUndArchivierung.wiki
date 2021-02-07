@@ -48,3 +48,7 @@ Da die Geldwerte HEALTHCARE_EXPENSES und HEALTHCARE_COVERAGE in tb_patients nich
 ## ETL-Codes:
 [ETL_create_view.sql](../tree/main/tools/ETL_create_view_central.sql) <br>
 [ETL_process.py](../tree/main/tools/ETL_process.py)
+
+## ER-Modell des Data Warehouse nach ETL-Prozess:
+
+![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/docs/ER_model_of_data_warehouse.svg)
