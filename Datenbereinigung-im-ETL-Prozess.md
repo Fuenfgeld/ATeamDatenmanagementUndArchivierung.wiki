@@ -19,7 +19,20 @@ Folgende Tabellen aus der Quelldatenbank wurden als relevant für die Forschungs
 * tb_medications (innerhalb der zentralen Tabelle) -> Verursacht spezifische Kosten im Zusammenhand mit einer Behandlung.
 * code_translation (als Satellitentabelle) -> In der zentralen Tabelle sollen lediglich SNOMED_CT Codes genutzt werden. Die Bedeutung dieser ist hier erfasst.
 
-Zur Übersicht aller Daten siehe die [Mapping-Tabelle](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mapping-Tabelle).
+Zur Vorstrukturierung dieser Daten wurde mittels SQL eine View auf die Quelldatenbank erzeugt ([ETL_create_view.sql](../tree/main/tools/ETL_create_view_central.sql)):
+
+![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/docs/ETL_view_on_source_data.svg)
+
+
+Diese View wurde dann für die Extraktion im ETL-Prozess mitgenutzt.
+Zur Übersicht aller Daten, die in die Forschungsdatenbasis inkludiert werden, siehe die einzelnen Mapping-Tabellen:
+
+[Mappingtabelle patients](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_patients) <br>
+[Mappingtabelle encounters](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_encounters) <br>
+[Mappingtabelle payers](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_payers) <br>
+[Mappingtabelle code_master](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_code_master)
+
+Eine graphische Zusammenfassung, sowie eine Übersicht findet sich unter [Mappingtabelle - Gesamt](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_Gesamt).
 
 ## 3. Abhängigkeiten innerhalb der Forschungsdatenbasis
 Folgende (mögliche) Abhängigkeiten konnten identifiziert werden:
