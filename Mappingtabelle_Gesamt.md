@@ -46,3 +46,8 @@
 | medication_DISPENSES| float64| Dosierung der Medikamente|  SourceDB| tb_medications| DISPENSES|
 | medications_TOTALCOST| float64| Gesamtkosten der Medikamente|  SourceDB| tb_immunizations| TOTALCOST|
 
+## payers (Stern-Schema)
+| Spaltenname| Datentyp | Beschreibung| Quelldatenbank | Quelltabelle| Quellspalte|
+|-------------- |-----|--------------|-----------------|-------------|------------|
+| Id| object| eindeutige Nummer des Zahlers|  SourceDB| tb_patients| Id|
+| Name| object| Name des Zahlers|  SourceDB| tb_patients| NAME|
