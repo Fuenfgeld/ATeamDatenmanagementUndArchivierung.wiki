@@ -1,3 +1,8 @@
+## Graphische Mapping Übersicht
+
+![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/docs/ETL_mapping.svg)
+
+
 ## patients (Stern-Schema)
 | Spaltenname| Datentyp | Beschreibung| Quelldatenbank | Quelltabelle| Quellspalte|
 |-------------- |-----|--------------|-----------------|-------------|------------|
