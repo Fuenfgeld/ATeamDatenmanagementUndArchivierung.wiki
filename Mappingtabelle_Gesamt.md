@@ -1,6 +1,6 @@
 ## Graphische Mapping Übersicht
 
-![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/docs/ETL_mapping.svg)
+![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/docs/ETL_Mapping.svg)
 
 
 ## patients (Stern-Schema)
