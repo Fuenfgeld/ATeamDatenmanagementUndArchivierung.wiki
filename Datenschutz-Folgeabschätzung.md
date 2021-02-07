@@ -44,7 +44,7 @@ Das Data-Warhouse, welches die aggregierten Daten nach der Durchführung der [ET
 Da hier lediglich zu Ausbildungszwecken synthetische Patientendaten verarbeitet werden besteht aus den Analyse-Ergebnissen keinerlei Möglichkeit zur Ableitung von Diagnose- oder Therapieempfehlungen für reale Patient*innen. Die Ergebnisse entsprechen nicht tatsächlichen Messwerten oder Erkrankungen und dürfen nicht in Auswertungen von realen Populationsdaten einbezogen werden. Für entsprechenden missbräuchlichen Gebrauch unserer Daten und Analysen wird keine Haftung übernommen.
 
 #### Datenverlust 
-Datenverlust im Bereich der Quelldaten führt zur Dysfunktionalität der SQL-Statements und fehlender Auswertebarkit im Bereich der Analysen. Da hier ein reines Forschungsprojekt zu Ausbildungszwecken durchgeführt wird und keine nachgelagerten Systeme oder Prozesse in Abhängigkeit stehen besteht durch Datenverlust nur das o.g. Minimalrisiko.
+Datenverlust im Bereich der Quelldaten führt zur Dysfunktionalität der SQL-Statements und fehlender Auswertebarkeit im Bereich der Analysen. Da hier ein reines Forschungsprojekt zu Ausbildungszwecken durchgeführt wird und keine nachgelagerten Systeme oder Prozesse in Abhängigkeit stehen besteht durch Datenverlust nur das o.g. Minimalrisiko.
 
 #### Datenmissbrauch
 Die synthetische Natur der Quelldaten ermöglicht keinerlei Missbrauch der hier verwendeten Daten.
