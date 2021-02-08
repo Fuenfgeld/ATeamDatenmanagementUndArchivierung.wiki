@@ -26,4 +26,26 @@ _Geimpfte Patienten zeichnen sich durch eine höhere Absicherung der insgesamt a
 
 Patienten mit einem geringen Einkommen lassen sich weniger impfen als gut verdienende Patienten.
 
+### Verteilung der Absicherung der anfallenden Gesundheitskosten (COV_EXP_RATIO) nach Erkrankungen
 ![Hypothese_03](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/COV_EXP_distribution_by_disease.png)
+
+In allen Erkrankungsdatensets findet sich eine ähnliche Verteilung der Absicherung von Gesundheitskosten. Diese stellt sich in einem Range von 0% bis etwas über 40% dar. Die Anzahl der Patienten mit einer bestimmten COV_EXP_RATIO ist pro Erkrankungsdatenset auf maximal 500 Patienten begrenzt, es so aussieht, als würden bestimmte sehr geringe COV_EXP_RATIOs über die verschiedenen Erkrankungen hinweg vielen Patienten zugeordnet werden können. Klare Peaks zeigen sich bei den Krankheitsdatensets Asthma, Lungenkrebs, Dermatitis, und Darmkrebs.
+
+![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/COV_EXP_distribution_stacked.png)
+
+Im Überblick der Verteilung in allen Erkrankungsdatensets zusammen zeigt sich ein klarer Peak von etwa 1150 Patienten im Bereich einer COV_EXP_RATIO nahe 0%. Im Bereich höherer COV_EXP_RATIO befinden sind einzelne Patienten, teilweise auch in Gruppen, deren Anzahl ist vergleichsweise gering.
+
+Um ein klareres Bild des Einflusses von Impfungen auf die Absicherung der Gesundheitskosten zu zeichnen, wurde es als sinnvoll erachtet, die COV_EXP_RATIO in Gruppen mit je gleicher Anzahl von Patienten zu teilen und so eine Gleichverteilung dieser Variable zu erhalten.
+Hierzu wurde ein Diskretisierungsalgorithmus (Sci-Kit Learn KBinsDiscretizer) angewandt.
+Dieser teilte die Patienten auf folgende Gruppen auf:
+
+Gruppe | COV_EXP_RATIO Grenzwert
+----- | -----
+0 | 0,00272109
+1 | 0,00345732
+2 | 0,00903668
+3 | 0,40633803  
+
+Zur Veranschaulichung der Fuktion `immunizations -> COV_EXP_RATIO` wurde hiernach ein JointGrid (Seaborn) gewählt. Außerdem wurde zu jeder Achse ein Histogramm geplottet, um den Effekt des Diskretisierungsalgorithmus noch einmal zu verdeutlichen. Der zunächst beobachtete Umstand, dass in bestimmten Datensets klare Peaks bei der COV_EXP_RATIO bestehen, hatte auf den Plot nach Algorithmusanwendung wenig Einfluss. Eine Analyse mit einem Datensubset, welches ausschließlich die Krankheitsdatensets Metabolisches Syndrom, COVID-19, Brustkrebs und Allergie enthielt, führte zu keinem anderen Verteilungsmuster (Daten nicht gezeigt). 
+
+![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/immunizations_x_COV_EXP_RATIO_binned.png)
