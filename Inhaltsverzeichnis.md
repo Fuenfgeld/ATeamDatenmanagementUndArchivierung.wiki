@@ -1,13 +1,20 @@
-[Datenmanagementplan](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan)
-1.  Administrative Daten<br>
-2.  Verantwortlichkeiten (Kontaktdaten)<br>
-3.  Datenmanagement<br>
-3.1 Datenerhebung (Daten generieren und bearbeiten)<br>
-3.2 Datenspeicherung und Datenzugriff<br>
-3.3 Datendokumentation und Metadaten erstellen<br>
-3.4 Data Sharing<br>
-3.5 Übersicht GitHub Repository
+[Systemumgebung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung)
+- Aufbewahrungsort der Daten
+- Entwicklung des Codes und Projektsteuerung
+- Ausführung des Codes
+- Versionsinformation zum Zeitpunkt der Projekterstellung
+- Anleitung zum Laden des Data Warehouse in das Google Colabbook für die Öffentlichkeit
 
+
+[Datenmanagementplan](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan)
+- Administrative Daten<br>
+- Verantwortlichkeiten (Kontaktdaten)<br>
+- Datenmanagement<br>
+  1. Datenerhebung (Daten generieren und bearbeiten)<br>
+  2. Datenspeicherung und Datenzugriff<br>
+  3. Datendokumentation und Metadaten erstellen<br>
+  4. Data Sharing<br>
+  5. Übersicht GitHub Repository
 
 
 [Datenbereinigung im ETL-Prozess](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess)
