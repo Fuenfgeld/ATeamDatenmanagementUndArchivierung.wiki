@@ -21,6 +21,15 @@
 - Risiken
 - Schutzmaßnahmen
 
+[Quelldatenmodell](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell)
+- Einleitung
+- Architektur der ‚Synthea‘ *.csv files
+- Datenbankimplementierung
+- SQL-Code
+- Überblick Datentypen und Schlüsselbeziehungen
+- Entity-Relationship-Modell angelehnt an die UML-Notation
+- Detaillierte Informationen über die einzelnen Tabellen
+
 [Datenbereinigung im ETL-Prozess](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess)
 - Einleitung
 - Dokumentation der Schritte<br>
