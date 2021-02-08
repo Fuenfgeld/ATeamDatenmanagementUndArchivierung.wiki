@@ -1,3 +1,4 @@
+* [Inhaltsverzeichnis](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Inhaltsverzeichnis)
 * [Wiki-Home](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki)
 * [System-Umgebung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung)
 * [Datenmanagementplan](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan)
