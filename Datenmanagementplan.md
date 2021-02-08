@@ -143,7 +143,9 @@ Alle Daten, die in diesem Projekt verarbeitet werden, werden verfügbar gemacht.
 Die Daten lassen sich in Quelldaten, die noch patientenspezifische Merkmale enthalten und damit als sensitiv einzustufen sind, sowie in Öffentliche Daten, die pseudonymisiert wurden, einteilen. Die Öffentlichen Daten sind als Datenbankdatei (imecos_public.db) in einem öffentlichen Google Drive Ordner abgelegt. Die Quelldaten sind aufgrund des Datenschutzgesetzes ausschließlich für die Projektbeteiligten zugänglich. Zugang kann beantragt werden beim Projektteam.
 
 Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das öffentliche GitHub-Repositorium [Fuenfgeld/ATeamDatenmanagementUndArchivierung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung).
+
 Lizenztyp: MIT License.
+
 Die Daten sind im GitHub-Repositorium gemäß den FAIR-Kriterien organisiert und somit:
 * **Findable:** Durch die GitHub immanente Versionverwaltung ist eine eindeutige Zuordnung der Datensätze möglich. Durch die Dokumentation im Wiki werden umfassende Metadaten und Erläuterungen zu den Daten verfügbar gemacht. In der Dokumentation selbst findet eine umfassende Verlinkung des Dokumentationstextes zu Code-Abschnitten statt, sowie eine Verlinkung auf die Dokumentation im Code, damit eine eindeutige Zuordnung der Metadaten zu entsprechenden Datensätzen gewährleistet ist.
 Zusätzlich wurde bei der Erstellung von erläuternden Texten im Wiki darauf geachtet, spezifische Schlagworte wie beispielsweise `SNOMED CT`, `Machine Learning`, `Data Warehouse` zu verwenden, die nicht nur der präzisen Dokumentation von Datenfluss und -manipulation genügen, sondern auch den Anspruch einer Suchmaschinenoptimierung (SEO) erfüllen, sodass eine gute Indizierung durch Suchmaschinen die Auffindbarkeit der Daten für die Öffentlichkeit zusätzlich steigert.
