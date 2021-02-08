@@ -5,7 +5,6 @@
 - Versionsinformation zum Zeitpunkt der Projekterstellung
 - Anleitung zum Laden des Data Warehouse in das Google Colabbook für die Öffentlichkeit
 
-
 [Datenmanagementplan](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan)
 - Administrative Daten<br>
 - Verantwortlichkeiten (Kontaktdaten)<br>
@@ -16,6 +15,11 @@
   4. Data Sharing<br>
   5. Übersicht GitHub Repository<br>
 
+[Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenschutz-Folgeabsch%C3%A4tzung)
+- Kurzbeschreibung des Projektes (Zweckbestimmung)
+- Systematische Beschreibung der geplanten Verarbeitungsvorgänge und der Zwecke der Verarbeitung
+- Risiken
+- Schutzmaßnahmen
 
 [Datenbereinigung im ETL-Prozess](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess)
 - Einleitung
