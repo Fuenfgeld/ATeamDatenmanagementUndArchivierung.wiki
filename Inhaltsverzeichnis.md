@@ -1,9 +1,9 @@
 [Wiki - Home](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki)
 - Einführung
-- Struktur
-  -> Administrative Dokumentation
-  -> Technische Dokumentation
-  -> Dokumentation der Ergebnisse
+- Struktur<br>
+  -> Administrative Dokumentation<br>
+  -> Technische Dokumentation<br>
+  -> Dokumentation der Ergebnisse<br>
 
 [Systemumgebung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung)
 - Aufbewahrungsort der Daten
