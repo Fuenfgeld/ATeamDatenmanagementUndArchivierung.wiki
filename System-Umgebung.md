@@ -44,3 +44,13 @@ Nun ist das Colabbbook Masterfile ausführbar.
 
 6. Öffnen des [`IMECOS_master.ipynb`](https://colab.research.google.com/github/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb#scrollTo=kGEjdlPnxM11)
 7. Bitte zuerst die Zelle unterhalb des Textes "Initialisierung für die Öffentlichkeit" ausführen, um die Datenbank aus dem Google Drive in das Colabbook zu laden. Während dieses Prozesses muss eine Anmeldung im Google Konto, was für die Speicherung der Datenbank unter Punkten 1-5 genutzt wurde, erfolgen. Außerdem müssen Google Drive Berechtigungen zum Zugriff auf das Google Konto gewährt werden.
+8. Zum Ende des Initialisierungsprozess wird für jeden Tabelle der Datenbank eine Hash-Summe ausgegeben. Folgende Hash-Summen zeigen eine korrekte Datenbank an:
+
+Tabelle | Hash-Summe
+----- | -----
+encounters | -8064858177655843232
+patients | -6782052882837843746
+payers | 7404035236410964453
+code_master | -6726061372865899500
+
+Damit ist die Initialisierung der Forschungsdatenbank erfolgreich abgeschlossen. Alle nachfolgenden Zellen im Google Colabbook Masterfile sind ausführbar.
