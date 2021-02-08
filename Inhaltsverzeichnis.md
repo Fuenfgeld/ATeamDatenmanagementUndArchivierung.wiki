@@ -42,3 +42,10 @@
 [Datenqualität](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t)
 - Identifikation von Redundanzen und Unstimmigkeiten – Data Clearing
 - Identifikation von Fehlern und Ausreißern in der Datenbasis - Preliminary Data Analysis
+
+[Forschungsergebnisse](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse)
+- Hintergrund
+- Hypothese 1
+- Hypothese 2
+- Hypothese 3
+- Verteilung der Absicherung der anfallenden Gesundheitskosten (COV_EXP_RATIO) nach Erkrankungen
