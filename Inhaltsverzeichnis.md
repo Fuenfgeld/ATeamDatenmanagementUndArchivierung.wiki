@@ -38,3 +38,7 @@
   4. Durchgeführte Transformationsschritte<br>
 - ETL-Codes
 - ER-Modell des Data Warehouses nach ETL-Prozess
+
+[Datenqualität](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t)
+- Identifikation von Redundanzen und Unstimmigkeiten – Data Clearing
+- Identifikation von Fehlern und Ausreißern in der Datenbasis - Preliminary Data Analysis
