@@ -14,7 +14,7 @@
   2. Datenspeicherung und Datenzugriff<br>
   3. Datendokumentation und Metadaten erstellen<br>
   4. Data Sharing<br>
-  5. Übersicht GitHub Repository
+  5. Übersicht GitHub Repository<br>
 
 
 [Datenbereinigung im ETL-Prozess](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess)
