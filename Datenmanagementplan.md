@@ -139,14 +139,17 @@ Metadaten werden in einem XML Schema zur Verfügung gestellt.
 ### 3.4. Data Sharing
 
 Publikation, Verfügbarmachung der Daten
-Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über den Projektleiter Herrn A-Team.
+Alle Daten, die in diesem Projekt verarbeitet werden, werden verfügbar gemacht.
+Die Daten lassen sich in Quelldaten, die noch patientenspezifische Merkmale enthalten und damit als sensitiv einzustufen sind, sowie in Öffentliche Daten, die pseudonymisiert wurden, einteilen. Die Öffentlichen Daten sind als Datenbankdatei (imecos_public.db) in einem öffentlichen Google Drive Ordner abgelegt. Die Quelldaten sind aufgrund des Datenschutzgesetzes ausschließlich für die Projektbeteiligten zugänglich. Zugang kann beantragt werden beim Projektteam.
 
-Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das Repositorium xx.
-Lizenztyp: Creative Commons CC BY Lizenz.
-Urheberrechte: ?
-
-
-Langzeitarchivierung
-Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für 10 Jahre auf einem externen Server abgelegt.
-Die zu erwartende Gesamtgröße beträgt maximal xx GB.
-Zusätzlich werden alle Daten intern abgelegt in [Google Drive](https://drive.google.com/drive/u/1/shared-drives).
+Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das öffentliche GitHub-Repositorium [Fuenfgeld/ATeamDatenmanagementUndArchivierung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung).
+Lizenztyp: MIT License.
+Die Daten sind im GitHub-Repositorium gemäß den FAIR-Kriterien organisiert und somit:
+* **Findable:** Durch die GitHub immanente Versionverwaltung ist eine eindeutige Zuordnung der Datensätze möglich. Durch die Dokumentation im Wiki werden umfassende Metadaten und Erläuterungen zu den Daten verfügbar gemacht. In der Dokumentation selbst findet eine umfassende Verlinkung des Dokumentationstextes zu Code-Abschnitten statt, sowie eine Verlinkung auf die Dokumentation im Code, damit eine eindeutige Zuordnung der Metadaten zu entsprechenden Datensätzen gewährleistet ist.
+Zusätzlich wurde bei der Erstellung von erläuternden Texten im Wiki darauf geachtet, spezifische Schlagworte wie beispielsweise `SNOMED CT`, `Machine Learning`, `Data Warehouse` zu verwenden, die nicht nur der präzisen Dokumentation von Datenfluss und -manipulation genügen, sondern auch den Anspruch einer Suchmaschinenoptimierung (SEO) erfüllen, sodass eine gute Indizierung durch Suchmaschinen die Auffindbarkeit der Daten für die Öffentlichkeit zusätzlich steigert.
+* **Accessible:** Das GitHub-Repositorium nutzt https als Kommunikationsprotokoll und bietet eine umfangreiche grafische Benutzeroberfläche, sodass einfach und sicher auf die Datendokumentation und Datenauswertung zugegriffen werden kann. Die Schritte der Datenverarbeitung im einzelnen können hier auch ohne Konto bei GitHub und/oder Google nachvollzogen werden. Lediglich für eine eigene Ausführung der durchgeführten Analysen oder weitergehende Analysen durch die Öffentlichkeit ist ein Google-Konto Voraussetzung (siehe [System-Umgebung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung)).
+* **Interoperable:** Die Architektur des Repositoriums ist so gewählt, dass das Google Colabbook Masterfile lediglich als Umgebung für die Ausführung einzelner Code-Bausteine dient, die in Python und oder SQL abgefasst sind. Somit sind entsprechende Abschnitte auch in anderen Umgebungen ausführbar. Für das Data Warehouse wurden Codes verwendet, die durch den SNOMED CT Standard ihrerseits den FAIR Kriterien entsprechen. Auf eine weitere Kodierung von kategorialen Variablen im Data Warehouse selbst wurde verzichtet, um die Interoperabilität zu gewährleisten und nicht eine eigens gewählte standardlose Kodierung von Variablen zu nutzen.  
+* **Reusable:** Durch die eingerichtete Datenbankinitialisierung für die Öffentlichkeit wurde die Möglichkeit geschaffen in derselben System-Umgebung wie die Projektbeteiligten eigene Datenanalysen durchführen zu können. Der Aufbau des Data Warehouse, also der enthaltenen Tabellen und Attribute, wird in der Dokumentation ausführlich für die Öffentlichkeit erklärt, sodass die Dokumentation die Nutzung der Möglichkeiten für die Öffentlichkeit unterstützt.
+Langzeitarchivierung:
+Die Dokumentation der Versionen genutzter Pakete sowie von Hash-Summen in der genannten System-Umgebung ermöglicht es, die Daten auf diese Weise für einen Zeitraum von mindestens zehn Jahren zu nutzen, da die genaue Konfiguration der Pakete wiederhergestellt werden kann, falls die Hash-Summen beim Zugang für die Öffentlichkeit in der Zukunft nicht mehr übereinstimmen sollten. 
+Zusätzlich werden alle Quelldaten sowie die erstellten Plots intern abgelegt in [Google Drive](https://drive.google.com/drive/u/1/shared-drives/IMECOS).
