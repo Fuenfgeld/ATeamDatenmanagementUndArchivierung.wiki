@@ -49,7 +49,7 @@
 | BASE_MEDICATION_COST| float64| Grundkosten der Medikamente|  SourceDB| tb_medications| BASE_COST|
 | medication_PAYER_COVERAGE| float64| Zahlungsdeckung|  SourceDB| tb_medications| PAYER_COVERAGE|
 | medication_DISPENSES| float64| Dosierung der Medikamente|  SourceDB| tb_medications| DISPENSES|
-| medications_TOTALCOST| float64| Gesamtkosten der Medikamente|  SourceDB| tb_immunizations| TOTALCOST|
+| medication_TOTALCOST| float64| Gesamtkosten der Medikamente|  SourceDB| tb_immunizations| TOTALCOST|
 
 ## payers (Stern-Schema)
 | Spaltenname| Datentyp | Beschreibung| Quelldatenbank | Quelltabelle| Quellspalte|
