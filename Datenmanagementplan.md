@@ -67,7 +67,7 @@ n.a. | Externe Partner
 ## 3.Datenmanagement
 
 ### 3.1. Datenerhebung (Daten generieren und bearbeiten)
- Die Datengrundlage dieses Projektes wird durch synthetische Patientendaten gestellt.
+ Die Datengrundlage dieses Projektes wird durch synthetische Patientendaten gestellt. Der Aufbau der synthetischen Daten ist [hier](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#architektur-der-synthea-csv-files) beschrieben. 
 Beschreibung der zu erhebenden Forschungsdaten
 Voraussetzung: Einverständniserklärungen…
 Folgende Variablen werden erhoben:
