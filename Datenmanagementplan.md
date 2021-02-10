@@ -117,19 +117,7 @@ Auflistung aller generierten relevanten (Roh-) Datensätze
 - [patients](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_patients)
 - [encounters](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_encounters)
 - [payers](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_payers)
-- disease.csv
-- encounters.csv
-- imaging_studies.csv
-- immunizations.csv
-- medications.csv
-- observations.csv
-- organizations.csv
-- patients.csv
-- payer_transitions.csv
-- payers.csv
-- procedures.csv
-- providers.csv
-- supplies.csv
+- [code_master](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_code_master)
  
 Auflistung aller relevanten Methoden, Programme, log-files
 - Colaboratory
