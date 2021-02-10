@@ -1,6 +1,6 @@
 [Wiki - Home](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki)
 - [Einführung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki#einf%C3%BChrung)
-- Struktur<br>
+- [Struktur](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki#struktur)<br>
   -> Administrative Dokumentation<br>
   -> Technische Dokumentation<br>
   -> Dokumentation der Ergebnisse<br>
