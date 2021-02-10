@@ -41,7 +41,7 @@
 - [Detaillierte Information über die einzelnen Tabellen](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#detaillierte-information-%C3%BCber-die-einzelnen-tabellen)
 
 ## [Datenbereinigung im ETL-Prozess](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess)
-- Einleitung
+- [Einleitung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess#einleitung)
 - Dokumentation der Schritte<br>
   -> Identifikation der Forschungsdatenbasis<br>
   -> Abhängigkeiten innerhalb der Forschungsdatenbasis<br>
