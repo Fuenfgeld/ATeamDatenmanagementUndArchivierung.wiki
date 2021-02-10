@@ -53,6 +53,7 @@
 - [Identifikation von Redundanzen und Unstimmigkeiten - Data Clearing](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t#identifikation-von-redundanzen-und-unstimmigkeiten---data-clearing)
 - [Identifikation von Fehlern und Ausreißern in der Datenbasis - Preliminary Data Analysis](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t#identifikation-von-fehlern-und-ausrei%C3%9Fern-in-der-datenbasis---preliminary-data-analysis)<br>
   -> [COV_EXP_RATIO](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t#cov_exp_ratio)<br>
+  -> [ENCOUNTERCLASS](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t#encounterclass)
 
 ## [Forschungsergebnisse](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse)
 - Hintergrund
