@@ -13,7 +13,7 @@
 - [Anleitung zum Laden des Data Warehouse in das Google Colabbook für die Öffentlichkeit](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung#anleitung-zum-laden-des-data-warehouse-in-das-google-colabbook-f%C3%BCr-die-%C3%96ffentlichkeit)
 
 ## [Datenmanagementplan](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan)
-- Administrative Daten<br>
+- [Administrative Daten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#1-administrative-daten)<br>
 - Verantwortlichkeiten (Kontaktdaten)<br>
 - Datenmanagement<br>
   -> Datenerhebung (Daten generieren und bearbeiten)<br>
