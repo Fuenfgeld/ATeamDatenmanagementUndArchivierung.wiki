@@ -15,7 +15,7 @@
 ## [Datenmanagementplan](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan)
 - [Administrative Daten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#1-administrative-daten)<br>
 - [Verantwortlichkeiten (Kontaktdaten)](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#2-verantwortlichkeiten-kontaktdaten)<br>
-- Datenmanagement<br>
+- [Datenmanagement](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#3datenmanagement)<br>
   -> Datenerhebung (Daten generieren und bearbeiten)<br>
   -> Datenspeicherung und Datenzugriff<br>
   -> Datendokumentation und Metadaten erstellen<br>
