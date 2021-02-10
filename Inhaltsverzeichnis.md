@@ -50,7 +50,7 @@
 - [ER-Modell des Data Warehouses nach ETL-Prozess](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess#er-modell-des-data-warehouse-nach-etl-prozess)
 
 ## [Datenqualität](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t)
-- Identifikation von Redundanzen und Unstimmigkeiten – Data Clearing
+- [Identifikation von Redundanzen und Unstimmigkeiten - Data Clearing](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t#identifikation-von-redundanzen-und-unstimmigkeiten---data-clearing)Identifikation von Redundanzen und Unstimmigkeiten – Data Clearing
 - Identifikation von Fehlern und Ausreißern in der Datenbasis - Preliminary Data Analysis
 
 ## [Forschungsergebnisse](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse)
