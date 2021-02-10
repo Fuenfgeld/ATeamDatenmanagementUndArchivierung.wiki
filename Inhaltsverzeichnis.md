@@ -15,6 +15,7 @@
 ## [Datenmanagementplan](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan)
 - [Administrative Daten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#1-administrative-daten)<br>
   -> [Projektbeschreibung mit Datensatzbeschreibung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#projektbeschreibung-mit-datensatzbeschreibung)
+  -> [Forschungsförderer und -programm bzw. Eigenfinanzierung Zuständigkeiten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#forschungsf%C3%B6rderer-und-programm-bzw-eigenfinanzierung--zus%C3%A4ndigkeiten)
 - [Verantwortlichkeiten (Kontaktdaten)](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#2-verantwortlichkeiten-kontaktdaten)<br>
 - [Datenmanagement](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#3datenmanagement)<br>
   -> [Datenerhebung (Daten generieren und bearbeiten)](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#31-datenerhebung-daten-generieren-und-bearbeiten)<br>
