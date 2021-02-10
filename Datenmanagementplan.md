@@ -114,7 +114,7 @@ Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter 
 Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
 
 Auflistung aller generierten relevanten (Roh-) Datensätze
-- careplans.csv
+- [patients](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_patients)
 - conditions.csv
 - devices.csv
 - disease.csv
