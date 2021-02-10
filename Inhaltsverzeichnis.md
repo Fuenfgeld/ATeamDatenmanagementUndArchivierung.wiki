@@ -30,7 +30,7 @@
 
 ## [Quelldatenmodell](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell)
 - [Einleitung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#einleitung)
-- Architektur der ‚Synthea‘ *.csv files
+- [Architektur der Synthea *csv files](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#architektur-der-synthea-csv-files)
 - Datenbankimplementierung
 - SQL-Code
 - Überblick Datentypen und Schlüsselbeziehungen
