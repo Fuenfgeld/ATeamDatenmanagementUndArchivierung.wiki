@@ -118,9 +118,14 @@ Auflistung aller generierten relevanten (Roh-) Datensätze
 - [payers](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_payers)
 - [code_master](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_code_master)
  
-Auflistung aller relevanten Methoden, Programme, log-files
+Auflistung aller relevanten Programme
 - [Colaboratory](https://colab.research.google.com/drive/1IDVyVTazrVZkc43le15Df46h3f5zV-_V)
 - [GitHub](https://github.com/)
+
+Auflistung aller relevanten Methoden
+
+Auflistung aller relevanten log-files
+- [Übersicht GitHub-Repository](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/%C3%9Cbersicht-GitHub-Repository)
 
 Auflistung der Ergebnisdateien
 Metadaten werden in einem XML Schema zur Verfügung gestellt.
