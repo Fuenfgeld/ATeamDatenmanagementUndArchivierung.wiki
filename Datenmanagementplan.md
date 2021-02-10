@@ -1,7 +1,7 @@
 ## Inhaltsverzeichnis
 1.    [Administrative Daten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#1-administrative-daten)
 2.    [Verantwortlichkeiten (Kontaktdaten)](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#2-verantwortlichkeiten-kontaktdaten)
-3.    Datenmanagement    
+3.    [Datenmanagement](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#3datenmanagement)
 3.1    Datenerhebung (Daten generieren und bearbeiten)    
 3.2    Datenspeicherung und Datenzugriff <br>
 3.3    Datendokumentation und Metadaten erstellen<br>
