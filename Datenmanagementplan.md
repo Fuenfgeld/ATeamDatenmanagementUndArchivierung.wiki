@@ -116,7 +116,7 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
 Auflistung aller generierten relevanten (Roh-) Datensätze
 - [patients](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_patients)
 - [encounters](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_encounters)
-- devices.csv
+- [payers](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_payers)
 - disease.csv
 - encounters.csv
 - imaging_studies.csv
