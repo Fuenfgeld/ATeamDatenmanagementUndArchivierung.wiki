@@ -17,7 +17,7 @@
 - [Verantwortlichkeiten (Kontaktdaten)](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#2-verantwortlichkeiten-kontaktdaten)<br>
 - [Datenmanagement](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#3datenmanagement)<br>
   -> [Datenerhebung (Daten generieren und bearbeiten)](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#31-datenerhebung-daten-generieren-und-bearbeiten)<br>
-  -> Datenspeicherung und Datenzugriff<br>
+  -> [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#32-datenspeicherung-und-datenzugriff)<br>
   -> Datendokumentation und Metadaten erstellen<br>
   -> Data Sharing<br>
   -> Übersicht GitHub Repository<br>
