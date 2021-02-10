@@ -3,7 +3,7 @@
 - [Struktur](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki#struktur)<br>
   -> [Administrative Dokumentation](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki#administrative-dokumentation)<br>
   -> [Technische Dokumentation](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki#technische-dokumentation)<br>
-  -> Dokumentation der Ergebnisse<br>
+  -> [Dokumentation der Ergebnisse](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki#dokumentation-der-ergebnisse)<br>
 
 [Systemumgebung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung)
 - Aufbewahrungsort der Daten
