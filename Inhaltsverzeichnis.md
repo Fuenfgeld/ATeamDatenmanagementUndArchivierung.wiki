@@ -26,7 +26,7 @@
 - [Systematische Beschreibung der geplanten Verarbeitungsvorgänge und der Zwecke der Verarbeitung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenschutz-Folgeabsch%C3%A4tzung#systematische-beschreibung-der-geplanten-verarbeitungsvorg%C3%A4nge-und-der-zwecke-der-verarbeitung)
 - [Personenbezogene Daten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenschutz-Folgeabsch%C3%A4tzung#personenbezogene-daten)
 - [Risiken](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenschutz-Folgeabsch%C3%A4tzung#risiken)
-- Schutzmaßnahmen
+- [Schutzmaßnahmen](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenschutz-Folgeabsch%C3%A4tzung#schutzma%C3%9Fnahmen)
 
 ## [Quelldatenmodell](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell)
 - Einleitung
