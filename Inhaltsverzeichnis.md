@@ -59,7 +59,7 @@
 ## [Forschungsergebnisse](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse)
 - [IMECOS - immunization impact on emergency visits and health care costs](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#imecos---immunization-impact-on-emergency-visits-and-health-care-costs)<br>
   -> [Hintergrund](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#hintergrund)<br>
-  -> [Hypothese 1](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#hypothese-1)
-  -> [Hypothese 2](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#hypothese-2)
-- Hypothese 3
+  -> [Hypothese 1](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#hypothese-1)<br>
+  -> [Hypothese 2](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#hypothese-2)<br>
+  -> [Hypothese 3](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#hypothese-3)<br>
 - Verteilung der Absicherung der anfallenden Gesundheitskosten (COV_EXP_RATIO) nach Erkrankungen
