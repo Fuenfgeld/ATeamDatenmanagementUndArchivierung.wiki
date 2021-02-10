@@ -57,6 +57,7 @@
   -> [ENCOUNTERCLASS](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t#encounterclass)
 
 ## [Forschungsergebnisse](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse)
+- [IMECOS - immunization impact on emergency visits and health care costs](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#imecos---immunization-impact-on-emergency-visits-and-health-care-costs)
 - Hintergrund
 - Hypothese 1
 - Hypothese 2
