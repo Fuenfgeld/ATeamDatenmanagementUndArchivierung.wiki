@@ -22,7 +22,7 @@
   -> [Data Sharing](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#34-data-sharing)<br>
 
 ## [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenschutz-Folgeabsch%C3%A4tzung)
-- Kurzbeschreibung des Projektes (Zweckbestimmung)
+- [Kurzbeschreibung des Projektes (Zweckbestimmung)](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenschutz-Folgeabsch%C3%A4tzung#kurzbeschreibung-des-projektes-zweckbestimmung)
 - Systematische Beschreibung der geplanten Verarbeitungsvorgänge und der Zwecke der Verarbeitung
 - Risiken
 - Schutzmaßnahmen
