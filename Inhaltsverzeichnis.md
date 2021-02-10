@@ -10,9 +10,9 @@
 - [Entwicklung des Codes und Projektsteuerung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung#entwicklung-des-codes-und-projektsteuerung)
 - [Ausführungsort des Codes](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung#ausf%C3%BChrungsort-der-codes)
 - [Versionsinformation zum Zeitpunkt der Projektsteuerung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung#versionsinformation-zum-zeitpunkt-der-projekterstellung)
-- [Anleitung zum Laden des Data Warehouse in das Google Colabbook für die Öffentlichkeit](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung#anleitung-zum-laden-des-data-warehouse-in-das-google-colabbook-f%C3%BCr-die-%C3%96ffentlichkeit)Anleitung zum Laden des Data Warehouse in das Google Colabbook für die Öffentlichkeit
+- [Anleitung zum Laden des Data Warehouse in das Google Colabbook für die Öffentlichkeit](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung#anleitung-zum-laden-des-data-warehouse-in-das-google-colabbook-f%C3%BCr-die-%C3%96ffentlichkeit)
 
-[Datenmanagementplan](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan)
+## [Datenmanagementplan](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan)
 - Administrative Daten<br>
 - Verantwortlichkeiten (Kontaktdaten)<br>
 - Datenmanagement<br>
