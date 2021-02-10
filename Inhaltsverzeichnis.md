@@ -30,8 +30,8 @@
 
 ## [Quelldatenmodell](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell)
 - [Einleitung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#einleitung)
-- [Architektur der Synthea *csv files](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#architektur-der-synthea-csv-files)
-- Datenbankimplementierung
+- [Architektur der 'Synthea' *.csv files](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#architektur-der-synthea-csv-files)
+- [Datenbankimplementierung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#datenbank-implementierung)
 - SQL-Code
 - Überblick Datentypen und Schlüsselbeziehungen
 - Entity-Relationship-Modell angelehnt an die UML-Notation
