@@ -6,7 +6,6 @@
 3.2    [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#32-datenspeicherung-und-datenzugriff) <br>
 3.3    [Datendokumentation und Metadaten erstellen](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#33-datendokumentation-und-metadaten-erstellen)<br>
 3.4    [Data Sharing](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#34-data-sharing)<br>
-3.5    Übersicht GitHub Repository 
 
 ***
 
