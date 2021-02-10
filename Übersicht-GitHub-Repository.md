@@ -1,4 +1,4 @@
-### Übersicht GitHub Repository [`Fuenfgeld/ATeamDatenmanagementUndArchivierung`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung)
+###[`Fuenfgeld/ATeamDatenmanagementUndArchivierung`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung)
 
 Pfad | Dateiname | Sprache/Dateiformat | Ausführungsumgebung | Datenzugriff | Zweck
 ----- | ----- | ----- | ----- | ----- | -----
