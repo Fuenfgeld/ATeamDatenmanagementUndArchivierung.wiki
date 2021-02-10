@@ -20,15 +20,14 @@
   -> [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#32-datenspeicherung-und-datenzugriff)<br>
   -> [Datendokumentation und Metadaten erstellen](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#33-datendokumentation-und-metadaten-erstellen)<br>
   -> [Data Sharing](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan#34-data-sharing)<br>
-  -> Übersicht GitHub Repository<br>
 
-[Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenschutz-Folgeabsch%C3%A4tzung)
+## [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenschutz-Folgeabsch%C3%A4tzung)
 - Kurzbeschreibung des Projektes (Zweckbestimmung)
 - Systematische Beschreibung der geplanten Verarbeitungsvorgänge und der Zwecke der Verarbeitung
 - Risiken
 - Schutzmaßnahmen
 
-[Quelldatenmodell](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell)
+## [Quelldatenmodell](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell)
 - Einleitung
 - Architektur der ‚Synthea‘ *.csv files
 - Datenbankimplementierung
@@ -37,7 +36,7 @@
 - Entity-Relationship-Modell angelehnt an die UML-Notation
 - Detaillierte Informationen über die einzelnen Tabellen
 
-[Datenbereinigung im ETL-Prozess](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess)
+## [Datenbereinigung im ETL-Prozess](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess)
 - Einleitung
 - Dokumentation der Schritte<br>
   -> Identifikation der Forschungsdatenbasis<br>
@@ -46,11 +45,11 @@
 - ETL-Codes
 - ER-Modell des Data Warehouses nach ETL-Prozess
 
-[Datenqualität](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t)
+## [Datenqualität](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t)
 - Identifikation von Redundanzen und Unstimmigkeiten – Data Clearing
 - Identifikation von Fehlern und Ausreißern in der Datenbasis - Preliminary Data Analysis
 
-[Forschungsergebnisse](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse)
+## [Forschungsergebnisse](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse)
 - Hintergrund
 - Hypothese 1
 - Hypothese 2
