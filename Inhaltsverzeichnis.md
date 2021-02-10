@@ -62,4 +62,4 @@
   -> [Hypothese 1](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#hypothese-1)<br>
   -> [Hypothese 2](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#hypothese-2)<br>
   -> [Hypothese 3](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#hypothese-3)<br>
-- Verteilung der Absicherung der anfallenden Gesundheitskosten (COV_EXP_RATIO) nach Erkrankungen
+  -> [Verteilung der Absicherung der anfallenden Gesundheitskosten (COV_EXP_RATIO) nach Erkrankungen](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#verteilung-der-absicherung-der-anfallenden-gesundheitskosten-cov_exp_ratio-nach-erkrankungen)
