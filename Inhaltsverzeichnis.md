@@ -34,7 +34,7 @@
 - [Datenbankimplementierung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#datenbank-implementierung)
 - [SQL-Code](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#sql-code)
 - [Entity-Relationship-Modell angelehnt an die UML-Notation](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#entity-relationship-modell-angelehnt-an-die-uml-notation)
-- Detaillierte Informationen über die einzelnen Tabellen
+- [Detaillierte Information über die einzelnen Tabellen](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#detaillierte-information-%C3%BCber-die-einzelnen-tabellen)
 
 ## [Datenbereinigung im ETL-Prozess](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess)
 - Einleitung
