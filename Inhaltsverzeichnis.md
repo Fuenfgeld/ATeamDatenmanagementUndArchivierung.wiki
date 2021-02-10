@@ -45,7 +45,7 @@
 - [Dokumentation der Schritte](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess#dokumentation-der-schritte)<br>
   -> [Identifikation der Forschungsdatenbasis](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess#2-identifikation-der-forschungsdatenbasis)<br>
   -> [Abhängigkeiten innerhalb der Forschungsdatenbasis](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess#3-abh%C3%A4ngigkeiten-innerhalb-der-forschungsdatenbasis)<br>
-  -> Durchgeführte Transformationsschritte<br>
+  -> [Durchgeführte Transformationsschritte](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess#4-durchgef%C3%BChrte-transformationsschritte)<br>
 - ETL-Codes
 - ER-Modell des Data Warehouses nach ETL-Prozess
 
