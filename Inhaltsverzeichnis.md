@@ -1,12 +1,12 @@
-[Wiki - Home](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki)
+## [Wiki - Home](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki)
 - [Einführung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki#einf%C3%BChrung)
 - [Struktur](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki#struktur)<br>
   -> [Administrative Dokumentation](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki#administrative-dokumentation)<br>
   -> [Technische Dokumentation](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki#technische-dokumentation)<br>
   -> [Dokumentation der Ergebnisse](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki#dokumentation-der-ergebnisse)<br>
 
-[Systemumgebung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung)
-- Aufbewahrungsort der Daten
+## [Systemumgebung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung)
+- [Aufbewahrungsort der Daten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung#aufbewahrungsort-der-daten)
 - Entwicklung des Codes und Projektsteuerung
 - Ausführung des Codes
 - Versionsinformation zum Zeitpunkt der Projekterstellung
