@@ -108,9 +108,18 @@ Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Pa
 (Beratung IT?)
 
 ### 3.3. Datendokumentation und Metadaten erstellen
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in Google Drive in Zusammenarbeit mit …
-Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und in einem GitHub Repository zur Verfügung gestellt. Alle Codes werden außerdem als Archiv in Google-Drive gespeichert.
+Die angefertigten Auswertungen und Berechnungen auf Grundlage der Daten bleiben als Ausgabe im Google Colabbook einsehbar.
+Eine zusätzliche Dokumentation der Forschungsdaten erfolgt im Wiki des GitHub Repository unter Nutzung von Schlagwörtern nach fachspezifischen Thesauri.
+
+Eine Übersicht über die Dokumentation bietet das [Inhaltsverzeichnis des Wiki](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Inhaltsverzeichnis)
+
 Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
+* [`COV_EXP_distribution_by_disease.png`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/COV_EXP_distribution_by_disease.png)
+* [`COV_EXP_distribution_stacked.png`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/COV_EXP_distribution_stacked.png)
+* [`COV_EXP_outlier.png`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/COV_EXP_outlier.png)
+* [`ENCOUNTERCLASS_by_disease.png`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ENCOUNTERCLASS_by_disease.png)
+* [`immunizations_x_COV_EXP_RATIO_binned.png`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/immunizations_x_COV_EXP_RATIO_binned.png)
 
 ### Auflistung aller generierten relevanten (Roh-) Datensätze
 - [patients](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_patients)
@@ -123,12 +132,12 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
 - [GitHub](https://github.com/)
 
 ### Auflistung aller relevanten Methoden
-
-### Auflistung aller relevanten log-files
 - [Übersicht GitHub-Repository](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/%C3%9Cbersicht-GitHub-Repository)
 
-Auflistung der Ergebnisdateien
-Metadaten werden in einem XML Schema zur Verfügung gestellt.
+### Auflistung aller relevanten log-files
+- GitHub Metadaten (Issues, Versionsverlauf)
+- Ausgaben von ausgeführten Zellen im Google Colabbook
+
 
 ### 3.4. Data Sharing
 
