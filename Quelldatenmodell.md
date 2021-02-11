@@ -84,7 +84,7 @@ Auf eine manuelle Erstellung von Indizes wurde verzichtet, da in den aktuellen S
 ## SQL-Code
 Die SQL-Statements zur Erstellung der Tabellen und Schlüsselbeziehungen finden sich in folgender Datei: [`create_statements_source_db.sql`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/tools/create_statements_source_db.sql)
 
-## Überblick Datentypen und Schlüsselbeziehungen
+## Datentypen und Schlüsselbeziehungen
 Verschiedene Maßnahmen sollen sicherstellen, dass alle Daten der *.csv Dateien innerhalb der einzelnen Erkrankungs-Datencluster in die Datenbank eingetragen werden können: 
 1. In jede Tabelle wurde das Attribut 'DATASET_ORIGIN' eingefügt, um die Nachvollziehbarkeit und Zuordnung zur Quell-Semantik zu ermöglichen.
 2. Die Primärschlüssel wurden nicht-konservativ gewählt und enthalten viele Attribute, wenn kein 'Id'-Attribut existiert.
