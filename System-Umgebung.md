@@ -48,8 +48,8 @@ Nun ist das Colabbbook Masterfile ausführbar.
 
 Tabelle | Hash-Summe
 ----- | -----
-encounters | -8064858177655843232
-patients | -6782052882837843746
+encounters | 2156497301953685746
+patients | -7379940451828567556
 payers | 7404035236410964453
 code_master | -6726061372865899500
 
