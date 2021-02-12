@@ -76,10 +76,32 @@ Eine vorherige Einwilligung zur Studienteilnahme erfolgt demnach nicht, da Verar
 
 #### Folgende Variablen werden erhoben
 
-Die erhoben Daten können unter den [Tabellen-Informationen des Quelldatenmodells](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#detaillierte-information-%C3%BCber-die-einzelnen-tabellen) eingesehen werden. Die Forschungsdaten werden nicht während der tatsächlichen Patientenversorgung erfasst sondern synthetisch generiert. Eine Genaue Dokumentation hierzu findet sich auf den Seiten des [Datenanbiertes](https://github.com/synthetichealth/synthea/wiki) und innerhalb dieses [Wiki/Quelldatenmodell](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#einleitung).
+Die erhoben Daten können unter den [Tabellen-Informationen des Quelldatenmodells](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#detaillierte-information-%C3%BCber-die-einzelnen-tabellen) eingesehen werden. Die Forschungsdaten werden nicht während der tatsächlichen Patientenversorgung erfasst sondern synthetisch generiert. Eine Genaue Dokumentation hierzu findet sich auf den Seiten des [Datenanbieters](https://github.com/synthetichealth/synthea/wiki) und innerhalb dieses [Wiki/Quelldatenmodell](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#einleitung).
 
-#### Maßnahmen zur Qualitätssicherung
-Die Qualität der Daten wird überprüft mittels Prüfung auf mehrfach vorliegende Datensätze, sowie Beschreibung leerer Datensätze. Siehe auch [Datenqualität](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t).
+#### Maßnahmen zur Datenbereinigung und Qualitätssicherung
+Eine umfassende Datenbereinigung ist nicht notwendig, das es sich um synthetische Daten handelt. Die Qualität der Daten wird überprüft mittels Prüfung auf mehrfach vorliegende Datensätze, sowie Beschreibung leerer Datensätze. Außerdem erfolgt eine Dokumentation und ein Ausschluss von unplausiblen Datensätzen (Ausreißer-Daten). Siehe hierzu auch [Datenqualität](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t).
+
+#### Datenverarbeitung
+Eine grafische Zusammenfassung der Datenverarbeitungsschritte ist in der "Daten"-Lane der [visuellen Projektzusammenfassung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung#visuelle-zusammenfassung-des-projektes) ersichtlich (siehe unten).
+Die einzelnen Verarbeitungsschritte sind ausführlich im Wiki dokumentiert. Diese beinhalten:
+* Laden der .csv-Quelldaten in eine SQLite3 Quelldatenbank (siehe [Quelldatenmodell/Datenbank-Implementierung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#datenbank-implementierung)
+* Extraktion der Forschungsdaten aus der Datenbank (siehe [ETL_Prozess/Forschungsdatenbasis](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess#2-identifikation-der-forschungsdatenbasis)), damit einhergehend:
+* Anonymisierung der Daten (Details siehe [Datenschutzfolgeabschätzung/Personenbezogene Daten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenschutz-Folgeabsch%C3%A4tzung#gibt-es-eine-anonymisierung-pseudonymisierung-verschl%C3%BCsselung-der-daten))
+* Transformation der Forschungsdaten (Details siehe [ETL_Prozess/Durchgeführte Transformationsschritte](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess#4-durchgef%C3%BChrte-transformationsschritte)), damit einhergehend:
+* Pseudonymisierung (Details zur Umsetzung siehe [Datenschutzfolgeabschätzung/Personenbezogene Daten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenschutz-Folgeabsch%C3%A4tzung#gibt-es-eine-anonymisierung-pseudonymisierung-verschl%C3%BCsselung-der-daten))
+* Laden der Forschungsdaten in ein SQLite3-basiertes Data Warehouse (Details zum Mapping siehe [ETL_Prozess/Mapping-Tabelle](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_Gesamt))
+* Datenauswertung:
+  * Deskriptive Analysen
+  * Forschungsfragen:
+
+    Die Beantwortung der Forschungsfragen folgt folgendem Schema:
+    1. SQL-Abfrage des Data Warehouse und Speicherung der Rückgabe in einem DataFrame (Pandas, SQLite3)
+    2. ggf. Preprocessing Schritte, Umwandeln von kategorialen Variablen in numerische Werte, Diskretisierung von kontinuierlichen Variablen (Sci-Kit Learn)
+    3. ggf. Machine Learning Algorithmen, statistische Auswertungen (Sci-Kit Learn)
+    4. Darstellung der Ergebnisse (Seaborn, Matplotlib)
+
+  Für die Datenauswertung eigens entwickelte Code-Abschnitte sind im [Google-Colabbook Masterfile](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb) hinterlegt. Für die Auswertung genutzte Pakete sind unter [System-Umgebung/Versionsinformation](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung#versionsinformation-zum-zeitpunkt-der-projekterstellung) aufgeführt.
+
 
 ### 3.2. Datenspeicherung und Datenzugriff
 
@@ -96,6 +118,7 @@ Die [Quelldaten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierun
 
 ### 3.3. Datendokumentation und Metadaten erstellen
 Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die DWH-Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und in einem [GitHub Repository](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung) zur Verfügung gestellt. Alle Codes werden außerdem als Archiv in Google-Drive gespeichert. Die angefertigten Auswertungen und Berechnungen auf Grundlage der Daten bleiben als Ausgabe im Google [Colab-Book]([Google-Colab](https://colab.research.google.com/)) einsehbar.
+Alle erzeugten Plots und Grafiken sind im Google-Drive des Projektes gespeichert.
 Eine zusätzliche Dokumentation der Forschungsdaten erfolgt im Wiki des GitHub Repository unter Nutzung von Schlagwörtern nach fachspezifischen Thesauri.
 
 Eine Übersicht über die Dokumentation bietet das [Inhaltsverzeichnis des Wiki](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Inhaltsverzeichnis)
