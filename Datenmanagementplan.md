@@ -46,8 +46,7 @@ DIZ Geschäftsordnung/Nutzungsordnung | n.a.
 Zu beachtende Vorgaben von Dritten | n.a.
 Geplantes Publikationsdatum / Zeitraum der Datenpublikation | 15.02.2021 
 Geplante Kosten (z.B. für Datenmanagement (FAIRe Daten), Archivierung) | keine
-Datum der Erstellung/Änderung DMP | Version Version 1.5, 06.02.2021
-<23-01-2021, Version 1.0>
+Datum der Erstellung/Änderung DMP | Version Version 1.6, 12.02.2021
 
 ***
 
@@ -67,11 +66,16 @@ n.a. | Externe Partner
 
 ### 3.1. Datenerhebung (Daten generieren und bearbeiten)
  Die Datengrundlage dieses Projektes wird durch synthetische Patientendaten gestellt. Der Aufbau der synthetischen Daten ist [hier](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#architektur-der-synthea-csv-files) beschrieben. 
-Beschreibung der zu erhebenden Forschungsdaten
-Voraussetzung: Einverständniserklärungen…
-Folgende Variablen werden erhoben:
-Die Forschungsdaten werden erfasst über …
-Oder: Eine Sekundäranalyse erfolgt auf existierenden Datenbeständen …
+
+#### Beschreibung der zu erhebenden Forschungsdaten
+
+Es erfolgt die Analyse retrospektiver synthetischer Versorgungsdaten. Grundsätzlich fällt die Datenverarbeitung von Gesundheitsdaten unter DSGVO Art. 9 (Verarbeitung besonderer Kategorien personenbezogener Daten) bzw. §22 BDSG. Die Rechtmäßigkeit der Datenverarbeitung von Daten, die nicht zur besonderen Kategorie personenbezogener Daten gehören, ist über DSGVO Art. 6 (1) lit.e. begründet.
+> _„Die Verarbeitung ist für die Wahrnehmung einer Aufgabe erforderlich, die im öffentlichen Interesse liegt oder in Ausübung öffentlicher Gewalt erfolgt, die dem Verantwortlichen übertragen wurde“ (DSGVO Art. 6 (1) lit.e )._
+Eine vorheringe Einwilligung zur Studienteilnahme erfolgt demnach nicht, da Verarbeitung in anonymisierter Form erfolgt und die Auswwertungen einem höheren öffentlichen Interesse dient.
+
+#### Folgende Variablen werden erhoben:
+
+Die erhoben Daten können unter den [Tabellen-Informationen des Quelldatenmodells](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#detaillierte-information-%C3%BCber-die-einzelnen-tabellen) eingesehen werden. Die Forschungsdaten werden nicht während der tatsächlichen Patientenversorgung erfasst sondern synthetisch generiert. Eine Genaue Dokumentation hierzu findet sich auf den Seiten des [Datenanbiertes](https://github.com/synthetichealth/synthea/wiki) und innerhalb dieses [Wiki/Quelldatenmodell](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#einleitung).
 
 Die Rohdaten wurden untersucht auf doppelt vorkommende Patienten.
 Nachdem die drei Hypothesen gestellt werden, wurde der Teil der Daten zur Datenanalyse verwendet,<br>
@@ -83,7 +87,7 @@ Transkription, Bereinigung, Anonymisierung
 Die statistische Analyse erfolgt mit …
 
 
-### Maßnahmen zur Qualitätssicherung
+#### Maßnahmen zur Qualitätssicherung
 Die Qualität der Daten wird überprüft auf … mittels …
 Siehe auch [Datenqualität](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t).
 
@@ -102,10 +106,8 @@ Datenerhaltung (inkl. Speicherung und Backup)
 Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.
 Das Backup erfolgt täglich ab 21:00 Uhr (oder einmal wöchentlich).
 
-
 Zugriffssicherheit
-Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers
-(Beratung IT?)
+Die [Quelldaten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell) sind nur für Teilnehmende des berufsbegleitenden Masterprogramms [_Biomedizinische Informatik und Data Science_](https://www.master-bids.hs-mannheim.de/) der [Hochschule Mannheim](https://www.hs-mannheim.de/) auf einem Google-Drive zugänglich. Weitere technische und organisatorische Schutzmaßnahmen der Daten erfolgen nicht. Die Verarbeitung der Daten erfolgt innerhalb der Systemlandschaft von Google ([Colab](https://colab.research.google.com/)) und werden nicht tansferriert. Eine Verschlüsselung erfolgt nicht).
 
 ### 3.3. Datendokumentation und Metadaten erstellen
 Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und in einem GitHub Repository zur Verfügung gestellt. Alle Codes werden außerdem als Archiv in Google-Drive gespeichert.
