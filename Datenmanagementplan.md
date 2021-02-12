@@ -10,7 +10,7 @@
 ***
 
 ## 1. Administrative Daten
-Administrative Daten | Beschreibung
+Administrative Daten &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| Beschreibung
 ----- | -----
 Projekt ID | [WS20-21-Ateam](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung)
 Projektname | [IMECOS](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/projects)
@@ -24,7 +24,7 @@ Innerhalb des IMECOS-Projektes erfolgen  retrospektive Analysen synthetischer Pa
 > **2. Die kosten für Impfungen werden durch eingesparte Behandlungskosten im Notfallkontext aufgewogen (Impfkosten v.s. Kosten der Notfallbehandlung).**<br>
 > **3. Geimpfte Patienten zeichnen sich durch eine höhere Absicherung der insgesamt anfallenden Gesundheitskosten aus.**<br>
 
-Die Ergebnisse von IMECOS können Grundlage fiktiver Impfempfehlungen und Aufklärungskampagnen sein. Motivation für Patient*innen soll hierbei eine neben der besseren primär-präventiven Wirkung von Impfungen auch die geringere Selbstbehaltquote von Gesundheitsausgaben sein. Die Überprüfung unserer Hypothesen hat so möglicherweise Nutzen für die breite Allgemeinbevölkerung.
+Die Ergebnisse von IMECOS können Grundlage fiktiver Impfempfehlungen und Aufklärungskampagnen sein. Motivation für Patient*innen soll hierbei eine neben der besseren primär-präventiven Wirkung von Impfungen auch die geringere Selbstbehaltquote von Gesundheitsausgaben sein. Die Überprüfung unserer Hypothesen hat so möglicherweise Nutzen für die breite Allgemeinbevölkerung. Beachte hierzu auch die [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenschutz-Folgeabsch%C3%A4tzung#risiken).
 
 Projektlaufzeit (1/2021-2/2021)
 
@@ -72,7 +72,7 @@ n.a. | Externe Partner
 Es erfolgt die Analyse retrospektiver synthetischer Versorgungsdaten. Grundsätzlich fällt die Datenverarbeitung von Gesundheitsdaten unter DSGVO Art. 9 (Verarbeitung besonderer Kategorien personenbezogener Daten) bzw. §22 BDSG. Die Rechtmäßigkeit der Datenverarbeitung von Daten, die nicht zur besonderen Kategorie personenbezogener Daten gehören, ist über DSGVO Art. 6 (1) lit.e. begründet.
 > _„Die Verarbeitung ist für die Wahrnehmung einer Aufgabe erforderlich, die im öffentlichen Interesse liegt oder in Ausübung öffentlicher Gewalt erfolgt, die dem Verantwortlichen übertragen wurde“ (DSGVO Art. 6 (1) lit.e )._
 
-Eine vorheringe Einwilligung zur Studienteilnahme erfolgt demnach nicht, da Verarbeitung in anonymisierter Form erfolgt und die Auswertungen einem höheren öffentlichen Interesse dienen.
+Eine vorherige Einwilligung zur Studienteilnahme erfolgt demnach nicht, da Verarbeitung in anonymisierter Form erfolgt und die Auswertungen einem höheren öffentlichen Interesse dienen.
 
 #### Folgende Variablen werden erhoben
 
@@ -83,7 +83,7 @@ Die Qualität der Daten wird überprüft mittels Prüfung auf mehrfach vorliegen
 
 ### 3.2. Datenspeicherung und Datenzugriff
 
-Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die innerhalb des Google-Drive-Systems in einem geteilten Ordner abgelegt werden. Ein in [Google-Colab](https://colab.research.google.com/) erzeugter [SQL-Code](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/tools/create_statements_source_db.sql) generiert aus diesen *.CSV Dateien eine Datenbank mit einzelnen Dataframes/Tabellen, die per eingebetteten SQL-Operatoren manipuliert werden.  Zugriff auf die Shared-Drive Funktionen erhalten die o.g. Mitglieder dieser Arbeitsgruppe sowie der Dozent. Nach Durchführung der [ETL-Strecke](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess) über [Python](https://www.python.org/)-[Anweisungen](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/tools/ETL_process.py) erfolgt die Ablage der entstandenen Data-Warehouse (DWH) Datenbank in einem öffentlich zugänglichen [Google-Drive-Ordner](https://drive.google.com/file/d/1cnzmvXIE7CDIULh8hIHPCZJKEI4RKTiX/view?usp=sharing).<br>
+Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die innerhalb des Google-Drive in einem geteilten Ordner abgelegt werden (Zugriff nur für Administratoren). Ein in [Google-Colab](https://colab.research.google.com/) erzeugter [SQL-Code](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/tools/create_statements_source_db.sql) generiert aus diesen *.CSV Dateien eine Datenbank mit einzelnen Dataframes/Tabellen, die per eingebetteten SQL-Operatoren manipuliert werden.  Zugriff auf die Shared-Drive Funktionen erhalten die o.g. Mitglieder dieser Arbeitsgruppe sowie der Dozent. Nach Durchführung der [ETL-Strecke](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess) über [Python](https://www.python.org/)-[Anweisungen](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/tools/ETL_process.py) erfolgt die Ablage der entstandenen Data-Warehouse (DWH) Datenbank in einem öffentlich zugänglichen [Google-Drive-Ordner](https://drive.google.com/file/d/1cnzmvXIE7CDIULh8hIHPCZJKEI4RKTiX/view?usp=sharing).<br>
 
 Die Datenorganisation inklusive der Versionierung ist anhand des [Master-Codes](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb) und der [System-Umgebung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung#f%C3%BCr-das-hier-vorgestellte-projekt-wird-ein-cloud-basiertes-multisystem-konzept-benutzt) dokumentiert. Die Ordnerstruktur ist hierarchisch klar organisiert.
 Dateien sind eindeutig identifiziebar und versioniert. Die Daten werden aus dem Formaten '*.csv' über '*.ipynb', '*.py' und '*.sql' generiert und als '*.db' im [Öffentlichen Ordner](https://drive.google.com/file/d/1cnzmvXIE7CDIULh8hIHPCZJKEI4RKTiX/view?usp=sharing) aufbewahrt und verfügbar gemacht.
