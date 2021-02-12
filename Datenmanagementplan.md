@@ -74,7 +74,7 @@ Es erfolgt die Analyse retrospektiver synthetischer Versorgungsdaten. Grundsätz
 
 Eine vorheringe Einwilligung zur Studienteilnahme erfolgt demnach nicht, da Verarbeitung in anonymisierter Form erfolgt und die Auswertungen einem höheren öffentlichen Interesse dienen.
 
-#### Folgende Variablen werden erhoben:
+#### Folgende Variablen werden erhoben
 
 Die erhoben Daten können unter den [Tabellen-Informationen des Quelldatenmodells](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#detaillierte-information-%C3%BCber-die-einzelnen-tabellen) eingesehen werden. Die Forschungsdaten werden nicht während der tatsächlichen Patientenversorgung erfasst sondern synthetisch generiert. Eine Genaue Dokumentation hierzu findet sich auf den Seiten des [Datenanbiertes](https://github.com/synthetichealth/synthea/wiki) und innerhalb dieses [Wiki/Quelldatenmodell](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#einleitung).
 
@@ -85,23 +85,17 @@ Die Qualität der Daten wird überprüft mittels Prüfung auf mehrfach vorliegen
 
 Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die innerhalb des Google-Drive-Systems in einem geteilten Ordner abgelegt werden. Ein in [Google-Colab](https://colab.research.google.com/) erzeugter [SQL-Code](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/tools/create_statements_source_db.sql) generiert aus diesen *.CSV Dateien eine Datenbank mit einzelnen Dataframes/Tabellen, die per eingebetteten SQL-Operatoren manipuliert werden.  Zugriff auf die Shared-Drive Funktionen erhalten die o.g. Mitglieder dieser Arbeitsgruppe sowie der Dozent. Nach Durchführung der [ETL-Strecke](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess) über [Python](https://www.python.org/)-[Anweisungen](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/tools/ETL_process.py) erfolgt die Ablage der entstandenen Data-Warehouse (DWH) Datenbank in einem öffentlich zugänglichen [Google-Drive-Ordner](https://drive.google.com/file/d/1cnzmvXIE7CDIULh8hIHPCZJKEI4RKTiX/view?usp=sharing).<br>
 
-Die Datenorganisation inklusive der Versionierung ist anhand des [Master-Codes](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb) und der [System-Umgebung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung#f%C3%BCr-das-hier-vorgestellte-projekt-wird-ein-cloud-basiertes-multisystem-konzept-benutzt) dokumentiert.
-Die Ordnerstruktur ist hierarchisch klar organisiert.
-Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:
-<Projektname>_<Datensatzname>_ID_Version
-
-Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.
+Die Datenorganisation inklusive der Versionierung ist anhand des [Master-Codes](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb) und der [System-Umgebung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung#f%C3%BCr-das-hier-vorgestellte-projekt-wird-ein-cloud-basiertes-multisystem-konzept-benutzt) dokumentiert. Die Ordnerstruktur ist hierarchisch klar organisiert.
+Dateien sind eindeutig identifiziebar und versioniert. Die Daten werden aus dem Formaten '*.csv' über '*.ipynb', '*.py' und '*.sql' generiert und als '*.db' im [Öffentlichen Ordner](https://drive.google.com/file/d/1cnzmvXIE7CDIULh8hIHPCZJKEI4RKTiX/view?usp=sharing) aufbewahrt und verfügbar gemacht.
 
 Datenerhaltung (inkl. Speicherung und Backup)
-Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.
-Das Backup erfolgt täglich ab 21:00 Uhr (oder einmal wöchentlich).
+Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt. Das Backup erfolgt täglich ab 21:00 Uhr (oder einmal wöchentlich).
 
 Zugriffssicherheit
-Die [Quelldaten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell) sind nur für Teilnehmende des berufsbegleitenden Masterprogramms [_Biomedizinische Informatik und Data Science_](https://www.master-bids.hs-mannheim.de/) der [Hochschule Mannheim](https://www.hs-mannheim.de/) auf einem Google-Drive zugänglich. Weitere technische und organisatorische Schutzmaßnahmen der Daten erfolgen nicht. Die Verarbeitung der Daten erfolgt innerhalb der Systemlandschaft von Google ([Colab](https://colab.research.google.com/)) und werden nicht tansferriert. Eine Verschlüsselung erfolgt nicht).
+Die [Quelldaten](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell) sind nur für Teilnehmende des berufsbegleitenden Masterprogramms [_Biomedizinische Informatik und Data Science_](https://www.master-bids.hs-mannheim.de/) der [Hochschule Mannheim](https://www.hs-mannheim.de/) auf einem Google-Drive zugänglich. Weitere technische und organisatorische Schutzmaßnahmen der Daten erfolgen nicht. Die Verarbeitung der Daten erfolgt innerhalb der Systemlandschaft von Google ([Colab](https://colab.research.google.com/)) und werden nicht tansferriert. Eine Verschlüsselung erfolgt nicht.
 
 ### 3.3. Datendokumentation und Metadaten erstellen
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und in einem GitHub Repository zur Verfügung gestellt. Alle Codes werden außerdem als Archiv in Google-Drive gespeichert.
-Die angefertigten Auswertungen und Berechnungen auf Grundlage der Daten bleiben als Ausgabe im Google Colabbook einsehbar.
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und in einem [GitHub Repository](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung) zur Verfügung gestellt. Alle Codes werden außerdem als Archiv in Google-Drive gespeichert. Die angefertigten Auswertungen und Berechnungen auf Grundlage der Daten bleiben als Ausgabe im Google [Colab-Book]([Google-Colab](https://colab.research.google.com/)) einsehbar.
 Eine zusätzliche Dokumentation der Forschungsdaten erfolgt im Wiki des GitHub Repository unter Nutzung von Schlagwörtern nach fachspezifischen Thesauri.
 
 Eine Übersicht über die Dokumentation bietet das [Inhaltsverzeichnis des Wiki](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Inhaltsverzeichnis)
