@@ -107,23 +107,25 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
 * [`ENCOUNTERCLASS_by_disease.png`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ENCOUNTERCLASS_by_disease.png)
 * [`immunizations_x_COV_EXP_RATIO_binned.png`](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/immunizations_x_COV_EXP_RATIO_binned.png)
 
-### Auflistung aller generierten relevanten DWH-Datensätze
+#### Auflistung aller generierten relevanten DWH-Datensätze
 - [patients](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_patients)
 - [encounters](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_encounters)
 - [payers](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_payers)
 - [code_master](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_code_master)
  
-### Auflistung aller relevanten Programme
+#### Auflistung aller relevanten Programme
 - [Colaboratory](https://colab.research.google.com/drive/1IDVyVTazrVZkc43le15Df46h3f5zV-_V)
 - [GitHub](https://github.com/)
 
-### Auflistung aller relevanten Methoden
+#### Auflistung aller relevanten Methoden
 - [Übersicht GitHub-Repository](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/%C3%9Cbersicht-GitHub-Repository)
 
-### Auflistung aller relevanten log-files
+#### Auflistung aller relevanten log-files
 - GitHub Metadaten (Issues, Versionsverlauf)
 - Ausgaben von ausgeführten Zellen im Google Colabbook
 
+#### Synopsis über den [Datenfluss](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/visual_project_abstract.svg):
+![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/visual_project_abstract.svg)
 
 ### 3.4. Data Sharing
 
