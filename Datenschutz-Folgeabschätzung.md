@@ -26,10 +26,12 @@ b)      _Werden umfangreich personenbezogene Daten verarbeitet, aus denen sich d
 Die Inhalte der Patientenbezogenen Daten sind in den Tabellen unter [Quelldatenmodell](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell) aufgeführt. Exemplarisch sind hier Patientendaten zu Name, Geburtsdatum, Adresse, Krankenversicherung sowie Gesundheitsdaten und ethnische Daten enthalten. Nicht enthalten sind Passwörter, Religionszugehörigkeit, Partei- und Gewerkschaftszugehörigkeit, Daten aus dem Sexualleben oder Straffälligkeiten.
 
 #### Gibt es eine Anonymisierung/ Pseudonymisierung/ Verschlüsselung der Daten?
-Die Quelldaten liegen bereits in anonymisierter Form vor. Weitere Pseudonymisierungs- oder Anonymisierungsschritte erfolgten nicht.
+Im Extraktionsschritt des [ETL-Prozess](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess) erfolgt zunächst eine weitgehende Anonymisierung der synthetischen Daten, da unmittelbar identifizierende Attribute wie Name, Adresse etc. nicht aus der Quelldatenbank extrahiert werden. Die PATIENT_Id (vgl. [Quelldatenmodell] https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell)) wird im Transformationsschritt mithilfe des cape_privacy Packages ([Cape Privacy, Inc.](https://docs.capeprivacy.com/)) pseudonymisiert. Die Pseudonymisierung ist nicht umkehrbar.
+
+Das zum Abschluss des ETL-Prozess erzeugte Data Warehouse enthält noch demografische Patientendaten wie Geschlecht, Ethnie und Geburtsdatum. Da keine näheren Angaben zur Stichprobe der Patienten (behandelndes Krankenhaus etc.) übernommen werden, ist ein Rückschluss auf die Patientenidentifikation nur unter größtem Aufwand möglich, weswegen letztendlich vollständig pseudonymisierte Patientendaten entstehen.
 
 #### Wer hat Zugriffe?
-Der Zugriff auf die Quelldaten ist auch aus urheberrechtlichen Gründen nur für fogende Projektmitarbeitende möglich:
+Der Zugriff auf die Quelldaten ist auch aus urheberrechtlichen Gründen nur für folgende Projektmitarbeitende möglich:
 * Leonard Knegendorf
 * Carmen Haubold
 * Felix Hans<br>
