@@ -71,31 +71,21 @@ n.a. | Externe Partner
 
 Es erfolgt die Analyse retrospektiver synthetischer Versorgungsdaten. Grundsätzlich fällt die Datenverarbeitung von Gesundheitsdaten unter DSGVO Art. 9 (Verarbeitung besonderer Kategorien personenbezogener Daten) bzw. §22 BDSG. Die Rechtmäßigkeit der Datenverarbeitung von Daten, die nicht zur besonderen Kategorie personenbezogener Daten gehören, ist über DSGVO Art. 6 (1) lit.e. begründet.
 > _„Die Verarbeitung ist für die Wahrnehmung einer Aufgabe erforderlich, die im öffentlichen Interesse liegt oder in Ausübung öffentlicher Gewalt erfolgt, die dem Verantwortlichen übertragen wurde“ (DSGVO Art. 6 (1) lit.e )._
-Eine vorheringe Einwilligung zur Studienteilnahme erfolgt demnach nicht, da Verarbeitung in anonymisierter Form erfolgt und die Auswwertungen einem höheren öffentlichen Interesse dient.
+
+Eine vorheringe Einwilligung zur Studienteilnahme erfolgt demnach nicht, da Verarbeitung in anonymisierter Form erfolgt und die Auswertungen einem höheren öffentlichen Interesse dienen.
 
 #### Folgende Variablen werden erhoben:
 
 Die erhoben Daten können unter den [Tabellen-Informationen des Quelldatenmodells](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#detaillierte-information-%C3%BCber-die-einzelnen-tabellen) eingesehen werden. Die Forschungsdaten werden nicht während der tatsächlichen Patientenversorgung erfasst sondern synthetisch generiert. Eine Genaue Dokumentation hierzu findet sich auf den Seiten des [Datenanbiertes](https://github.com/synthetichealth/synthea/wiki) und innerhalb dieses [Wiki/Quelldatenmodell](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Quelldatenmodell#einleitung).
 
-Die Rohdaten wurden untersucht auf doppelt vorkommende Patienten.
-Nachdem die drei Hypothesen gestellt werden, wurde der Teil der Daten zur Datenanalyse verwendet,<br>
-der für die Hypothesen benötigt wird.
-Die statistische Analyse erfolgt mit seaborn.
-
-Verarbeitungsschritte der Rohdaten und Datenanalyse
-Transkription, Bereinigung, Anonymisierung
-Die statistische Analyse erfolgt mit …
-
-
 #### Maßnahmen zur Qualitätssicherung
-Die Qualität der Daten wird überprüft auf … mittels …
-Siehe auch [Datenqualität](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t).
+Die Qualität der Daten wird überprüft mittels Prüfung auf mehrfach vorliegende Datensätze, sowie Beschreibung leerer Datensätze. Siehe auch [Datenqualität](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualit%C3%A4t).
 
 ### 3.2. Datenspeicherung und Datenzugriff
 
-Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die innerhalb des Google-Drive-Systems in einem geteilten Ordner abgelegt werden. Ein in Google-Colab erzeugter Code generiert aus diesen *.CSV Dateien eine Datenbank mit einzelnen Dataframes/Tabellen, die per eingebetteten SQL-Operatoren manipuliert werden.  Zugriff auf die Shared-Drive Funktionen erhalten die o.g. Mitglieder dieser Arbeitsgruppe sowie der Dozent.
+Die Speicherung der Daten erfolgt zunächst als einzelne *.CSV Tabellen, die innerhalb des Google-Drive-Systems in einem geteilten Ordner abgelegt werden. Ein in [Google-Colab](https://colab.research.google.com/) erzeugter [SQL-Code](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/tools/create_statements_source_db.sql) generiert aus diesen *.CSV Dateien eine Datenbank mit einzelnen Dataframes/Tabellen, die per eingebetteten SQL-Operatoren manipuliert werden.  Zugriff auf die Shared-Drive Funktionen erhalten die o.g. Mitglieder dieser Arbeitsgruppe sowie der Dozent. Nach Durchführung der [ETL-Strecke](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess) über [Python](https://www.python.org/)-[Anweisungen](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/tools/ETL_process.py) erfolgt die Ablage der entstandenen Data-Warehouse (DWH) Datenbank in einem öffentlich zugänglichen [Google-Drive-Ordner](https://drive.google.com/file/d/1cnzmvXIE7CDIULh8hIHPCZJKEI4RKTiX/view?usp=sharing).<br>
 
-Datenorganisation inklusive Versionierung
+Die Datenorganisation inklusive der Versionierung ist anhand des [Master-Codes](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb) und der [System-Umgebung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung#f%C3%BCr-das-hier-vorgestellte-projekt-wird-ein-cloud-basiertes-multisystem-konzept-benutzt) dokumentiert.
 Die Ordnerstruktur ist hierarchisch klar organisiert.
 Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:
 <Projektname>_<Datensatzname>_ID_Version
