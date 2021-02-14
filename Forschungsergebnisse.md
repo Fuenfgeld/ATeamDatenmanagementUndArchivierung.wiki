@@ -118,9 +118,13 @@ In allen Erkrankungsdatensets findet sich eine ähnliche Verteilung der Absicher
     <em>Abbildung 10: Verteilung der Kostendeckung innerhalb der Quelldatensets.</em>
 </p>
 
-
-
-![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/COV_EXP_distribution_stacked.png)
+***
+Insgesamt zeigte sich eine eher geringe Deckung der anfallenden Gesundheitskosten über alle Quelldatensets.
+<p align="center">
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/COV_EXP_distribution_stacked.png"/>
+    <br>
+    <em>Abbildung 11: Verteilung der Kostendeckung innerhalb der Quelldatensets als gruppierte Darstellung.</em>
+</p>
 
 Im Überblick der Verteilung in allen Erkrankungsdatensets zusammen zeigt sich ein klarer Peak von etwa 1150 Patienten im Bereich einer COV_EXP_RATIO nahe 0%. Im Bereich höherer COV_EXP_RATIO befinden sind einzelne Patienten, teilweise auch in Gruppen, deren Anzahl ist vergleichsweise gering.
 
@@ -136,5 +140,8 @@ Gruppe | COV_EXP_RATIO Grenzwert
 3 | 0,40633803  
 
 Zur Veranschaulichung der Fuktion `immunizations -> COV_EXP_RATIO` wurde hiernach ein JointGrid (Seaborn) gewählt. Außerdem wurde zu jeder Achse ein Histogramm geplottet, um den Effekt des Diskretisierungsalgorithmus noch einmal zu verdeutlichen. Der zunächst beobachtete Umstand, dass in bestimmten Datensets klare Peaks bei der COV_EXP_RATIO bestehen, hatte auf den Plot nach Algorithmusanwendung wenig Einfluss. Eine Analyse mit einem Datensubset, welches ausschließlich die Krankheitsdatensets Metabolisches Syndrom, COVID-19, Brustkrebs und Allergie enthielt, führte zu keinem anderen Verteilungsmuster (Daten nicht gezeigt). 
-
-![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/immunizations_x_COV_EXP_RATIO_binned.png)
+<p align="center">
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/immunizations_x_COV_EXP_RATIO_binned.png"/>
+    <br>
+    <em>Abbildung 12: Joint Grid zur Veranschaulichung der Verteilung innerhalb der Kostendeckungs-Gruppen und der entsprechenden Gruppengröße.</em>
+</p>
