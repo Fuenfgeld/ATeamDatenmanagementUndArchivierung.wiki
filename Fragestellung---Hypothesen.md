@@ -10,4 +10,4 @@ IMECOS ist ein Data Management Projekt mit synthetischen Patientendaten, die dur
 
 ***
 
-Die Entwicklung der Analysen kann im [IMECOS-Master](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb) File nachvollzogen werden. Die Ergebnisse sind unter [Forschungsergebnisse](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#imecos---immunization-impact-on-emergency-visits-and-health-care-costs) abrufbar.
+Die Entwicklung der Analysen kann in diesem Wiki und im [IMECOS-Master](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb) File nachvollzogen werden. Die Ergebnisse sind unter [Forschungsergebnisse](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#imecos---immunization-impact-on-emergency-visits-and-health-care-costs) abrufbar.
