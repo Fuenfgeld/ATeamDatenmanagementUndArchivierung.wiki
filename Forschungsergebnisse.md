@@ -8,7 +8,7 @@ IMECOS ist ein Data Management Projekt mit synthetischen Patientendaten, die dur
 
 
 ***
-
+# Forschungsergebnisse
 ## Deskriptive Analysen des Forschungsdatensatzes
 Nach Aggregation der Daten aus den einzelnen Erkankungs-Custern erfolgte nach dem [ETL-Protokoll](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess) die erstllung des Gesamtdatensatzen in der öffentlichen Datenbank. In diesem Datensatz erfolgten zunächst eine deskriptive Analysen:
 
@@ -90,7 +90,7 @@ Zur weiteren Evaluation dieses Effekts erfolgte die Einteilung der erfolgten Imp
 </p>
 
 ***
-Es erfolgte anschließend die Eingabe der nun numerisch codierten sozioökonomischen Parameter in ein ML-Tool, zur Evaluation eines möglichen Vorhersage-Algorithmus. Die 'Ziele' des entstehenden Entscheidungsbaumes sind die zuvor festgelegten Impfgruppen. Mit einer Vorsage-Präzision von 0,5 konnte folgender [Entscheidungsbaum](https://raw.githubusercontent.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/main/img/plots/ML_tree_hyp_1.png)Entscheidungsbaum anhand des Familienstandes und der Deckung der Gesundheitsausgaben die Einteilung in verschiedene Impfkategorien vorhersagen. 
+Es erfolgte anschließend die Eingabe der nun numerisch codierten sozioökonomischen Parameter in ein ML-Tool, zur Evaluation eines möglichen Vorhersage-Algorithmus. Die 'Ziele' des entstehenden Entscheidungsbaumes sind die zuvor festgelegten Impfgruppen. Mit einer Vorsage-Präzision von 0,5 konnte folgender [Entscheidungsbaum](https://raw.githubusercontent.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/main/img/plots/ML_tree_hyp_1.png) anhand des Familienstandes und der Deckung der Gesundheitsausgaben die Einteilung in verschiedene Impfkategorien vorhersagen. 
 
 <p align="center">
  <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ML_tree_hyp_1.png"/>
@@ -103,18 +103,22 @@ Es erfolgte anschließend die Eingabe der nun numerisch codierten sozioökonomis
 ## Hypothese 2
 _Die Kosten für Impfungen werden durch eingesparte Behandlungskosten im Notfallkontext aufgewogen (Impfkosten vs. Kosten der Notfallbehandlung)._
 
+-->Diese Frage ist aktuell unbearbeitet<--
 
 ***
 
 ## Hypothese 3
 _Geimpfte Patienten zeichnen sich durch eine höhere Absicherung der insgesamt anfallenden Gesundheitskosten aus._
 
-Patienten mit einem geringen Einkommen lassen sich weniger impfen als gut verdienende Patienten.
-
-### Verteilung der Absicherung der anfallenden Gesundheitskosten (COV_EXP_RATIO) nach Erkrankungen
-![Hypothese_03](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/COV_EXP_distribution_by_disease.png)
-
+#### Verteilung der Absicherung der anfallenden Gesundheitskosten (COV_EXP_RATIO) nach Erkrankungen
 In allen Erkrankungsdatensets findet sich eine ähnliche Verteilung der Absicherung von Gesundheitskosten. Diese stellt sich in einem Range von 0% bis etwas über 40% dar. Die Anzahl der Patienten mit einer bestimmten COV_EXP_RATIO ist pro Erkrankungsdatenset auf maximal 500 Patienten begrenzt, es so aussieht, als würden bestimmte sehr geringe COV_EXP_RATIOs über die verschiedenen Erkrankungen hinweg vielen Patienten zugeordnet werden können. Klare Peaks zeigen sich bei den Krankheitsdatensets Asthma, Lungenkrebs, Dermatitis, und Darmkrebs.
+<p align="center">
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/COV_EXP_distribution_by_disease.png"/>
+    <br>
+    <em>Abbildung 10: Verteilung der Kostendeckung innerhalb der Quelldatensets.</em>
+</p>
+
+
 
 ![](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/COV_EXP_distribution_stacked.png)
 
