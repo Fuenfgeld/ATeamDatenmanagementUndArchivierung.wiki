@@ -143,5 +143,5 @@ Zur Veranschaulichung der Fuktion `immunizations -> COV_EXP_RATIO` wurde hiernac
 <p align="center">
  <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/immunizations_x_COV_EXP_RATIO_binned.png"/>
     <br>
-    <em>Abbildung 12: Joint Grid zur Veranschaulichung der Verteilung innerhalb der Kostendeckungs-Gruppen und der entsprechenden Gruppengröße.</em>
+    <em>Abbildung 12: Joint Grid zur Veranschaulichung der Verteilung zwischen Anzahl der Impfungen und der Kostendeckungs-Gruppen sowie der entsprechenden Gruppengröße.</em>
 </p>
