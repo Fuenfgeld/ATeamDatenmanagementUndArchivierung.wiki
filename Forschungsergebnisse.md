@@ -90,12 +90,12 @@ Zur weiteren Evaluation dieses Effekts erfolgte die Einteilung der erfolgten Imp
 </p>
 
 ***
-Es erfolgte anschließend die Eingabe der nun numerisch codierten sozioökonomischen Parameter in ein ML-Tool, zur Evaluation eines möglichen Vorhersage-Algorithmus. Die 'Ziele' des entstehenden Entscheidungsbaumes sind die zuvor festgelegten Impfgruppen. Mit einer Vorsage-Präzision von 0,5 konnte folgender Entscheidungsbaum anhand des Familienstandes und der Deckung der Gesundheitsausgaben die Einteilung in verschiedene Impfkategorien vorhersagen. 
+Es erfolgte anschließend die Eingabe der nun numerisch codierten sozioökonomischen Parameter in ein ML-Tool, zur Evaluation eines möglichen Vorhersage-Algorithmus. Die 'Ziele' des entstehenden Entscheidungsbaumes sind die zuvor festgelegten Impfgruppen. Mit einer Vorsage-Präzision von 0,5 konnte folgender [Entscheidungsbaum](https://raw.githubusercontent.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/main/img/plots/ML_tree_hyp_1.png)Entscheidungsbaum anhand des Familienstandes und der Deckung der Gesundheitsausgaben die Einteilung in verschiedene Impfkategorien vorhersagen. 
 
 <p align="center">
  <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ML_tree_hyp_1.png"/>
     <br>
-    <em>Abbildung 9: [ML-Entscheidungsbaum](https://raw.githubusercontent.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/main/img/plots/ML_tree_hyp_1.png) zur Vorhersage von Impfkategorien anhand sozioökonomischer Parameter. Es zeigten sich hier die Werte für die Kostendeckung ('COV_EXP_RATIO') sowie der Familienstand ('marital_code') als geeignete Vorhersageparameter.</em>
+    <em>Abbildung 9: ML-Entscheidungsbaum zur Vorhersage von Impfkategorien anhand sozioökonomischer Parameter. Es zeigten sich hier die Werte für die Kostendeckung ('COV_EXP_RATIO') sowie der Familienstand ('marital_code') als geeignete Vorhersageparameter.</em>
 </p>
 
 ***
