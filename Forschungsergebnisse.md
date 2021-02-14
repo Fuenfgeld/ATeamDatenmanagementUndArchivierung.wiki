@@ -6,12 +6,52 @@ IMECOS ist ein Data Management Projekt mit synthetischen Patientendaten, die dur
    **2. Die Kosten für Impfungen werden durch eingesparte Behandlungskosten im Notfallkontext aufgewogen (Impfkosten vs. Kosten der Notfallbehandlung).**<br>
    **3. Geimpfte Patient*innen zeichnen sich durch eine höhere Absicherung der insgesamt anfallenden Gesundheitskosten aus.**
 
+
+***
+
+## Deskriptive Analysen des Forschungsdatensatzes
+_Altersverteilung innerhalb der Studienpopulation_
+
+![AGE_hist](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/AGE_hist.png)
+
+
+_Geschlechtsverteilung innerhalb der Studienpopulation_
+
+![GENDER_countplot](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/GENDER_countplot.png)
+
+
+_Anteil der einzelnen Krankheitsdatensets (DATASET_ORIGIN) an der Studienpopulation_
+
+![DATASET_ORIGIN_countplot](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/DATASET_ORIGIN_countplot.png)
+
+
+_Verteilung der Kategorien von Patientenvorstellungen (ENCOUNTERCLASS)_
+
+![ENCOUNTERCLASS_countplot](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ENCOUNTERCLASS_countplot.png)
+
+
+_Welche Aufenthalte kommen in welchem Datenset wie oft vor? (aufgeteilt nach Krankheitsbild)_
+
+![ENCOUNTERCLASS_by_disease](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ENCOUNTERCLASS_by_disease.png)
+
+
+_Bei welchen Aufenthalten erfolgen Impfungen zumeist? (aufgeteilt nach Krankheitsbild)_
+
+![Immunizations_during_ENCOUNTERCLASS_by_disease](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/Immunizations_during_ENCOUNTERCLASS_by_disease.png)
+
+
 ***
 
 ## Hypothese 1
 _Die Anzahl der Impfungen von Patient*innen korreliert negativ mit der Anzahl von notfallmäßigen Vorstellungen in einem Krankenhaus._
 
-![Hypothese_01](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/Carmen-Haubold-patch-1/img/plots/Hypothese_01.png)
+![Hyp1_immunization_count_correlation](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/Hyp1_immunization_count_correlation.png)
+
+![imm_group_distribution](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/imm_group_distribution.png)
+
+![ML_tree_hyp_1](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ML_tree_hyp_1.png)
+
+
 
 ***
 
