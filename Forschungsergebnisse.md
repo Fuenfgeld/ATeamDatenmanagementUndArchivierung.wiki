@@ -16,7 +16,7 @@ Nach Aggregation der Daten aus den einzelnen Erkankungs-Custern erfolgte nach de
 #### Altersverteilung innerhalb der Studienpopulation
 Die Analyse der Altersverteilung innerhalb der Studienpopulation zeigte das Vorhandensein von Patient*innen aller Altersklassen.
 <p align="center">
- <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/AGE_hist.png" height="300" width="300"/>
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/AGE_hist.png" height="350" width="350"/>
     <br>
     <em>Abbildung 1: Verteilung nach Alter innerhalb des Gesamt-Datensatzes nach Fusion der einzelnen Erkrankungs-Cluster.</em>
 </p>
@@ -26,17 +26,17 @@ Die Analyse der Altersverteilung innerhalb der Studienpopulation zeigte das Vorh
 Die Analyse der Geschlechterverteilung innerhalb der Studienpopulation zeigte eine gleichmäßige Verteilung beider Geschlechter.
 
 <p align="center">
- <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/GENDER_countplot.png" height="250" width="300"/>
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/GENDER_countplot.png" height="300" width="350"/>
     <br>
     <em>Abbildung 2: Verteilung nach Geschlecht innerhalb des Gesamtdatensatzes nach Fusion der einzelnen Erkrankungs-Cluster.</em>
 </p>
 
 ***
 #### Anteil der einzelnen Krankheitsdatensets (DATASET_ORIGIN) an der Studienpopulation
-Die Analyse der Zusammensetzung des Gesamtdatensatzes nach Herkunft aus den ursprünglichen Datasets zeigte eine annähernde Gleichverteiung der Herkunft.
+Die Analyse der Zusammensetzung des Gesamtdatensatzes nach Herkunft aus den ursprünglichen Datasets zeigte eine annähernde Gleichverteilung der Herkunft.
 
 <p align="center">
- <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/DATASET_ORIGIN_countplot.png" height="250" width="300"/>
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/DATASET_ORIGIN_countplot.png" height="3000" width="350"/>
     <br>
     <em>Abbildung 3: Verteilung nach Herkunft der Datensets innerhalb des Gesamt-Datensatzes nach Fusion der einzelnen Erkrankungs-Cluster.</em>
 </p>
