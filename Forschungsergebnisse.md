@@ -36,7 +36,7 @@ Die Analyse der Geschlechterverteilung innerhalb der Studienpopulation zeigte ei
 Die Analyse der Zusammensetzung des Gesamtdatensatzes nach Herkunft aus den ursprünglichen Datasets zeigte eine annähernde Gleichverteilung der Herkunft.
 
 <p align="center">
- <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/DATASET_ORIGIN_countplot.png" height="3000" width="350"/>
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/DATASET_ORIGIN_countplot.png" height="300" width="350"/>
     <br>
     <em>Abbildung 3: Verteilung nach Herkunft der Datensets innerhalb des Gesamt-Datensatzes nach Fusion der einzelnen Erkrankungs-Cluster.</em>
 </p>
