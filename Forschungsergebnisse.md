@@ -52,6 +52,7 @@ Die Analyse des Gesamtdatensatzes auf die enthaltenen Vorstellungsgründe von Pa
 
 ***
 #### Verteilung der Vorstellungsgründe (ENCOUNTERCLASS) nach Datenherkunft (DATASET_Origin)
+Die Analyse der der Quelldatensets zeigte, dass 'wellness' in allen Sets gleichermaßen der Hauptvorstellungsgrund ist.
 <p align="center">
  <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ENCOUNTERCLASS_by_disease.png"/>
     <br>
@@ -60,7 +61,7 @@ Die Analyse des Gesamtdatensatzes auf die enthaltenen Vorstellungsgründe von Pa
 
 ***
 #### Verteilung der Impfungen auf Vorstellungsgründe (ENCOUNTERCLASS) und Datenherkunft (DATASET_Origin)
-
+Die meisten Impfungen werden bei 'wellness'-Aufenthalten vorgenommen.
 <p align="center">
  <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/Immunizations_during_ENCOUNTERCLASS_by_disease.png"/>
     <br>
@@ -69,14 +70,16 @@ Die Analyse des Gesamtdatensatzes auf die enthaltenen Vorstellungsgründe von Pa
 
 ***
 
-
-
-***
-
 ## Hypothese 1
 _Die Anzahl der Impfungen von Patient*innen korreliert negativ mit der Anzahl von notfallmäßigen Vorstellungen in einem Krankenhaus._
 
-![Hyp1_immunization_count_correlation](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/Hyp1_immunization_count_correlation.png)
+Es erfolgte zunächst die Untersuchung auf Korrelationen zwischen den sozioökonomischen Parametern und Impfungen. Lediglich die Datenpunkte _Kostendeckung_('COV_EXP_RATIO') und _Imfpungen_ ('immunizations') zeigten hier eine positive Korrelation. Relevante Korrelationen zwischen den übrigen Parametern konnten wir nicht feststellen.
+
+<p align="center">
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/Hyp1_immunization_count_correlation.png"/>
+    <br>
+    <em>Abbildung 7: Korrelationsmatrix zwischen sozioökonomischen Parametern und Impfungen.</em>
+</p>
 
 ![imm_group_distribution](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/imm_group_distribution.png)
 
