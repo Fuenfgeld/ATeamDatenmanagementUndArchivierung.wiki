@@ -16,7 +16,7 @@ Nach Aggregation der Daten aus den einzelnen Erkankungs-Custern erfolgte nach de
 #### Altersverteilung innerhalb der Studienpopulation
 Die Analyse der Altersverteilung innerhalb der Studienpopulation zeigte das Vorhandensein von Patient*innen aller Altersklassen.
 <p align="center">
- <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/AGE_hist.png" height="350" width="350"/>
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/AGE_hist.png"/>
     <br>
     <em>Abbildung 1: Verteilung nach Alter innerhalb des Gesamt-Datensatzes nach Fusion der einzelnen Erkrankungs-Cluster.</em>
 </p>
@@ -26,7 +26,7 @@ Die Analyse der Altersverteilung innerhalb der Studienpopulation zeigte das Vorh
 Die Analyse der Geschlechterverteilung innerhalb der Studienpopulation zeigte eine gleichmäßige Verteilung beider Geschlechter.
 
 <p align="center">
- <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/GENDER_countplot.png" height="300" width="350"/>
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/GENDER_countplot.png"/>
     <br>
     <em>Abbildung 2: Verteilung nach Geschlecht innerhalb des Gesamtdatensatzes nach Fusion der einzelnen Erkrankungs-Cluster.</em>
 </p>
@@ -36,26 +36,39 @@ Die Analyse der Geschlechterverteilung innerhalb der Studienpopulation zeigte ei
 Die Analyse der Zusammensetzung des Gesamtdatensatzes nach Herkunft aus den ursprünglichen Datasets zeigte eine annähernde Gleichverteilung der Herkunft.
 
 <p align="center">
- <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/DATASET_ORIGIN_countplot.png" height="300" width="350"/>
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/DATASET_ORIGIN_countplot.png"/>
     <br>
     <em>Abbildung 3: Verteilung nach Herkunft der Datensets innerhalb des Gesamt-Datensatzes nach Fusion der einzelnen Erkrankungs-Cluster.</em>
 </p>
 
 ***
-#### Verteilung der Kategorien von Patientenvorstellungen (ENCOUNTERCLASS)
+#### Verteilung der Vorstellungsgründe gesamt (ENCOUNTERCLASS)
 Die Analyse des Gesamtdatensatzes auf die enthaltenen Vorstellungsgründe von Patient*innen in Krankenhäusern zeigte hauptsächliche elektive ('wellness') Vorstellungen.
+<p align="center">
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ENCOUNTERCLASS_countplot.png"/>
+    <br>
+    <em>Abbildung 4: Verteilung nach Vorstellungsgründen innerhalb des Gesamt-Datensatzes nach Fusion der einzelnen Erkrankungs-Cluster.</em>
+</p>
 
-![ENCOUNTERCLASS_countplot](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ENCOUNTERCLASS_countplot.png)
+***
+#### Verteilung der Vorstellungsgründe (ENCOUNTERCLASS) nach Datenherkunft (DATASET_Origin)
+<p align="center">
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ENCOUNTERCLASS_by_disease.png"/>
+    <br>
+    <em>Abbildung 5: Verteilung nach Vorstellungsgründen innerhalb der einzelnen Quelldatensets.</em>
+</p>
 
+***
+#### Verteilung der Impfungen auf Vorstellungsgründe (ENCOUNTERCLASS) und Datenherkunft (DATASET_Origin)
 
-_Welche Aufenthalte kommen in welchem Datenset wie oft vor? (aufgeteilt nach Krankheitsbild)_
+<p align="center">
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/Immunizations_during_ENCOUNTERCLASS_by_disease.png"/>
+    <br>
+    <em>Abbildung 6: Verteilung der Impfungen auf Vorstellungsgründe innerhalb der einzelnen Quelldatensets.</em>
+</p>
 
-![ENCOUNTERCLASS_by_disease](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ENCOUNTERCLASS_by_disease.png)
+***
 
-
-_Bei welchen Aufenthalten erfolgen Impfungen zumeist? (aufgeteilt nach Krankheitsbild)_
-
-![Immunizations_during_ENCOUNTERCLASS_by_disease](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/Immunizations_during_ENCOUNTERCLASS_by_disease.png)
 
 
 ***
