@@ -1,5 +1,6 @@
 * [Inhaltsverzeichnis](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Inhaltsverzeichnis)
 * [Wiki-Home](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki)
+* [Fragestellung / Hypothesen](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Fragestellung---Hypothesen)
 * [System-Umgebung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/System-Umgebung)
 * [Datenmanagementplan](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenmanagementplan)
    * [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenschutz-Folgeabsch%C3%A4tzung)
