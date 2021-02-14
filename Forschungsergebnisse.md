@@ -95,7 +95,7 @@ Es erfolgte anschließend die Eingabe der nun numerisch codierten sozioökonomis
 <p align="center">
  <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ML_tree_hyp_1.png"/>
     <br>
-    <em>Abbildung 9: ML-Entscheidungsbaum zur Vorhersage von Impfkategorien anhand sozioökonomischer Parameter. Es zeigten sich hier die Werte für die Kostendeckung ('COV_EXP_RATIO') sowie der Familienstand ('marital_code') als geeignete Vorhersageparameter.</em>
+    <em>Abbildung 9: [ML-Entscheidungsbaum](img/plots/ML_tree_hyp_1.png) zur Vorhersage von Impfkategorien anhand sozioökonomischer Parameter. Es zeigten sich hier die Werte für die Kostendeckung ('COV_EXP_RATIO') sowie der Familienstand ('marital_code') als geeignete Vorhersageparameter.</em>
 </p>
 
 ***
