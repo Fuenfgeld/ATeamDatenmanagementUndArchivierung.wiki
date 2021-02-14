@@ -81,7 +81,13 @@ Es erfolgte zunächst die Untersuchung auf Korrelationen zwischen den sozioökon
     <em>Abbildung 7: Korrelationsmatrix zwischen sozioökonomischen Parametern und Impfungen.</em>
 </p>
 
-![imm_group_distribution](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/imm_group_distribution.png)
+***
+Zur weiteren Evaluation dieses Effekts erfolgte die Einteilung der erfolgten Impfungen in zahlenmäßig gleich verteilte Impfgruppen (sog. 'bins'). Die Häufigkeitsverteilung der Patient*innen in die fünf _bins_ zeig Abb 8. Diese Maßnahme war notwendig, um eine Clusterbildung als Vorbereitung auf den _machine learning_-Algorithmus vorzunehmen.
+<p align="center">
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/imm_group_distribution.png"/>
+    <br>
+    <em>Abbildung 8: Patient*innen-Verteilung in 5 artifizielle "Impfgruppen" ('bins') als Vorbereitung für den _machine learning_-Algorithmus.</em>
+</p>
 
 ![ML_tree_hyp_1](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ML_tree_hyp_1.png)
 
