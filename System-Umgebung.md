@@ -29,6 +29,7 @@ Seaborn | 0.11.1 | | Graphische Darstellung von Ergebnissen
 Matplotlib | 3.2.2 | | Graphische Darstellung von Ergebnissen
 Sklearn | 0.22.2.post1 | | Datenanalyse, Preprocessing, Machine Learning
 Cape_Privacy | 0.3.0 | | Pseudonymisierung von Daten
+Graphviz | 0.10.1 | | Darstellung von Decision Tree Learning Modellen
 
 
 ## Anleitung zum Laden des Data Warehouse in das Google Colabbook für die Öffentlichkeit
