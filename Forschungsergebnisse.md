@@ -73,7 +73,7 @@ Die meisten Impfungen werden bei 'wellness'-Aufenthalten vorgenommen.
 ## Hypothese 1
 _Die Anzahl der Impfungen von Patient*innen korreliert negativ mit der Anzahl von notfallmäßigen Vorstellungen in einem Krankenhaus._
 
-Es erfolgte zunächst die Untersuchung auf Korrelationen zwischen den sozioökonomischen Parametern und Impfungen. Lediglich die Datenpunkte _Kostendeckung_('COV_EXP_RATIO') und _Imfpungen_ ('immunizations') zeigten hier eine positive Korrelation. Relevante Korrelationen zwischen den übrigen Parametern konnten wir nicht feststellen.
+Es erfolgte zunächst die Untersuchung auf Korrelationen zwischen den sozioökonomischen Parametern und Impfungen. Lediglich die Datenpunkte _Kostendeckung_('COV_EXP_RATIO') und _Imfpungen_ ('immunizations') zeigten hier eine positive Korrelation. Relevante Korrelationen zwischen den übrigen Parametern konnten wir nicht feststellen. Nach Ausschluss von NULL-Werten innerhalb der Angaben zum Famililenstand ('marital_code') zeigte sich die [Korrelation](https://colab.research.google.com/github/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/IMECOS_master.ipynb#scrollTo=HucvWke7NNzA&line=5&uniqifier=1) allerdings nochmals schwächer.
 
 <p align="center">
  <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/Hyp1_immunization_count_correlation.png"/>
@@ -82,16 +82,21 @@ Es erfolgte zunächst die Untersuchung auf Korrelationen zwischen den sozioökon
 </p>
 
 ***
-Zur weiteren Evaluation dieses Effekts erfolgte die Einteilung der erfolgten Impfungen in zahlenmäßig gleich verteilte Impfgruppen (sog. 'bins'). Die Häufigkeitsverteilung der Patient*innen in die fünf _bins_ zeig Abb 8. Diese Maßnahme war notwendig, um eine Clusterbildung als Vorbereitung auf den _machine learning_-Algorithmus vorzunehmen.
+Zur weiteren Evaluation dieses Effekts erfolgte die Einteilung der erfolgten Impfungen in zahlenmäßig gleich verteilte Impfgruppen (sog. 'bins'). Die Häufigkeitsverteilung der Patient*innen in die fünf _bins_ zeig Abb 8. Diese Maßnahme war notwendig, um eine Clusterbildung als Vorbereitung auf den _machine learning_-Algorithmus (ML) vorzunehmen.
 <p align="center">
  <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/imm_group_distribution.png"/>
     <br>
     <em>Abbildung 8: Patient*innen-Verteilung in 5 artifizielle "Impfgruppen" ('bins') als Vorbereitung für den _machine learning_-Algorithmus.</em>
 </p>
 
-![ML_tree_hyp_1](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ML_tree_hyp_1.png)
+***
+Es erfolgte anschließend die Eingabe der nun numerisch codierten sozioökonomischen Parameter in ein ML-Tool, zur Evaluation eines möglichen Vorhersage-Algorithmus. Die 'Ziele' des entstehenden Entscheidungsbaumes sind die zuvor festgelegten Impfgruppen. Mit einer Vorsage-Präzision von 0,5 konnte folgender Entscheidungsbaum anhand des Familienstandes und der Deckung der Gesundheitsausgaben die Einteilung in verschiedene Impfkategorien vorhersagen. 
 
-
+<p align="center">
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ML_tree_hyp_1.png"/>
+    <br>
+    <em>Abbildung 9: ML-Entscheidungsbaum zur Vorhersage von Impfkategorien anhand sozioökonomischer Parameter. Es zeigten sich hier die Werte für die Kostendeckung ('COV_EXP_RATIO') sowie der Familienstand ('marital_code') als geeignete Vorhersageparameter.</em>
+</p>
 
 ***
 
