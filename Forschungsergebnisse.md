@@ -10,22 +10,40 @@ IMECOS ist ein Data Management Projekt mit synthetischen Patientendaten, die dur
 ***
 
 ## Deskriptive Analysen des Forschungsdatensatzes
-_Altersverteilung innerhalb der Studienpopulation_
-
-![AGE_hist](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/AGE_hist.png)
+Nach Aggregation der Daten aus den einzelnen Erkankungs-Custern erfolgte nach dem [ETL-Protokoll](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenbereinigung-im-ETL-Prozess) die erstllung des Gesamtdatensatzen in der öffentlichen Datenbank. In diesem Datensatz erfolgten zunächst eine deskriptive Analysen:
 
 
-_Geschlechtsverteilung innerhalb der Studienpopulation_
+#### Altersverteilung innerhalb der Studienpopulation
+Die Analyse der Altersverteilung innerhalb der Studienpopulation zeigte das Vorhandensein von Patient*innen aller Altersklassen.
+<p align="center">
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/AGE_hist.png" height="300" width="300"/>
+    <br>
+    <em>Abbildung 1: Verteilung nach Alter innerhalb des Gesamt-Datensatzes nach Fusion der einzelnen Erkrankungs-Cluster.</em>
+</p>
 
-![GENDER_countplot](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/GENDER_countplot.png)
+***
+#### Geschlechtsverteilung innerhalb der Studienpopulation
+Die Analyse der Geschlechterverteilung innerhalb der Studienpopulation zeigte eine gleichmäßige Verteilung beider Geschlechter.
 
+<p align="center">
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/GENDER_countplot.png" height="250" width="300"/>
+    <br>
+    <em>Abbildung 2: Verteilung nach Geschlecht innerhalb des Gesamtdatensatzes nach Fusion der einzelnen Erkrankungs-Cluster.</em>
+</p>
 
-_Anteil der einzelnen Krankheitsdatensets (DATASET_ORIGIN) an der Studienpopulation_
+***
+#### Anteil der einzelnen Krankheitsdatensets (DATASET_ORIGIN) an der Studienpopulation
+Die Analyse der Zusammensetzung des Gesamtdatensatzes nach Herkunft aus den ursprünglichen Datasets zeigte eine annähernde Gleichverteiung der Herkunft.
 
-![DATASET_ORIGIN_countplot](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/DATASET_ORIGIN_countplot.png)
+<p align="center">
+ <img src="https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/DATASET_ORIGIN_countplot.png" height="250" width="300"/>
+    <br>
+    <em>Abbildung 3: Verteilung nach Herkunft der Datensets innerhalb des Gesamt-Datensatzes nach Fusion der einzelnen Erkrankungs-Cluster.</em>
+</p>
 
-
-_Verteilung der Kategorien von Patientenvorstellungen (ENCOUNTERCLASS)_
+***
+#### Verteilung der Kategorien von Patientenvorstellungen (ENCOUNTERCLASS)
+Die Analyse des Gesamtdatensatzes auf die enthaltenen Vorstellungsgründe von Patient*innen in Krankenhäusern zeigte hauptsächliche elektive ('wellness') Vorstellungen.
 
 ![ENCOUNTERCLASS_countplot](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/blob/main/img/plots/ENCOUNTERCLASS_countplot.png)
 
