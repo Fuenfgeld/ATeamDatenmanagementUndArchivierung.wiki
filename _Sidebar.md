@@ -30,4 +30,5 @@
    * [Mappingtabelle - Gesamt](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Mappingtabelle_Gesamt)
 * [Datenqualität](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Datenqualität)
 * [Forschungsergebnisse](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse)
+* [Archivierung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Archivierung)
  
