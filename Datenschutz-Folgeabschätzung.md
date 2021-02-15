@@ -57,7 +57,7 @@ Auch mit Zusatzwissen bestehen keine Rückverfolgbarkeit zu realen Personen oder
 #### anderes Risiko:
 Nach Abschluss der Moduls [_Biomedizinische Informatik und Data Science_](https://www.master-bids.hs-mannheim.de/) erfolgt kein Update und keine weitere Überprüfung der hier dokumentierten Codes. Für mögliche Kontamination mit Malware oder Schadsoftware kann daher keine Haftung übernommen werden. Die Ausführung der Codes erfolgt auf eigenes Risiko.
 
-#### Grad des Risikos laut [Risikoanalyse](https://www.lda.bayern.de/de/thema_dsfa.html))
+#### Grad des Risikos laut [Risikoanalyse](https://www.lda.bayern.de/de/thema_dsfa.html)
 **Geringes Risiko**
 
 Ein geringes Risiko bedeutet, dass weder die mögliche Schwere des Schadens für den Betroffenen noch die Eintrittswahrscheinlichkeit hoch sind und in Kombination weder mittel noch hoch. Bei einem geringen Risiko ergeben sich in der DS-GVO für den Verantwortlichen gewisse Ausnahmen verschiedener Verpflichtungen, so dass manche Maßnahmen nicht durchgeführt werden müssen:
