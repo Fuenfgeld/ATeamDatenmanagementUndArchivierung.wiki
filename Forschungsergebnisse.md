@@ -149,3 +149,7 @@ Zur Veranschaulichung der Fuktion `immunizations -> COV_EXP_RATIO` wurde hiernac
     <br>
     <em>Abbildung 12: Joint Grid zur Veranschaulichung der Verteilung zwischen Anzahl der Impfungen und der Kostendeckungs-Gruppen sowie der entsprechenden Gruppengröße.</em>
 </p>
+
+
+--> Es ist eine Tendenz ersichtlich, dass Patienten, die mehr geimpft sind, auf eine bessere Absicherung der Gesundheitskosten haben
+--> Für weitergehende Analysen wäre es notwendig, mehr Daten von Patienten mit einer höheren Absicherung zu acquirieren, um die Hypothese überprüfen zu können.
