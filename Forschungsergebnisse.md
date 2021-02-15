@@ -98,6 +98,10 @@ Es erfolgte anschließend die Eingabe der nun numerisch codierten sozioökonomis
     <em>Abbildung 9: ML-Entscheidungsbaum zur Vorhersage von Impfkategorien anhand sozioökonomischer Parameter. Es zeigten sich hier die Werte für die Kostendeckung ('COV_EXP_RATIO') sowie der Familienstand ('marital_code') als geeignete Vorhersageparameter.</em>
 </p>
 
+--> Mithilfe der Kostendeckung ist eine Vorhersage zur Verortung in einer Immunisierungskategorie möglich
+
+--> Die Anzahl der Impfungen korreliert **NICHT** mit der Anzahl notfallmäßiger Vorstellungen in einem Krankenhaus.
+
 ***
 
 ## Hypothese 2
