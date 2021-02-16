@@ -18,3 +18,8 @@ _Einschließlich Dokumentation von Überlegungen und Eckentscheidungen innerhalb
 
 ### Dokumentation der Ergebnisse
 * [Forschungsergebnisse](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse)
+
+### Video
+[![Watch the video](https://img.youtube.com/vi/j87pqdwAnFM/maxresdefault.jpg)](https://youtu.be/j87pqdwAnFM)
+https://youtu.be/0ZnsOxq3OTE
+
