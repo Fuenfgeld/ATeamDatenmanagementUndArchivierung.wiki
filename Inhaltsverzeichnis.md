@@ -68,4 +68,4 @@
 
 ## [Archivierung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Archivierung)
 
-~Test~
+~~Test~~
