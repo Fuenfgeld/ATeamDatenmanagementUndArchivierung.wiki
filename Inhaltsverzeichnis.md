@@ -67,5 +67,3 @@
   -> [Verteilung der Absicherung der anfallenden Gesundheitskosten (COV_EXP_RATIO) nach Erkrankungen](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Forschungsergebnisse#verteilung-der-absicherung-der-anfallenden-gesundheitskosten-cov_exp_ratio-nach-erkrankungen)
 
 ## [Archivierung](https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung/wiki/Archivierung)
-
-~~Test~~
